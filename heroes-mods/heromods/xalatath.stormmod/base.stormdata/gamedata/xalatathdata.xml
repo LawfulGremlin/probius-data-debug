@@ -4951,10 +4951,75 @@
     <CombineArray value="XalatathHasVoidVolleyQuestMilestoneChargePrimed" />
     <CombineArray value="XalatathCompletedQuestSecondMilestone" />
   </CValidatorCombine>
-  <CValidatorCombine id="XalatathVoidVolleySixChargesSecondMilestoneValidatorCombine">
+  <CValidatorUnitCompareTokenCount id="XalatathHasLT2VoidVolleyCharges">
+    <WhichUnit Value="Caster" />
+    <Compare value="LT" />
+    <Value value="2" />
+    <TokenId value="XalatathVoidVolleyChargeTokenCounter" />
+  </CValidatorUnitCompareTokenCount>
+  <CValidatorUnitCompareTokenCount id="XalatathHasLT4VoidVolleyCharges">
+    <WhichUnit Value="Caster" />
+    <Compare value="LT" />
+    <Value value="4" />
+    <TokenId value="XalatathVoidVolleyChargeTokenCounter" />
+  </CValidatorUnitCompareTokenCount>
+  <CValidatorUnitCompareTokenCount id="XalatathHasLT6VoidVolleyCharges">
+    <WhichUnit Value="Caster" />
+    <Compare value="LT" />
+    <Value value="6" />
+    <TokenId value="XalatathVoidVolleyChargeTokenCounter" />
+  </CValidatorUnitCompareTokenCount>
+  <CValidatorUnitCompareTokenCount id="XalatathHasLT8VoidVolleyCharges">
+    <WhichUnit Value="Caster" />
+    <Compare value="LT" />
+    <Value value="8" />
+    <TokenId value="XalatathVoidVolleyChargeTokenCounter" />
+  </CValidatorUnitCompareTokenCount>
+  <CValidatorCombine id="XalatathVoidVolleyTwoChargesBeforeSecondMilestone">
+    <Type value="And" />
+    <CombineArray value="XalatathHasGT2VoidVolleyCharges" />
+    <CombineArray value="XalatathHasLT4VoidVolleyCharges" />
+    <CombineArray value="XalatathHasNotCompletedQuestSecondMilestone" />
+  </CValidatorCombine>
+  <CValidatorCombine id="XalatathVoidVolleyFourChargesBeforeSecondMilestone">
+    <Type value="And" />
+    <CombineArray value="XalatathHas4VoidVolleyCharges" />
+    <CombineArray value="XalatathHasLT6VoidVolleyCharges" />
+    <CombineArray value="XalatathHasNotCompletedQuestSecondMilestone" />
+  </CValidatorCombine>
+  <CValidatorCombine id="XalatathVoidVolleySixChargesBeforeSecondMilestone">
     <Type value="And" />
     <CombineArray value="XalatathHas6VoidVolleyCharges" />
+    <CombineArray value="XalatathHasLT8VoidVolleyCharges" />
+    <CombineArray value="XalatathHasNotCompletedQuestSecondMilestone" />
+  </CValidatorCombine>
+  <CValidatorCombine id="XalatathVoidVolleyEightChargesBeforeSecondMilestone">
+    <Type value="And" />
+    <CombineArray value="XalatathHas8VoidVolleyCharges" />
+    <CombineArray value="XalatathHasNotCompletedQuestSecondMilestone" />
+  </CValidatorCombine>
+  <CValidatorCombine id="XalatathVoidVolleyBaseChargeSecondMilestoneValidatorCombine">
+    <Type value="And" />
     <CombineArray value="XalatathCompletedQuestSecondMilestone" />
+    <CombineArray value="XalatathHasLT2VoidVolleyCharges" />
+  </CValidatorCombine>
+  <CValidatorCombine id="XalatathVoidVolleyTwoChargesSecondMilestoneValidatorCombine">
+    <Type value="And" />
+    <CombineArray value="XalatathCompletedQuestSecondMilestone" />
+    <CombineArray value="XalatathHasGT2VoidVolleyCharges" />
+    <CombineArray value="XalatathHasLT4VoidVolleyCharges" />
+  </CValidatorCombine>
+  <CValidatorCombine id="XalatathVoidVolleyFourChargesSecondMilestoneValidatorCombine">
+    <Type value="And" />
+    <CombineArray value="XalatathCompletedQuestSecondMilestone" />
+    <CombineArray value="XalatathHas4VoidVolleyCharges" />
+    <CombineArray value="XalatathHasLT6VoidVolleyCharges" />
+  </CValidatorCombine>
+  <CValidatorCombine id="XalatathVoidVolleySixChargesSecondMilestoneValidatorCombine">
+    <Type value="And" />
+    <CombineArray value="XalatathCompletedQuestSecondMilestone" />
+    <CombineArray value="XalatathHas6VoidVolleyCharges" />
+    <CombineArray value="XalatathHasLT8VoidVolleyCharges" />
   </CValidatorCombine>
   <CValidatorCombine id="XalatathHasXalatathVoidVolleyQuestSecondMilestoneCompletedAndFinalMilestoneNotCompleted">
     <Type value="And" />
