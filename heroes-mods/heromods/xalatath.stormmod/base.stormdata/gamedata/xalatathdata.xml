@@ -2769,6 +2769,7 @@
     <MultiplicativeModifierArray index="XalatathVoidAcolyte" Validator="XalatathSourceHasXalatathVoidAcolyteMissileMarker" Modifier="0.25" Crit="1" />
     <MultiplicativeModifierArray index="Quest" Validator="XalatathCompletedVoidVolleyQuest" Modifier="$XalatathVoidVolleyQuestCompleteDamageModifier" Crit="1" />
     <MultiplicativeModifierArray index="3" Accumulator="XalatathVoidVolleyTalentDamageAccumulator" />
+    <MultiplicativeModifierArray index="Structure" Validator="IsEnemyStructure" Modifier="-0.5" />
     <Amount value="$XalatathVoidVolleyDamage" />
   </CEffectDamage>
   <CEffectApplyBehavior id="XalatathVoidVolleyChargePrimedApplyBehavior">
