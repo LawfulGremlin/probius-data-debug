@@ -2364,10 +2364,58 @@
   </CEffectModifyUnit>
   <CEffectSet id="XalatathVoidConvergencePrepSet">
     <EffectArray value="DismountDecloakCasterSet" />
+    <EffectArray value="XalatathVoidConvergenceApplyCasterBehavior" />
     <EffectArray value="XalatathVoidConvergenceRevealPersistent" />
     <TargetLocationType value="Point" />
   </CEffectSet>
+  <CEffectApplyBehavior id="XalatathVoidConvergenceApplyCasterBehavior">
+    <WhichUnit Value="Caster" />
+    <Behavior value="XalatathVoidConvergenceCasterBehavior" />
+    <Count value="6" />
+  </CEffectApplyBehavior>
+  <CValidatorUnitCompareBehaviorCount id="XalatathVoidConvergenceCasterHasCasterBehavior">
+    <WhichUnit Effect="XalatathVoidConvergenceInitialSet" Value="Caster" />
+    <Behavior value="XalatathVoidConvergenceCasterBehavior" />
+    <Compare value="GT" />
+  </CValidatorUnitCompareBehaviorCount>
+  <CBehaviorBuff id="XalatathVoidConvergenceCasterBehavior">
+    <BehaviorCategories index="PreventsMovement" value="1" />
+    <RemoveValidatorArray value="XalatathVoidStepCasterInterruptValidatorCombine" />
+    <FinalEffect value="XalatathVoidStepCasterBehaviorEndedEffectSet" />
+    <Modification>
+      <ModifyFlags index="SuppressMoving" value="1" />
+      <StateFlags index="SuppressCloak" value="1" />
+      <AbilClassDisableArray index="CAbilMove" value="1" />
+      <AbilClassDisableArray index="CAbilStop" value="1" />
+      <AbilLinkDisableArray value="XalatathVoidStepCancel" />
+      <AbilLinkDisableArray value="XalatathVoidStep" />
+      <AbilLinkDisableArray value="XalatathDarkHeartRitual" />
+      <AbilLinkDisableArray value="XalatathShadowMark" />
+      <AbilLinkDisableArray value="XalatathVoidEruption" />
+      <AbilLinkDisableArray value="XalatathVoidVolley" />
+      <AbilLinkDisableArray value="move" />
+      <AbilLinkDisableArray value="Mount" />
+      <AbilLinkDisableArray value="MountCabooseSmartCommandUnitInteraction" />
+      <AbilLinkDisableArray value="Hearthstone" />
+      <AbilLinkDisableArray value="FountainDrink" />
+      <AbilLinkDisableArray value="CaptureMacGuffin" />
+      <AbilLinkDisableArray value="CaptureMacGuffinTwo" />
+      <AbilLinkDisableArray value="UseVehicle" />
+      <AbilLinkDisableArray value="SmartCommandUnitInteraction" />
+      <AbilLinkDisableArray value="MapMechanicAbilityTarget" />
+      <AbilLinkDisableArray value="MapMechanicAbilityTarget2" />
+    </Modification>
+  </CBehaviorBuff>
+  <CRequirementCountBehavior id="CountBehaviorXalatathVoidConvergenceCasterBehaviorCompleteOnlyAtUnit">
+    <Flags index="TechTreeCheat" value="0" />
+    <Count Link="XalatathVoidConvergenceCasterBehavior" State="CompleteOnlyAtUnit" />
+  </CRequirementCountBehavior>
+  <CEffectRemoveBehavior id="XalatathVoidConvergenceRemoveCasterBehavior">
+    <WhichUnit Value="Caster" />
+    <BehaviorLink value="XalatathVoidConvergenceCasterBehavior" />
+  </CEffectRemoveBehavior>
   <CEffectSet id="XalatathVoidConvergenceInitialSet">
+    <EffectArray value="XalatathVoidConvergenceRemoveCasterBehavior" />
     <EffectArray value="XalatathVoidConvergenceCreatePortalPersistent" />
     <TargetLocationType value="Point" />
   </CEffectSet>
