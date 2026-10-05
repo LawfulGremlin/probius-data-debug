@@ -177,6 +177,18 @@
     <EffectArray value="XalatathCrushingCascadeApplySlowBehavior" />
     <EffectArray value="XalatathVoidVolleyQuestModifyQuestToken" />
   </CEffectSet>
+  <CEffectApplyBehavior id="XalatathCrushingCascadeApplySlowBehavior" parent="StormSlowApply">
+    <ValidatorArray index="0" value="TargetNotUnstoppable" />
+    <ValidatorArray index="1" value="XalatathHasXalatathCrushingCascadeTalent" />
+    <Behavior value="XalatathCrushingCascadeSlowBehavior" />
+  </CEffectApplyBehavior>
+  <CBehaviorBuff id="XalatathCrushingCascadeSlowBehavior" parent="StormSlowParent">
+    <MaxStackCount value="8" />
+    <Duration value="1.5" />
+    <Modification>
+      <UnifiedMoveSpeedFactor value="-0.0625" />
+    </Modification>
+  </CBehaviorBuff>
   <CEffectDamage id="XalatathVoidVolleyMissileSuicide" parent="StormSuicideParent">
     <ImpactLocation Value="SourceUnit" />
     <Flags index="Kill" value="1" />
