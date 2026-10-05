@@ -1773,8 +1773,10 @@
     </Modification>
   </CBehaviorBuff>
   <CBehaviorBuff id="XalatathDarkHeartRitualImpactSelfReveal">
-    <Duration value="0.125" />
-    <RevealUnit Effect="XalatathDarkHeartRitualSelfRevealSearchArea" Value="Source" />
+    <Duration value="1.1" />
+    <Modification>
+      <ModifyFlags index="Detected" value="1" />
+    </Modification>
   </CBehaviorBuff>
   <CBehaviorBuff id="XalatathDarkHeartRitualChaseController">
     <BuffFlags index="RefreshStack" value="1" />
