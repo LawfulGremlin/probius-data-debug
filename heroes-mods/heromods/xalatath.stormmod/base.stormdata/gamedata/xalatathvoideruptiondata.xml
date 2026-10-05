@@ -823,23 +823,36 @@
     <CaseArray Validator="XalatathHasXalatathOrbitalEruptionTalent" Effect="XalatathOrbitalEruptionFinalDamageTier4" />
     <CaseDefault value="XalatathVoidEruptionFinalDamageTier4" />
   </CEffectSwitch>
-  <CBehaviorTimestamp id="XalatathVoidEruptionTimestamp" />
+  <CBehaviorTimestamp id="XalatathVoidEruptionTimestamp">
+    <Flags index="UseTimeScale" value="1" />
+    <TimeScaleSource Value="Caster" />
+  </CBehaviorTimestamp>
   <CEffectApplyBehavior id="XalatathVoidEruptionApplyTimestamp">
     <ValidatorArray index="0" removed="1" />
     <WhichUnit Value="Caster" />
     <Behavior value="XalatathVoidEruptionTimestamp" />
   </CEffectApplyBehavior>
+  <CValidatorCombine id="XalatathVoidEruptionTargetingStartAllowedValidatorCombine">
+    <Type value="And" />
+    <CombineArray value="XalatathVoidEruptionNoTargetingBehaviorValidatorUnitCompareBehaviorCount" />
+    <CombineArray value="XalatathVoidStepTeleportInactiveValidatorUnitCompareBehaviorCount" />
+  </CValidatorCombine>
+  <CValidatorUnitCompareBehaviorCount id="XalatathVoidEruptionNoTargetingBehaviorValidatorUnitCompareBehaviorCount">
+    <WhichUnit Value="Caster" />
+    <Behavior value="XalatathVoidEruptionTargeting" />
+  </CValidatorUnitCompareBehaviorCount>
   <CEffectSet id="XalatathVoidEruptionTargetingEnterSet">
+    <ValidatorArray value="XalatathVoidEruptionTargetingStartAllowedValidatorCombine" />
     <EffectArray value="XalatathDisableXalatathWeaponFacingPlayer" />
     <EffectArray value="XalatathVoidEruptionFaceTargetPoint" />
     <EffectArray value="DismountDecloakCasterSet" />
     <EffectArray value="LockFacingRemoveBehaviors" />
     <EffectArray value="XalatathWeaponCasterTargetApplyDisablerBehavior" />
     <EffectArray value="XalatathVoidEruptionApplyTargetingBehavior" />
-    <EffectArray value="XalatathVoidEruptionApplyChargingBehavior" />
+    <EffectArray value="XalatathVoidEruptionApplyTimestamp" />
     <EffectArray value="XalatathVoidEruptionApplyMinimumChargeLock" />
     <EffectArray value="XalatathVoidEruptionApplyMoveLock" />
-    <EffectArray value="XalatathVoidEruptionApplyTimestamp" />
+    <EffectArray value="XalatathVoidEruptionApplyChargingBehavior" />
     <EffectArray value="DisableDanceAndTauntApplyBehavior" />
     <EffectArray value="XalatathVoidEruptionApplyMissileTracker" />
     <EffectArray value="XalatathVoidEruptionApplyDummyAnchorTracker" />
