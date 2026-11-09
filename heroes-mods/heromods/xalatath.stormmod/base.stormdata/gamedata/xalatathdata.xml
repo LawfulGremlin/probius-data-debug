@@ -1288,7 +1288,7 @@
     <Model value="XalatathWeaponMissile" />
     <DeathArray index="Normal" ModelLink="XalatathWeaponMissile" />
   </CActorMissile>
-  <CActorAction id="XalatathWeaponMissileLeftAttack" parent="RangedHeroAttackMissile" effectImpact="XalatathWeaponMissilesImpactSwitch" effectLaunch="XalatathWeaponLeftLM">
+  <CActorAction id="XalatathWeaponMissileLeftAttack" parent="RangedHeroAttackMissile" effectImpact="XalatathWeaponMissilesImpactSet" effectLaunch="XalatathWeaponLeftLM">
     <ImpactMap index="None" Model="XalatathAttackImpact" Sound="XalatathWeaponImpactSound" />
     <LaunchAttachQuery Methods="AMFilterHardpoint02" />
     <LaunchSiteOps Ops="SOpAttachHardPoint02 SOpSpringXalatathShoulderOrb" />
