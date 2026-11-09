@@ -3606,8 +3606,8 @@
   </CEffectApplyBehavior>
   <CEffectModifyPlayer id="ChoSurgingFistResetUnitRadius">
     <WhichPlayer Value="Caster" />
-    <EffectArray Operation="Set" Reference="Unit,HeroCho,Radius" Value="1.1875" />
-    <EffectArray Operation="Set" Reference="Unit,HeroCho,InnerRadius" Value="1" />
+    <EffectArray Operation="Set" Reference="Unit,HeroCho,Radius" Value="$ChoUnitRadius" />
+    <EffectArray Operation="Set" Reference="Unit,HeroCho,InnerRadius" Value="$ChoUnitInnerRadius" />
   </CEffectModifyPlayer>
   <CEffectSet id="ChoOgreRageSpellDamageBuffFinalSet">
     <EffectArray value="ChoOgreHideApplyArmorBuff" />
