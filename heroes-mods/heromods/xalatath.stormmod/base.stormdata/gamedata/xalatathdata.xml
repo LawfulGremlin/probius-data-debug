@@ -3318,7 +3318,10 @@
   </CEffectSet>
   <CEffectEnumArea id="XalatathShadowMarkTargetSearch">
     <SearchFilters value="-;Player,Ally,ImmuneToAOE,Missile,Item,Stasis,Hidden,Invulnerable" />
-    <AreaArray Effect="XalatathShadowMarkImpactSwitch">
+    <AreaArray Effect="XalatathShadowMarkInnerImpactSet">
+      <Radius value="$XalatathShadowMarkInnerImpactRange" />
+    </AreaArray>
+    <AreaArray Effect="XalatathShadowMarkOuterImpactSet">
       <Radius value="$XalatathShadowMarkOuterImpactRange" />
     </AreaArray>
     <RevealerParams Duration="0.75" ShapeExpansion="0.25">
