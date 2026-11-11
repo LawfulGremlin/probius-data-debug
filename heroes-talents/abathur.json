@@ -136,6 +136,39 @@
         "type": "basic"
       },
       {
+        "uid": "1ed3be",
+        "name": "Locust Brood",
+        "description": "Activate to spawn 3 Locusts at a nearby location.",
+        "hotkey": "1",
+        "abilityId": "Abathur|11",
+        "tooltipId": "AbathurLocustSwarm",
+        "cooldown": 75,
+        "icon": "storm_ui_icon_abathur_spawnlocust.png",
+        "type": "activable"
+      },
+      {
+        "uid": "ffc6aa",
+        "name": "Calldown: MULE",
+        "description": "Activate to calldown a Mule that repairs Structures, one at a time, near target point for 40 seconds, healing for 90 Health every 1 second.",
+        "hotkey": "2",
+        "abilityId": "Abathur|21",
+        "tooltipId": "GenericCalldownMule",
+        "cooldown": 60,
+        "icon": "storm_ui_icon_talent_mule.png",
+        "type": "activable"
+      },
+      {
+        "uid": "3d269f",
+        "name": "Locust Nest",
+        "description": "Activate to create a nest that periodically spawns Locusts. Only one Locust Nest can be active at a time.",
+        "hotkey": "3",
+        "abilityId": "Abathur|31",
+        "tooltipId": "AbathurLocustMasterHotbar",
+        "cooldown": 45,
+        "icon": "storm_ui_icon_abathur_locustnest.png",
+        "type": "activable"
+      },
+      {
         "uid": "f10324",
         "name": "Stab",
         "description": "Shoots a spike towards target area that deals 119 (+4% per level) damage to the first enemy it contacts.",
@@ -238,7 +271,9 @@
         "cooldown": 75,
         "isQuest": false,
         "abilityId": "Abathur|Active",
-        "abilityLinks": [],
+        "abilityLinks": [
+          "Abathur|11"
+        ],
         "abilityTalentLinkIds": [
           "AbathurLocustSwarm"
         ]
@@ -364,7 +399,9 @@
         "cooldown": 60,
         "isQuest": false,
         "abilityId": "Abathur|Active",
-        "abilityLinks": [],
+        "abilityLinks": [
+          "Abathur|21"
+        ],
         "abilityTalentLinkIds": [
           "TalentBucketCalldownMule"
         ]
@@ -610,7 +647,9 @@
         "cooldown": 45,
         "isQuest": false,
         "abilityId": "Abathur|Active",
-        "abilityLinks": [],
+        "abilityLinks": [
+          "Abathur|31"
+        ],
         "abilityTalentLinkIds": [
           "AbathurLocustNest"
         ]
@@ -759,7 +798,7 @@
     "AbathurSymbioteCarapaceNetworkedCarapaceTalent": "Using Symbiote's Carapace also applies an untalented Carapace Shield to all nearby allied Heroes, Minions, and Mercenaries.",
     "AbathurSymbioteEnvenomedSpikesTalent": "Abathur's Symbiote's Spike Burst also Slows enemy Movement Speed by <c val=\"#TooltipNumbers\"><d ref=\"-100*Behavior,EnvenomedSpikes,Modification.UnifiedMoveSpeedFactor\" player=\"0\"/>%</c> for <c val=\"#TooltipNumbers\"><d ref=\"Behavior,EnvenomedSpikes,Duration\" player=\"0\"/></c> seconds.",
     "AbathurSymbioteHivemindTalent": "Symbiote creates an additional Symbiote on a nearby allied Hero.  This Symbiote mimics the commands of the first, but does half damage and Shielding.",
-    "AbathurSymbioteNeedlespineTalent": "Increases the damage and range of Symbiote's Stab by <c val=\"#TooltipNumbers\"><d ref=\"Talent,AbathurMasteryNeedlespine,AbilityModificationArray[0].Modifications[2].Value*100\" player=\"0\"/>%</c>.",
+    "AbathurSymbioteNeedlespineTalent": "Increases the damage and range of Symbiote's Stab by <c val=\"#TooltipNumbers\"><d ref=\"Effect,AbathurSymbioteStabDamage,MultiplicativeModifierArray[Needlespine].Modifier*100\" player=\"0\"/>%</c>.",
     "AbathurSymbiotePressurizedGlandsTalent": "Increases the range of Symbiote's Spike Burst by <c val=\"#TooltipNumbers\"><d ref=\"(Talent,AbathurMasteryPressurizedGlands,AbilityModificationArray[0].Modifications[0].Value/Effect,AbathurSymbioteSpikeBurstDamageSearch,AreaArray[0].Radius*100)\" player=\"0\"/>%</c> and decreases the cooldown by <c val=\"#TooltipNumbers\"><d ref=\"-Talent,AbathurMasteryPressurizedGlands,AbilityModificationArray[0].Modifications[4].Value\" player=\"0\"/></c> second.",
     "AbathurSymbioteSpatialEfficiencyTalent": "Symbiote's Stab gains <c val=\"#TooltipNumbers\"><d ref=\"Talent,AbathurMasterySpatialEfficiency,AbilityModificationArray[0].Modifications[1].Value\" player=\"0\"/></c> additional charge and its cooldown is reduced by <c val=\"#TooltipNumbers\">.5</c> seconds.",
     "AbathurSymbioteSpikeBurst": "Deals <c val=\"#TooltipNumbers\"><d ref=\"Effect,AbathurSymbioteSpikeBurstDamage,Amount\"/></c> damage to nearby enemies.",
