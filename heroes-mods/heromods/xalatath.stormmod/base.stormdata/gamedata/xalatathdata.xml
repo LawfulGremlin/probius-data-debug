@@ -2906,7 +2906,15 @@
     <EffectArray value="XalatathDarkHeartRitualApplyDamageLinkBuff" />
     <EffectArray value="XalatathDarkHeartsProtectionApplyAllySpellArmorSearchBuff" />
     <EffectArray value="XalatathDarkHeartRitualApplyChasingController" />
+    <EffectArray value="XalatathDarkHeartRitualControllerPersistent" />
   </CEffectSet>
+  <CEffectCreatePersistent id="XalatathDarkHeartRitualControllerPersistent">
+    <WhichLocation Value="TargetUnit" />
+    <TimeScaleSource Value="Target" />
+    <CancelEffect value="XalatathDarkHeartRitualDetonateSet" />
+    <ExpireDelay value="$XalatathDarkHeartRitualLifetime" />
+    <PeriodicValidator value="XalatathDarkHeartRitualNoMarkedTargetsInRange" />
+  </CEffectCreatePersistent>
   <CEffectApplyBehavior id="XalatathDarkHeartRitualApplyDamageLinkBuff">
     <Behavior value="XalatathDarkHeartRitualDamageLinkBuff" />
   </CEffectApplyBehavior>
