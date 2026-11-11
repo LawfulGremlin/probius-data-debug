@@ -2645,6 +2645,7 @@
   <CEffectDamage id="DevouringMawImpactDamage" parent="StormSpell">
     <Amount value="307" />
     <MultiplicativeModifierArray index="PackInstinct" Validator="ZagaraPackInstinctTalentProcCombine" Modifier="$ZagaraPackInstinctModifier" Crit="1" />
+    <MultiplicativeModifierArray index="TyrantMaw" Validator="ZagaraHasTyrantMaw" Modifier="$ZagaraTyrantMawModifier" />
   </CEffectDamage>
   <CEffectEnumArea id="DevouringMawInitialSearchArea">
     <SearchFilters value="-;Player,Ally,Neutral,ImmuneToAOE,Structure,Missile,Item,Stasis,Dead,Hidden,Invulnerable,Summoned" />
