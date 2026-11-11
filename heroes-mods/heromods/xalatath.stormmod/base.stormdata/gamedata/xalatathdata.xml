@@ -3047,10 +3047,15 @@
     <WhichLocation Effect="XalatathDarkHeartRitualApplyDamageLinkBuff" Value="TargetUnit" />
   </CEffectCreatePersistent>
   <CEffectSet id="XalatathDarkHeartRitualDetonateSet">
-    <EffectArray value="XalatathUnstableCoreCreateUnit" />
+    <ValidatorArray value="TargetNotDead" />
+    <ValidatorArray value="XalatathDarkHeartRitualTargetDoesNotHaveSuicideDelay" />
     <EffectArray value="XalatathDarkHeartRitualDetonateSearchArea" />
-    <TargetLocationType value="UnitOrPoint" />
+    <EffectArray value="XalatathVoidAdeptTalentModifyToken" />
+    <EffectArray value="XalatathDarkHeartApplySuicideDelay" />
   </CEffectSet>
+  <CEffectApplyBehavior id="XalatathDarkHeartApplySuicideDelay">
+    <Behavior value="XalatathDarkHeartDetonateMissileSuicideDelay" />
+  </CEffectApplyBehavior>
   <CEffectCreatePersistent id="XalatathUnstableCoreCreatePersistent">
     <ValidatorArray value="XalatathHasXalatathUnstableCoreTalent" />
     <WhichLocation Value="SourcePoint" />
