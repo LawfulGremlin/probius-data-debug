@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ba0671aee6d866ca4ea1e5a4aed70844ba0b57a0c82fe28db3ee60ab3565c298",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "2f783a11c508c37c07604ad66d3e7936748a47071cb07c6c8dd16dfcad8078b7",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "The final stage of all six Void Volley missiles' flight is now time-limited. Their fast flight (speed 50) lasts at most 0.75 seconds. It is followed by up to 0.5 seconds at the same speed with a near-unlimited turn rate, so the missiles can steer onto their target point. Previously the final stage had no time limit and the missiles turned more slowly. Damage and cooldown are unchanged in the data.",
+        "basis": "E56-E61: the last MotionPhase (Speed 50, MaxSpeed 50, YawPitchRoll 720) gains Timeout 0.75 and Outro -1,-1. A new phase follows with Speed 50, Acceleration 80, YawPitchRoll 5759, IgnoresClearanceChecks 1 and Timeout 0.5. The lookups show each missile is launched by a CEffectLaunchMissile with ImpactLocation TargetPoint and ImpactEffect XalatathVoidVolley2DetonateSet, so the missiles detonate at the target point. The new phase's very high turn rate reads as making the missile home onto that point. The earlier 720 turn rate could let it miss the point, though this is a reading of engine semantics. The maximum flight time of the last stages is 0.75 + 0.5 = 1.25 seconds.",
+        "entries": [
+          "E56",
+          "E57",
+          "E58",
+          "E59",
+          "E60",
+          "E61"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 9454,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1088,
+    "output_tokens_details": {
+      "thinking_tokens": 573
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.029963,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3U6CEHgzQjZ6v2tjm8T",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

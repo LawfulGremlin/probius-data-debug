@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "genKey": "bd79fb59dfd75abaeeb864769253fe496d96e6831fbdccea61e7d1fe15d0254f",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "556f54387d01d1732276d41770328f7e1b6d08338260626ada228002c23c491d",
+  "output": {
+    "verdict": "confirmed",
+    "explanation": "Each tier's new per-second value is the old value reduced by 10% and rounded to the nearest 10. Tier 1: 1440 * 0.9 = 1296, which rounds to 1300. Tier 2: 1700 * 0.9 = 1530, exact. Tier 3: 2160 * 0.9 = 1944, which rounds to 1940. Tier 4: 2660 * 0.9 = 2394, which rounds to 2390. The per-period damage is the per-second value times the unchanged period, so it falls by the same ~10%. This matches the bullet.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 865,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 641,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 357,
+    "output_tokens_details": {
+      "thinking_tokens": 143
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.005364,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UXUn98wdLtCFuPMPzQ",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

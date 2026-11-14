@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "9de06fed12ae9ea40b32afd98a20ff6c8d91c9ebf4f89aaace8b6b1824312053",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "d40b01b7c087c992a666fea94a96ab1254083c5dc7d914c3c3dd75a5345f7b91",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "internal",
+        "text": "No change to the Dark Heart's detonation damage on Marked targets is shown. The extra damage to the Marked target is now part of the detonation damage itself rather than a separate damage instance. The tooltip's 61 extra damage to the Marked target is unchanged.",
+        "basis": "E180 removed: CEffectDamage XalatathDarkHeartDetonateBonusDamage (Amount $XalatathDarkHeartRitualDetonationBonusDamage, Chance 0). The constant is still used in the unchanged-as-shown XalatathDarkHeartRitualDetonationDamage, in FlatModifierArray 'Marker' (validator XalatathShadowMarkTargetHasOwnDebuff, Modifier = the same constant, Crit=1), so the bonus is applied as a flat modifier when the target carries Shadow Mark. The only other reference to the removed effect is CHero#Xalatath, probably level scaling, which is cut off in the lookup. It is not shown whether the Crit=1 flag on the modifier differs from the old effect's Chance 0 in a way players would see.",
+        "entries": [
+          "E180"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6211,
+    "cache_creation_input_tokens": 1748,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1748
+    },
+    "output_tokens": 1275,
+    "output_tokens_details": {
+      "thinking_tokens": 841
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.032164,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3U5VVLA4mipzcV3jKjV",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

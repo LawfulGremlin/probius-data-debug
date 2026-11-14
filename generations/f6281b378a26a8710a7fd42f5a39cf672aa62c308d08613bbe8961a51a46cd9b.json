@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f6281b378a26a8710a7fd42f5a39cf672aa62c308d08613bbe8961a51a46cd9b",
+  "purpose": "compare",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ac7e243fdd8c675cba06f6f0befc1a3f3f3172d298a31517ba05ec2d9be3f9f3",
+  "output": {
+    "bullets": [
+      {
+        "id": "B1",
+        "relation": "related",
+        "items": [
+          "C9"
+        ],
+        "note": "Shadow Mark flight time reduced from 0.7 to 0.65, which plausibly implements the speed increase of the projectile (the bullet says Void Orb)."
+      },
+      {
+        "id": "B2",
+        "relation": "confirmed",
+        "items": [
+          "C12"
+        ],
+        "note": "Void Step range reduced from 5 to 2."
+      },
+      {
+        "id": "B3",
+        "relation": "conflict",
+        "items": [
+          "C35"
+        ],
+        "note": "The data shows the teleport distance going from 5.5 to 4.5, not from 7 to 6.5."
+      },
+      {
+        "id": "B4",
+        "relation": "related",
+        "items": [
+          "C13",
+          "C38",
+          "C14"
+        ],
+        "note": "Data adds a Rooted check to Void Step's interrupt and use validators, which is the root-based version of the prevent/interrupt change, not Immobilize by name."
+      },
+      {
+        "id": "B5",
+        "relation": "confirmed",
+        "items": [
+          "C15"
+        ],
+        "note": "Base damage 90 to 72."
+      },
+      {
+        "id": "B6",
+        "relation": "confirmed",
+        "items": [
+          "C18"
+        ],
+        "note": "Hero attacks give a charge each, non-Hero attacks need 2 hits per charge."
+      },
+      {
+        "id": "B7",
+        "relation": "confirmed",
+        "items": [
+          "C45"
+        ],
+        "note": "Tier 1 flight damage is reduced by 20%, as the uncharged tier."
+      },
+      {
+        "id": "B8",
+        "relation": "confirmed",
+        "items": [
+          "C45"
+        ],
+        "note": "Tier 4 flight damage is reduced by 5%, as the fully charged tier."
+      },
+      {
+        "id": "B9",
+        "relation": "confirmed",
+        "items": [
+          "C27"
+        ],
+        "note": "Radius bonus 50% to 25%."
+      },
+      {
+        "id": "B10",
+        "relation": "confirmed",
+        "items": [
+          "C42"
+        ],
+        "note": "Dark Barrier stacks now require the target to be a Hero."
+      },
+      {
+        "id": "B11",
+        "relation": "confirmed",
+        "items": [
+          "C34"
+        ],
+        "note": "Silence duration from 1 to 1.5."
+      },
+      {
+        "id": "B12",
+        "relation": "confirmed",
+        "items": [
+          "C39"
+        ],
+        "note": "Silence is now applied on detonation instead of by a search at summon."
+      },
+      {
+        "id": "B13",
+        "relation": "confirmed",
+        "items": [
+          "C24"
+        ],
+        "note": "Portal decay stops at a floor of about 5.7 at base level, which is not exactly 4 in the bullet, but the same non-lethal decay mechanic."
+      },
+      {
+        "id": "B14",
+        "relation": "related",
+        "items": [
+          "C51"
+        ],
+        "note": "A new orb rotation behavior ties orbiting to time stop, though the direction is unconfirmed."
+      },
+      {
+        "id": "B15",
+        "relation": "related",
+        "items": [
+          "C51",
+          "C28"
+        ],
+        "note": "Orbit rotation and queued release handling during Time Stop were changed, which plausibly implements the fix."
+      },
+      {
+        "id": "B16",
+        "relation": "not-found",
+        "items": [],
+        "note": "No item mentions Xal'atath's brightness."
+      },
+      {
+        "id": "B17",
+        "relation": "related",
+        "items": [
+          "C54"
+        ],
+        "note": "The Void Volley impact visual effect was changed (removed), touching the impact visuals."
+      },
+      {
+        "id": "B18",
+        "relation": "related",
+        "items": [
+          "C19",
+          "C43"
+        ],
+        "note": "Charge counter UI got new milestone 2 frames and validators, plausibly implementing the indicator fix."
+      },
+      {
+        "id": "B19",
+        "relation": "confirmed",
+        "items": [
+          "C28"
+        ],
+        "note": "Void Eruption now handles cast or release during time stop."
+      },
+      {
+        "id": "B20",
+        "relation": "confirmed",
+        "items": [
+          "C28"
+        ],
+        "note": "Targeting started during time stop resumes when it ends."
+      },
+      {
+        "id": "B21",
+        "relation": "confirmed",
+        "items": [
+          "C28"
+        ],
+        "note": "A queued release is deferred until time stop ends; the greyed button is not stated."
+      },
+      {
+        "id": "B22",
+        "relation": "confirmed",
+        "items": [
+          "C28"
+        ],
+        "note": "The cast is cancelled if another order is queued."
+      },
+      {
+        "id": "B23",
+        "relation": "related",
+        "items": [
+          "C28"
+        ],
+        "note": "Order-watch and cancel-order effects plausibly cover clearing earlier orders on recast."
+      },
+      {
+        "id": "B24",
+        "relation": "confirmed",
+        "items": [
+          "C29"
+        ],
+        "note": "Targeting can no longer start while already targeting or during Void Step teleport."
+      },
+      {
+        "id": "B25",
+        "relation": "confirmed",
+        "items": [
+          "C48"
+        ],
+        "note": "Charge timer and damage ticks now follow Xal'atath's own time scale, so they pause under Time Stop."
+      },
+      {
+        "id": "B26",
+        "relation": "confirmed",
+        "items": [
+          "C3",
+          "C5"
+        ],
+        "note": "New unmasked Valla and Raynor skin models were added."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 12648,
+    "cache_creation_input_tokens": 648,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 648
+    },
+    "output_tokens": 1464,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.042528,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3U96Y5GpoVJs3qwASyy",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

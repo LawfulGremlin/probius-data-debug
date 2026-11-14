@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "genKey": "43788f9785787bf463c3b1cc9716aee389b22cc2462eaca52963135eaaeaf16a",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "48f3def1f7f07a4e881b84b4a5dbc06521a1c6b6cef13a18aa164e0262234f5b",
+  "output": {
+    "items": [
+      {
+        "subject": "Surging Fist",
+        "kind": "gameplay",
+        "text": "Surging Fist's second activation is now a targeted command with a 500 range and 360-degree arc, quick-cast forced, that can be held continuously. The dash direction is now taken from the point where the player clicked or targeted, rather than from a tracked mouse position.",
+        "basis": "ChoSurgingFistTrigger changed from CAbilEffectInstant to CAbilEffectTarget with Range=500, Arc=360, ForceQuickCast=1, TransientPreferred=1, Continuous flag on Execute. Galaxy: SurgingFistExecuteChargetomouse now uses the mouse-click position (or EventPlayerEffectUsedPoint if the button is not left) instead of the mouse-move tracker position; the mouse-moved tracker trigger events were removed.",
+        "entries": [
+          "E10"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Cho",
+        "kind": "internal",
+        "text": "Cho's unit radius values (1.1875 and inner radius 0.9375) are now stored in shared constants. The values are unchanged.",
+        "basis": "New consts $ChoUnitRadius=1.1875 and $ChoUnitInnerRadius=0.9375 replace the literals in CUnit#HeroCho (old Radius 1.1875, InnerRadius 0.9375). ChoSurgingFistResetUnitRadius previously set InnerRadius to 1 and now sets it to $ChoUnitInnerRadius=0.9375, so its inner radius changed slightly, but only after the effect fires.",
+        "entries": [
+          "E8",
+          "E9",
+          "E11",
+          "E12"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7860,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 594,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.021824,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UE5dP8YT4LU2bf54eY",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

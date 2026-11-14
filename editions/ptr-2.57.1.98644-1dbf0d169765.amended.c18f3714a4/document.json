@@ -1,0 +1,4115 @@
+{
+  "schemaVersion": 1,
+  "editionId": "ptr-2.57.1.98644-1dbf0d169765.amended.c18f3714a4",
+  "kind": "amended",
+  "occurrence": {
+    "id": "ptr-2.57.1.98644-1dbf0d169765",
+    "track": "ptr",
+    "before": "2.57.0.98348",
+    "after": "2.57.1.98644",
+    "publishedAt": "2026-11-09T18:37:23Z",
+    "continuity": "unknown"
+  },
+  "title": "PTR 2.57.1.98644 — Heroes of the Storm PTR Patch Notes - November 9, 2026, amended by Probius",
+  "subtitle": "from 2.57.0.98348",
+  "banner": {
+    "kind": "amended",
+    "lines": [
+      "Blizzard's official notes with Probius additions. Green text marks changes found in the game data that the official notes do not mention. Green means additional, not a buff.",
+      "Our next Heroes of the Storm patch has just hit the Public Test Realm and will be available for playtesting. As always, if you encounter any bugs during your PTR play sessions, please stop by the PTR Bug Report forum to let us know about your experiences.",
+      "Balance Update",
+      "Bug Fixes"
+    ]
+  },
+  "legend": [
+    {
+      "origin": "addition",
+      "label": "Probius addition — not in official notes"
+    },
+    {
+      "origin": "discrepancy",
+      "label": "Discrepancy — game data differs from the official notes"
+    },
+    {
+      "origin": "uncertain",
+      "label": "Coverage uncertain — may be missing from the official notes"
+    }
+  ],
+  "summary": {
+    "counts": {
+      "additions": 25,
+      "discrepancies": 2,
+      "uncertain": 0,
+      "covered": 63,
+      "officialOnly": 3,
+      "claims": 90
+    },
+    "highlights": [
+      {
+        "kind": "addition",
+        "heroName": "Cho",
+        "text": "After Surging Fist ends, Cho's inner unit radius is now reset to 0.9375 instead of 1."
+      },
+      {
+        "kind": "addition",
+        "heroName": "Medivh",
+        "text": "Medivh bots now pick different talents in several AI builds, for example Stable Portal at level 4 and Temporal Flux at level 16 in place ..."
+      },
+      {
+        "kind": "addition",
+        "heroName": "TyrandeHarshMoonlight",
+        "text": "The Harsh Moonlight talent, which modified Sentinel Shot, has been removed. The Sentinel Shot button's tooltip line for it and the check ..."
+      },
+      {
+        "kind": "addition",
+        "heroName": "TyrandeMoonlitArrows",
+        "text": "The Moonlit Arrows talent for Light of Elune has been removed from the game data. Its tooltip text on Light of Elune can no longer appear."
+      },
+      {
+        "kind": "addition",
+        "heroName": "Gazlowe",
+        "text": "Health Regeneration increased from 4.74 to 4.94 per second."
+      }
+    ]
+  },
+  "body": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Balance Update"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Heroes"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Chromie",
+      "hero": "Chromie",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/0211138f00e25b7da759a1cb48f8a210f70e5307#diff-c1051f06d836cc9e01ab83bfab9699c7fda0597d007fc2487b6e68e83bac31d4"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Talents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-887a544673",
+          "spans": [
+            {
+              "text": "Level 1",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-2820092238",
+              "spans": [
+                {
+                  "text": "Once Again the First Time",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-ed86e8dccd",
+                  "spans": [
+                    {
+                      "text": "Damage increased from 50% to 55%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/abe0d6078bd94724e65705717d829bae174e9e37#diff-c1051f06d836cc9e01ab83bfab9699c7fda0597d007fc2487b6e68e83bac31d4R3240"
+                  }
+                },
+                {
+                  "id": "c-e5e3d515c9",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Tooltip does not match the game data: Tooltip says the reward increases Echo damage to 50%; the data now gives the Echo's Basic Attack effect a -45% modifier (55% damage)."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Chromie",
+                    "target": "Once Again the First Time (Level 1)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/abe0d6078bd94724e65705717d829bae174e9e37#diff-c1051f06d836cc9e01ab83bfab9699c7fda0597d007fc2487b6e68e83bac31d4R3240"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-c5a0eb016e",
+              "spans": [
+                {
+                  "text": "Deep Breathing",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-9a4c9aa5bb",
+                  "spans": [
+                    {
+                      "text": "Damage bonus per stack increased from 0.5% to 0.6%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/a0d449cf2c0d434f55f86d71acbdd082680a3d09#diff-c1051f06d836cc9e01ab83bfab9699c7fda0597d007fc2487b6e68e83bac31d4R258"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-f768d63411",
+              "spans": [
+                {
+                  "text": "Timewalker's Pursuit",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-d4e726182c",
+                  "spans": [
+                    {
+                      "text": "Damage bonus reduced from 15% to 12%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/6508604a1da20051735fd26e8f1563732c9ad163#diff-c1051f06d836cc9e01ab83bfab9699c7fda0597d007fc2487b6e68e83bac31d4R2012"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Gazlowe",
+      "hero": "Gazlowe",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/bc002fe31375c2d3151650743709204cb42e6ce5#diff-00806d9fda2adc5c24a17153f3987f5331997adaefc03ffcee551a943e6d45ac"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Base"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-cf3b94e7f6",
+          "spans": [
+            {
+              "text": "Basic Attack damage increased from 100 to 105.",
+              "origin": "official"
+            }
+          ],
+          "children": [],
+          "meta": {
+            "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/f8a85a91d59992dff94fc944c913f9fe1a955959#diff-00806d9fda2adc5c24a17153f3987f5331997adaefc03ffcee551a943e6d45acR3"
+          }
+        },
+        {
+          "id": "b-af17585b17",
+          "spans": [
+            {
+              "text": "Health increased from 2275 to 2375.",
+              "origin": "official"
+            }
+          ],
+          "children": [],
+          "meta": {
+            "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/f8a85a91d59992dff94fc944c913f9fe1a955959#diff-00806d9fda2adc5c24a17153f3987f5331997adaefc03ffcee551a943e6d45acR5"
+          }
+        },
+        {
+          "id": "b-0c97d62a98",
+          "spans": [
+            {
+              "text": "Deth Lazor [W]",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-33ddc06c11",
+              "spans": [
+                {
+                  "text": "Life Leech increased from 25% to 30%.",
+                  "origin": "official"
+                }
+              ],
+              "children": [],
+              "meta": {
+                "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/d01ff74876703c1259745c705734a9cc12d33c42#diff-00806d9fda2adc5c24a17153f3987f5331997adaefc03ffcee551a943e6d45acR46"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "c-d267f88ec0",
+          "spans": [
+            {
+              "origin": "addition",
+              "label": true,
+              "text": "Probius addition — not in official notes"
+            },
+            {
+              "origin": "addition",
+              "text": "Health Regeneration increased from 4.74 to 4.94 per second."
+            }
+          ],
+          "children": [],
+          "meta": {
+            "heroName": "Gazlowe",
+            "target": "",
+            "tier": "T1",
+            "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/f8a85a91d59992dff94fc944c913f9fe1a955959#diff-00806d9fda2adc5c24a17153f3987f5331997adaefc03ffcee551a943e6d45acR6"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Talents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-ea6d7eb140",
+          "spans": [
+            {
+              "text": "Level 20",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-12c54d4509",
+              "spans": [
+                {
+                  "text": "Bomb Toss",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-feb1cd5f34",
+                  "spans": [
+                    {
+                      "text": "No longer grants an additional charge.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/bc002fe31375c2d3151650743709204cb42e6ce5#diff-00806d9fda2adc5c24a17153f3987f5331997adaefc03ffcee551a943e6d45acR3641"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Greymane",
+      "hero": "Greymane",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/284f0460aae614d595f20b82f1007a08acb83210#diff-d4f16b63d5275b084f36a52431b3adea268c40f6843780d3dd184c43487308cb"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Talents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-1b1f6f67c4",
+          "spans": [
+            {
+              "text": "Level 7",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-ecb2ff0558",
+              "spans": [
+                {
+                  "text": "Incendiary Elixir",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-6258822e58",
+                  "spans": [
+                    {
+                      "text": "Damage bonus per stack increased from 25 to 30.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/c3789248742ec80ee92d1c952c67dcf53ae2cb1b#diff-d4f16b63d5275b084f36a52431b3adea268c40f6843780d3dd184c43487308cbR2098"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-71c78b5854",
+          "spans": [
+            {
+              "text": "Level 20",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-c4b0d2f109",
+              "spans": [
+                {
+                  "text": "Gilnean Roulette",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-c8891ea87f",
+                  "spans": [
+                    {
+                      "text": "No longer reduces the percentage based Health damage.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/75393f03698a06587bfb2d5d3d87bd9932f22003#diff-d4f16b63d5275b084f36a52431b3adea268c40f6843780d3dd184c43487308cbR1432"
+                  }
+                },
+                {
+                  "id": "c-d32bc5a0c2",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Tooltip does not match the game data: The Gilnean Roulette tooltip says Cursed Bullet's damage is reduced to 30% of current health. The data now applies the 35% calculation regardless of the talent; only the 24 second cooldown reduction remains."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Greymane",
+                    "target": "Gilnean Roulette (Level 20)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/75393f03698a06587bfb2d5d3d87bd9932f22003#diff-d4f16b63d5275b084f36a52431b3adea268c40f6843780d3dd184c43487308cbR1432"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Lúcio",
+      "hero": "Lúcio",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/3427ae538fd454d4a298686c24083699f119484f#diff-b8832e7492be5e6104996c2f7fdad9ca14b2d38313f51416c87cc33a41594d2a"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Talents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-dcf3d8ac06",
+          "spans": [
+            {
+              "text": "Level 1",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-2c3c043724",
+              "spans": [
+                {
+                  "text": "Party Mix",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-84755cc3e0",
+                  "spans": [
+                    {
+                      "text": "Quest completion radius bonus increased from 20% to 30%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/2e86cf5b883d0b2f63daa4ade6c1e09d42fd94ee#diff-b8832e7492be5e6104996c2f7fdad9ca14b2d38313f51416c87cc33a41594d2aR2768"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "new-Lucio-level-4",
+          "spans": [
+            {
+              "origin": "generated",
+              "text": "Level 4"
+            }
+          ],
+          "children": [
+            {
+              "id": "new-Lucio-Subwoofer",
+              "spans": [
+                {
+                  "origin": "generated",
+                  "text": "Subwoofer"
+                }
+              ],
+              "children": [
+                {
+                  "id": "c-af9008372a",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Knockback speed very slightly reduced (16.55 to 16.5468), shortening the knockback distance by about 0.001."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Lúcio",
+                    "target": "Subwoofer (Level 4)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/8948eef16ba993a2b24565d092b9b2a244b4daeb#diff-b8832e7492be5e6104996c2f7fdad9ca14b2d38313f51416c87cc33a41594d2aR1508"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-1c8266056b",
+          "spans": [
+            {
+              "text": "Level 10",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-465bb8a9f5",
+              "spans": [
+                {
+                  "text": "Sound Barrier",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-6820005001",
+                  "spans": [
+                    {
+                      "text": "Shield amount per stack increased from 27 to 31.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/3427ae538fd454d4a298686c24083699f119484f#diff-b8832e7492be5e6104996c2f7fdad9ca14b2d38313f51416c87cc33a41594d2aR932"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-5669d5aafe",
+          "spans": [
+            {
+              "text": "Level 13",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-4867e4d87d",
+              "spans": [
+                {
+                  "text": "Slip",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-3640e66833",
+                  "spans": [
+                    {
+                      "text": "Lingering duration increased from 1 to 2 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/cd89005a73a567eb6160c14f61f1c81a1cd4fdad#diff-b8832e7492be5e6104996c2f7fdad9ca14b2d38313f51416c87cc33a41594d2aR1818"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-bb3b94f649",
+          "spans": [
+            {
+              "text": "Level 20",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-057aab0a0b",
+              "spans": [
+                {
+                  "text": "Summer Anthem",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-eb23c54bfb",
+                  "spans": [
+                    {
+                      "text": "Unkillable duration increased from 1.5 to 2.5 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/514f31afe4ae4dfe5a5ea188362f7c9fcd7bad8e#diff-b8832e7492be5e6104996c2f7fdad9ca14b2d38313f51416c87cc33a41594d2aR1646"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "c-29ec94f579",
+          "spans": [
+            {
+              "origin": "addition",
+              "label": true,
+              "text": "Probius addition — not in official notes"
+            },
+            {
+              "origin": "addition",
+              "text": "Soundwave (Q): Knockback speed very slightly reduced (10.7 to 10.6992), shortening the knockback distance by about 0.0002."
+            }
+          ],
+          "children": [],
+          "meta": {
+            "heroName": "Lúcio",
+            "target": "Soundwave (Q)",
+            "tier": "T1",
+            "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/ca785523cb4aa534741a094668d019305f7de6cd#diff-b8832e7492be5e6104996c2f7fdad9ca14b2d38313f51416c87cc33a41594d2aR1499"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Medivh",
+      "hero": "Medivh",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/5b06f90826fd932c7992f803631a36187c7b8552#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72c"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Base"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-a1ec5f3d01",
+          "spans": [
+            {
+              "text": "Arcane Rift [Q]",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-bc525a5b3a",
+              "spans": [
+                {
+                  "text": "Damage increased from 170 to 185.",
+                  "origin": "official"
+                }
+              ],
+              "children": [],
+              "meta": {
+                "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/5f888f60618d1a6229c63dd417194e512a3fee0f#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR3027"
+              }
+            }
+          ]
+        },
+        {
+          "id": "b-392925a98f",
+          "spans": [
+            {
+              "text": "Force of Will [W]",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-4519086b65",
+              "spans": [
+                {
+                  "text": "Cooldown reduced from 9 to 8 seconds.",
+                  "origin": "official"
+                }
+              ],
+              "children": [],
+              "meta": {
+                "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/8ccd71fc915e4817f0382fd1f9e1544f34ce1af3#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR59"
+              }
+            }
+          ]
+        },
+        {
+          "id": "b-e125545b44",
+          "spans": [
+            {
+              "text": "Portal [E]",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-0fc01b2052",
+              "spans": [
+                {
+                  "text": "Cooldown increased from 16 to 20 seconds.",
+                  "origin": "official"
+                }
+              ],
+              "children": [],
+              "meta": {
+                "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/0e7d56df522de364b2afcb7c96bc46e2af36c754#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR118"
+              }
+            },
+            {
+              "id": "c-6fa551a8a1",
+              "spans": [
+                {
+                  "origin": "addition",
+                  "label": true,
+                  "text": "Probius addition — not in official notes"
+                },
+                {
+                  "origin": "addition",
+                  "text": "Tooltip does not match the game data: The tooltip lists a cooldown of 16 seconds, but the data now has 20 seconds."
+                }
+              ],
+              "children": [],
+              "meta": {
+                "heroName": "Medivh",
+                "target": "Portal (E)",
+                "tier": "T1",
+                "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/0e7d56df522de364b2afcb7c96bc46e2af36c754#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR118"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "c-29943aaffc",
+          "spans": [
+            {
+              "origin": "addition",
+              "label": true,
+              "text": "Probius addition — not in official notes"
+            },
+            {
+              "origin": "addition",
+              "text": "Medivh bots now pick different talents in several AI builds, for example Stable Portal at level 4 and Temporal Flux at level 16 in place of Raven Form: Winds of Celerity and the old level 16 picks."
+            }
+          ],
+          "children": [],
+          "meta": {
+            "heroName": "Medivh",
+            "target": "",
+            "tier": "T1",
+            "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/42639e09f707df77c2114238326ece73601268d3#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72c"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Talents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-428f6bd648",
+          "spans": [
+            {
+              "text": "Level 1",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-13dd0c8508",
+              "spans": [
+                {
+                  "text": "Winds of Celerity",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-d7054b842c",
+                  "spans": [
+                    {
+                      "text": "Now also reduces cast time by 0.25 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/5b06f90826fd932c7992f803631a36187c7b8552#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR3322"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-0b18c8f5ab",
+              "spans": [
+                {
+                  "text": "Raven's Intellect",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-2d8f74709d",
+                  "spans": [
+                    {
+                      "text": "Bonus increased from 200% to 400%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/5b06f90826fd932c7992f803631a36187c7b8552#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR2003"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-8fba478211",
+              "spans": [
+                {
+                  "text": "Portal Mastery",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-eb8842e283",
+                  "spans": [
+                    {
+                      "text": "No longer allows Medivh to cast Portal in Raven Form without dismounting.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/f97165d62bf8a92157b5eb4b07adb949344c72fd#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR2183"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-386138b9e9",
+          "spans": [
+            {
+              "text": "Level 4",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-89ea6e8015",
+              "spans": [
+                {
+                  "text": "Dust of Appearance",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-daabf689f7",
+                  "spans": [
+                    {
+                      "text": "Cooldown reduced from 45 to 40 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/10f9e3bc79fc12186669ee0968b4a86f38b66c1f#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR242"
+                  }
+                },
+                {
+                  "id": "b-c43de5976d",
+                  "spans": [
+                    {
+                      "text": "Now allows Medivh to cast Portal in Raven Form without dismounting.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/10f9e3bc79fc12186669ee0968b4a86f38b66c1f#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR242"
+                  }
+                },
+                {
+                  "id": "c-bffbcbdd5e",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "No longer passively grants Medivh a sight range bonus of 1.75 while he is not in Raven Form."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Medivh",
+                    "target": "Dust of Appearance (Level 4)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/73246f3d31b56f436ea8728f523b79294f1cb79f#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR1428"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Mei",
+      "hero": "Mei",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/4677859b35207e33c68777c82daa4e7c27c35b4f#diff-22d6c4241b9bf9761702d480ad19b83f66ae7b6621d6816a1dc5d0fe54892a3d"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Base"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-3095c576c3",
+          "spans": [
+            {
+              "text": "Blizzard [W]",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-0e0d5a8bc9",
+              "spans": [
+                {
+                  "text": "Detonation delay reduced from 2 to 1.875 seconds.",
+                  "origin": "official"
+                }
+              ],
+              "children": [],
+              "meta": {
+                "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/748c60a133b8edf948c8d6535aed37e0fd2287e5#diff-22d6c4241b9bf9761702d480ad19b83f66ae7b6621d6816a1dc5d0fe54892a3dR2326"
+              }
+            },
+            {
+              "id": "b-4d6618d65d",
+              "spans": [
+                {
+                  "text": "Detonation damage increased from 75 to 80.",
+                  "origin": "official"
+                }
+              ],
+              "children": [],
+              "meta": {
+                "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/675a16e43fce0caeaebad97a96db85979d98ee5a#diff-22d6c4241b9bf9761702d480ad19b83f66ae7b6621d6816a1dc5d0fe54892a3dR2442"
+              }
+            }
+          ]
+        },
+        {
+          "id": "b-940248f849",
+          "spans": [
+            {
+              "text": "Icing [E]",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-a30ca02bb5",
+              "spans": [
+                {
+                  "text": "Cast time reduced from 0.625 to 0.5 seconds.",
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "c-b92ef3b72a",
+                  "spans": [
+                    {
+                      "origin": "discrepancy",
+                      "label": true,
+                      "text": "Discrepancy — game data shows"
+                    },
+                    {
+                      "origin": "discrepancy",
+                      "text": "Cast delay increased from 0.125 to 0.5 seconds."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Mei",
+                    "target": "Icing (E)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/e5fa9b2de9ea434edca18e2498cc4787bbef0514#diff-22d6c4241b9bf9761702d480ad19b83f66ae7b6621d6816a1dc5d0fe54892a3dR74"
+                  }
+                },
+                {
+                  "id": "c-59e1c498af",
+                  "spans": [
+                    {
+                      "origin": "discrepancy",
+                      "label": true,
+                      "text": "Discrepancy — game data shows"
+                    },
+                    {
+                      "origin": "discrepancy",
+                      "text": "Slide duration reduced from 0.9375 to 0.875 seconds."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Mei",
+                    "target": "Icing (E)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/78cff38ec58124017badfffba9eaa9b681137700#diff-22d6c4241b9bf9761702d480ad19b83f66ae7b6621d6816a1dc5d0fe54892a3dR1178"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Talents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-6470f88b29",
+          "spans": [
+            {
+              "text": "Level 10",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-f69b031ccc",
+              "spans": [
+                {
+                  "text": "Avalanche",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-210ae5d155",
+                  "spans": [
+                    {
+                      "text": "Cooldown reduced from 90 to 80 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/0b5adb0be6990e35ce1d32ea0307a65743f0054b#diff-22d6c4241b9bf9761702d480ad19b83f66ae7b6621d6816a1dc5d0fe54892a3dR127"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-d76e0bb285",
+              "spans": [
+                {
+                  "text": "Ice Wall",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-63f434ce6f",
+                  "spans": [
+                    {
+                      "text": "Cast time reduced from 0.75 to 0.6875 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/d6eba1c7a303989f8bae89779e63561fd5c3881f#diff-22d6c4241b9bf9761702d480ad19b83f66ae7b6621d6816a1dc5d0fe54892a3dR2510"
+                  }
+                },
+                {
+                  "id": "c-714ef8b787",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Changed how Ice Wall's time-stop on trapped heroes is timed: the preparatory timer no longer runs on global time and the initial trap application no longer carries an explicit untimed duration, which can change when and for how long the time-stop applies."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Mei",
+                    "target": "Ice Wall (R)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/a7bf66643b5e30eeb8c78d94c82f70dc0e48f82f#diff-22d6c4241b9bf9761702d480ad19b83f66ae7b6621d6816a1dc5d0fe54892a3dR2573"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Mephisto",
+      "hero": "Mephisto",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/60026132505009d607b342e169266e28ceab2edd#diff-d3d2345b6246a994c701e4980f612706ae172a8fd201070afe89317c7b97aa96"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Talents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-de5bceb487",
+          "spans": [
+            {
+              "text": "Level 1",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-4df8d83101",
+              "spans": [
+                {
+                  "text": "Malicious Intent",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-f29bd4af88",
+                  "spans": [
+                    {
+                      "text": "Spell Power bonus increased from 25% to 30%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/2fc97f73248f8d309c06712f61a4b1607aa5b3e6#diff-d3d2345b6246a994c701e4980f612706ae172a8fd201070afe89317c7b97aa96R1025"
+                  }
+                },
+                {
+                  "id": "b-7559aa9d25",
+                  "spans": [
+                    {
+                      "text": "Duration increased from 2.5 to 3 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/92c816dd14550f57f036d4f2b3d83bb6a73c9e91#diff-d3d2345b6246a994c701e4980f612706ae172a8fd201070afe89317c7b97aa96R1282"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-35b4c3c6e5",
+          "spans": [
+            {
+              "text": "Level 4",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-e7e0cdba16",
+              "spans": [
+                {
+                  "text": "Hateful Mending",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-145faa0bc3",
+                  "spans": [
+                    {
+                      "text": "Mana restored increased from 10 to 15.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/46f3dec57d06570aab40da86c63434c7dfef6dca#diff-d3d2345b6246a994c701e4980f612706ae172a8fd201070afe89317c7b97aa96R1456"
+                  }
+                },
+                {
+                  "id": "b-6f681411f8",
+                  "spans": [
+                    {
+                      "text": "Healing increased from 70% to 85%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/44d43b3e4489402db0973316596c428005143765#diff-d3d2345b6246a994c701e4980f612706ae172a8fd201070afe89317c7b97aa96R1914"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-37035c8e22",
+              "spans": [
+                {
+                  "text": "Static Barrier",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-c0dcb2dc79",
+                  "spans": [
+                    {
+                      "text": "Shield amount increased from 40% to 50%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/1a08a0caa2f03334c3e8b737b2e43eff1801b2e0#diff-d3d2345b6246a994c701e4980f612706ae172a8fd201070afe89317c7b97aa96R1588"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Stukov",
+      "hero": "Stukov",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/5a72bba5900da381f3673c86f1baf729753ec15c#diff-14207e45743d4b040118e5011473d9526c255ef091be7df6b172ed8b730548a9"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Talents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-d9fe1cc912",
+          "spans": [
+            {
+              "text": "Level 1",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-d48c3990e9",
+              "spans": [
+                {
+                  "text": "Fetid Touch",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-0f5774f2da",
+                  "spans": [
+                    {
+                      "text": "Cooldown reduction increased from 5 to 6 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/faedc66fa83cd9460dd2938d06aa6e3e00e0558d#diff-14207e45743d4b040118e5011473d9526c255ef091be7df6b172ed8b730548a9R2904"
+                  }
+                },
+                {
+                  "id": "c-b4be69cbcd",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Tooltip does not match the game data: The tooltip says the reward reduces the cooldown of Weighted Pustule by 5 seconds, but the data now subtracts 6 seconds."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Stukov",
+                    "target": "Fetid Touch (Level 1)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/faedc66fa83cd9460dd2938d06aa6e3e00e0558d#diff-14207e45743d4b040118e5011473d9526c255ef091be7df6b172ed8b730548a9R2904"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-97916cab01",
+          "spans": [
+            {
+              "text": "Level 10",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-c9494c594c",
+              "spans": [
+                {
+                  "text": "Flailing Swipe",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-cb423cdc75",
+                  "spans": [
+                    {
+                      "text": "Damage increased from 48 to 62.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/6a36c1f6b8686faeb013ca008f1ef666f4e6497e#diff-14207e45743d4b040118e5011473d9526c255ef091be7df6b172ed8b730548a9R2771"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "Xal'atath",
+      "hero": "Xal'atath",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/224be553165b6f5f0bfed284f33d77f40043da25#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953"
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Base"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-0951833ac8",
+          "spans": [
+            {
+              "text": "Shadow Mark [Q]",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-5040fd97b9",
+              "spans": [
+                {
+                  "text": "Range increased from 8 to 9.",
+                  "origin": "official"
+                }
+              ],
+              "children": [],
+              "meta": {
+                "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/697e7eb023666d98b91702ac7ee132070e01b465#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R44"
+              }
+            },
+            {
+              "id": "c-c366d439d9",
+              "spans": [
+                {
+                  "origin": "addition",
+                  "label": true,
+                  "text": "Probius addition — not in official notes"
+                },
+                {
+                  "origin": "addition",
+                  "text": "Shadow Mark's impact now applies in two layers. Every enemy within the outer radius takes the outer-area damage, and enemies in the center now also take the center damage and receive the mark on top of it. Previously, an enemy in the center received only the center effects and not the outer-area damage. This matches the current tooltip: 60 damage to all enemies hit and an additional 120 in the center. The exact change in total center damage depends on the old center damage value, which is not in the given data."
+                }
+              ],
+              "children": [],
+              "meta": {
+                "heroName": "Xal'atath",
+                "target": "Shadow Mark (Q)",
+                "tier": "T1",
+                "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/3736424b742770656f1eb7290536014ab036d00d#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R3321"
+              }
+            }
+          ]
+        },
+        {
+          "id": "b-a02a9e4cc6",
+          "spans": [
+            {
+              "text": "Dark Heart Ritual [W]",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-6873dbb474",
+              "spans": [
+                {
+                  "text": "Detonation damage increased from 245 to 260.",
+                  "origin": "official"
+                }
+              ],
+              "children": [],
+              "meta": {
+                "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/a4fdbbc73e54a5c7eea5db5b7a4252bc6e6ece28#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R23"
+              }
+            }
+          ]
+        },
+        {
+          "id": "b-d033f769ce",
+          "spans": [
+            {
+              "text": "Void Volley [D]",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-d799da8816",
+              "spans": [
+                {
+                  "text": "Mythic Reward damage bonus reduced from 50% to 35%.",
+                  "origin": "official"
+                }
+              ],
+              "children": [],
+              "meta": {
+                "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/3501dd68ed0ff0e3ac0f61252851e81832a1f564#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R56"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 5,
+      "text": "Talents"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-35fed25f1d",
+          "spans": [
+            {
+              "text": "Level 1",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-1e8297bd77",
+              "spans": [
+                {
+                  "text": "Anchored Core",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-ddf6ca9713",
+                  "spans": [
+                    {
+                      "text": "No longer increases duration.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/28e52c48d876d8374409baf1e92a170d11a52504#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R4327"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-f877ef9e78",
+              "spans": [
+                {
+                  "text": "Cloak of Shadows",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-566d477f7b",
+                  "spans": [
+                    {
+                      "text": "Now grants Spell Armor only while actively blinking. The bonus no longer persists for 2 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/28e52c48d876d8374409baf1e92a170d11a52504#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R4390"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-e48117e8f1",
+          "spans": [
+            {
+              "text": "Level 4",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-031fc05d0b",
+              "spans": [
+                {
+                  "text": "Cold Feet",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-e20643c202",
+                  "spans": [
+                    {
+                      "text": "Duration bonus increased from 1 to 2 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/5729ac4647b27dbdecf4cc451bf70ce65be03c07#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R4440"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-c29c45f770",
+          "spans": [
+            {
+              "text": "Level 7",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-76be2b2fe8",
+              "spans": [
+                {
+                  "text": "Toxic Mark",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-4c9744c5e6",
+                  "spans": [
+                    {
+                      "text": "No longer increases debuff duration.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/28e52c48d876d8374409baf1e92a170d11a52504#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R4435"
+                  }
+                },
+                {
+                  "id": "b-36c34d4340",
+                  "spans": [
+                    {
+                      "text": "Now benefits from Cold Feet's duration bonus.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/28e52c48d876d8374409baf1e92a170d11a52504#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R4435"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-f2d53b7b52",
+          "spans": [
+            {
+              "text": "Level 10",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-2f4494cd85",
+              "spans": [
+                {
+                  "text": "Void Eruption",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-2258cfe003",
+                  "spans": [
+                    {
+                      "text": "Damage per second reduced by 10%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/9c72012457a9076550fc4805e27a52d7ec04997c#diff-5e9ec6bbd9d1caed3b559b85d3dbec1675d942ca4634d5862283fbe5ee4a7799R47"
+                  }
+                },
+                {
+                  "id": "b-e2cc65f4eb",
+                  "spans": [
+                    {
+                      "text": "Speed reduced by 10%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/c5d1b4411a8daf12c8f19521473098650a2e79db#diff-5e9ec6bbd9d1caed3b559b85d3dbec1675d942ca4634d5862283fbe5ee4a7799R25"
+                  }
+                },
+                {
+                  "id": "c-26570ac759",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Has been reworked into a new channeled version. It is now cast as a channel that can be launched after 0.25 seconds and reaches full charge at 2.25 seconds. A separate cancel button ends the channel. The old version was a targeted cast with a 10 second cooldown penalty if interrupted; no such penalty appears on the new version. The Orb travels 16.5 range in 2 seconds. Its contact radius grows from 1 to 4 as it charges. It deals 90 contact damage every 0.25 seconds and a 320 explosion, plus charge bonuses of up to 75% contact damage and 110% explosion damage. Energy cost (80 Mana) and cooldown (75 seconds) are unchanged. Per-level damage scaling (4%) now applies to the new damage effects. Void Eruption stays disabled during Void Step and Void Convergence. Harbinger's Consumption still reduces cooldown by 10 seconds per enemy Hero hit. The old damage values are not in the data shown, so no before and after is given for damage."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Void Eruption (R)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/671932307996372d9be12604a75dd3e210b55cb6#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953"
+                  }
+                },
+                {
+                  "id": "c-c10d414209",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Tooltip does not match the game data: The tooltip says the Orb reaches maximum size after 2 seconds and that charging raises contact and explosion damage up to 90 and 320. The data gives a maximum channel of 2.25 seconds, with 90 and 320 as the base values. Charge bonuses of +75% and +110% on top would give about 157.5 and 672, if they apply to the base values."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Void Eruption (R)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/671932307996372d9be12604a75dd3e210b55cb6#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953"
+                  }
+                },
+                {
+                  "id": "c-00104fc804",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Left-clicking while channeling Void Eruption now launches the orb early toward the cursor, unless Alt is held."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Void Eruption (R)",
+                    "tier": "T1"
+                  }
+                },
+                {
+                  "id": "c-76ef213c58",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Was rebuilt: it is now a channeled, growing orb that can be recast to launch early, damages and Blinds enemies along its flight, and explodes at the end of its path."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Void Eruption (R)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/7330f6c3b8b13eea5a0594ffc2441f7158dc093b#diff-78a9b99a813452be0e4dd675398788bb7b6f5250414b587ccf316bcc7608d0caR561"
+                  }
+                },
+                {
+                  "id": "c-8b19e6658d",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Tooltip does not match the game data: Tooltip lists contact damage of 90 (+4% per level) every 0.25 seconds; the per-second flight damage was lowered (e.g. 1440 -> 1300 at tier 1), so the stated contact damage value may no longer match, depending on the damage period."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Void Eruption (R)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/9c72012457a9076550fc4805e27a52d7ec04997c#diff-5e9ec6bbd9d1caed3b559b85d3dbec1675d942ca4634d5862283fbe5ee4a7799R47"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-86b6576af4",
+          "spans": [
+            {
+              "text": "Level 16",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-6bc5dbef29",
+              "spans": [
+                {
+                  "text": "Marked Resilience",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-9f6ac19343",
+                  "spans": [
+                    {
+                      "text": "Shield amount increased from 160 to 200.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/00bf1540262fe924d7755679a2b193a7c591c41a#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R88"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-cf6b5cc2f4",
+              "spans": [
+                {
+                  "text": "Relentless Whispers",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-ee0f95a4ec",
+                  "spans": [
+                    {
+                      "text": "No longer increases Attack Speed.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/697e7eb023666d98b91702ac7ee132070e01b465#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R38"
+                  }
+                },
+                {
+                  "id": "b-a3afe54d04",
+                  "spans": [
+                    {
+                      "text": "Now grants an additional 75% Basic Attack damage per teleport.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/2d5737b4a696e961a0d44fd24afb398510753ec0#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R4498"
+                  }
+                },
+                {
+                  "id": "c-8c41e34f48",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Tooltip does not match the game data: The tooltip says 'Increases the Basic Attack damage bonus per teleport by 75%', which reads as a relative increase. The data adds a flat 0.75 to the damage fraction, which is +75 percentage points per stack, not 75% of the base 10% bonus. The two differ if the base is 10%."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Relentless Whispers (Level 16)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/2d5737b4a696e961a0d44fd24afb398510753ec0#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R4498"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-9c85e1c111",
+              "spans": [
+                {
+                  "text": "Fractured Reality",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-84fee14f24",
+                  "spans": [
+                    {
+                      "text": "Damage bonus reduced from 25% to 15%.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/cd0aa6384ac4f147ba0eb474a7d5753952427000#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R2833"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b-090e0c6939",
+          "spans": [
+            {
+              "text": "Level 20",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-562858f392",
+              "spans": [
+                {
+                  "text": "Harbinger's Consumption",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-307452aa08",
+                  "spans": [
+                    {
+                      "text": "Cooldown reduction per hit reduced from 14 to 10 seconds.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/25c70ba2baa3bc1ce14c06bb2ab23b0a11214e26#diff-5e9ec6bbd9d1caed3b559b85d3dbec1675d942ca4634d5862283fbe5ee4a7799R91"
+                  }
+                },
+                {
+                  "id": "b-78802e2f3c",
+                  "spans": [
+                    {
+                      "text": "The three orbs now orbit more slowly.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/b886a8b47f254635ccb878522e62de3ded2ee7a2#diff-5e9ec6bbd9d1caed3b559b85d3dbec1675d942ca4634d5862283fbe5ee4a7799R74"
+                  }
+                },
+                {
+                  "id": "c-f35303c4ea",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Now applies to the reworked Void Eruption instead of the old one. The three orbiting Void Orbs travel 3.5 less distance than the base orb. They orbit 4.5 range from the center, spaced 120 degrees apart, and complete 1.25 rotations over the orb's flight."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Harbinger's Consumption (Level 20)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/5b5145645ea709a3ebe2d2871b95219ff1592a6c#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R4524"
+                  }
+                },
+                {
+                  "id": "c-2b6beadc9c",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Now spawns three tracked orbiting Void Orbs that deal flight damage and detonate with the main orb."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Harbinger's Consumption (Level 20)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/7330f6c3b8b13eea5a0594ffc2441f7158dc093b#diff-78a9b99a813452be0e4dd675398788bb7b6f5250414b587ccf316bcc7608d0caR648"
+                  }
+                },
+                {
+                  "id": "c-6e0fee71c5",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "The orbiting Void Orbs' contact damage per second reduced at every charge tier: tier 1 from 1440 to 1300, tier 2 from 1700 to 1530, tier 3 from 2160 to 1940, tier 4 from 2660 to 2390."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Harbinger's Consumption (Level 20)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/7ea8f09d8f3921e01a96831310bb699e97b5b297#diff-5e9ec6bbd9d1caed3b559b85d3dbec1675d942ca4634d5862283fbe5ee4a7799R63"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b-18e4a2ff07",
+              "spans": [
+                {
+                  "text": "Unstable Core",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-8264cd1823",
+                  "spans": [
+                    {
+                      "text": "No longer applies a damage over time to targets.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/1949e31748ad46bf2984103b51e136c48b14aafd#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R1715"
+                  }
+                },
+                {
+                  "id": "b-3694ebd99b",
+                  "spans": [
+                    {
+                      "text": "Impact damage increased from 45 to 75.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/671932307996372d9be12604a75dd3e210b55cb6#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953"
+                  }
+                },
+                {
+                  "id": "c-b97b5d6224",
+                  "spans": [
+                    {
+                      "origin": "addition",
+                      "label": true,
+                      "text": "Probius addition — not in official notes"
+                    },
+                    {
+                      "origin": "addition",
+                      "text": "Dark Heart's linked damage now uses a new target search set each second and leaves void flames through a persistent effect instead of a unit when it ends."
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "heroName": "Xal'atath",
+                    "target": "Unstable Core (Level 20)",
+                    "tier": "T1",
+                    "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/1949e31748ad46bf2984103b51e136c48b14aafd#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R1715"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Bug Fixes"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "General"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-4ab842b07a",
+          "spans": [
+            {
+              "text": "Fixed an issue with the death icon at certain resolutions. Begone pesky pixel!",
+              "origin": "official"
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": "b-13fcedf4ec",
+          "spans": [
+            {
+              "text": "Spell Power no longer increases the Health restored by activating Hearthstone (B).",
+              "origin": "official"
+            }
+          ],
+          "children": [],
+          "meta": {
+            "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/3ce000d3a6d0107854f20d5df52c7d7cbb6ce14f#diff-7b85e7b55a560e0e5878c7f0eeecb4c53a75169c65933dd529a3163bc638c4d8R2001"
+          }
+        },
+        {
+          "id": "b-35e3ddb887",
+          "spans": [
+            {
+              "text": "Fixed an issue with allied pings on the Party Frame.",
+              "origin": "official"
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Maps"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-298c6e53f1",
+          "spans": [
+            {
+              "text": "Fixed an issue that caused Sapper attacks to instantly hit nearby targets.",
+              "origin": "official"
+            }
+          ],
+          "children": [],
+          "meta": {
+            "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/94cf32fa37bae5ae0f311899cf29ffc6287dd601#diff-606afe5104d62d99d4302d48b3bf2fda47e8ab5b2a9434c4249e11835f75470aR89"
+          }
+        },
+        {
+          "id": "b-c761e97fad",
+          "spans": [
+            {
+              "text": "Fixed an issue that caused Sapper warning areas to persist indefinitely.",
+              "origin": "official"
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "b-417f288f7b",
+          "spans": [
+            {
+              "text": "Auriel",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-c2242acd88",
+              "spans": [
+                {
+                  "text": "Level 16",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-6a8dd52cc5",
+                  "spans": [
+                    {
+                      "text": "Wrath of Heaven",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-921065ee32",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that caused Wrath of Heaven's full Spell Power bonus to apply to healing.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "meta": {
+            "hero": "Auriel"
+          }
+        },
+        {
+          "id": "b-276b020bfa",
+          "spans": [
+            {
+              "text": "Blaze",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-2a5fb0fb72",
+              "spans": [
+                {
+                  "text": "Level 13",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-f72bcef657",
+                  "spans": [
+                    {
+                      "text": "Adhesive Petroleum",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-c8ae7e629b",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that caused Adhesive Petroleum to grant its Basic Attack damage bonus to other Blaze players who do not have the talent selected.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/fa6c07f8572fbaca5057cb49c9cc5222dc62eaa4#diff-1f8e45ade45d36963e1fd7583a03d2aae30b5b73232b7fcfa831369dfa4d7a4cR2556"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "meta": {
+            "hero": "Blaze",
+            "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/0e2bb12186235caffd7e68718fba2834b98974b2#diff-1f8e45ade45d36963e1fd7583a03d2aae30b5b73232b7fcfa831369dfa4d7a4c"
+          }
+        },
+        {
+          "id": "b-d42d75a44a",
+          "spans": [
+            {
+              "text": "Genji",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-8801928be0",
+              "spans": [
+                {
+                  "text": "Level 1",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-323deca273",
+                  "spans": [
+                    {
+                      "text": "Pathfinder",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-fffcfb2b47",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that caused Genji to no longer automatically acquire nearby targets after Pathfinder expires.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/ead18e9a5598a1e2df03239ea12236c8e10af828#diff-d2da9411a775ff3f6d9436a728137307542e334c80df96593e250dcae65a8401R1201"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "meta": {
+            "hero": "Genji",
+            "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/c386351133441f22747d553d5227608955b2ba3e#diff-d2da9411a775ff3f6d9436a728137307542e334c80df96593e250dcae65a8401"
+          }
+        },
+        {
+          "id": "b-5bba40dc31",
+          "spans": [
+            {
+              "text": "Greymane",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-68b6bae6e6",
+              "spans": [
+                {
+                  "text": "Level 4",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-5081f3dc6e",
+                  "spans": [
+                    {
+                      "text": "Eyes in the Dark",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-e133502b59",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that caused Genji to no longer automatically acquire nearby targets after Eyes in the Dark expires.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/8a39ed28674de10bc3f8239d7dfff7cbd44ddd73#diff-d4f16b63d5275b084f36a52431b3adea268c40f6843780d3dd184c43487308cbR1171"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "meta": {
+            "hero": "Greymane",
+            "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/284f0460aae614d595f20b82f1007a08acb83210#diff-d4f16b63d5275b084f36a52431b3adea268c40f6843780d3dd184c43487308cb"
+          }
+        },
+        {
+          "id": "b-9768004851",
+          "spans": [
+            {
+              "text": "Li Li",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-bcaba77860",
+              "spans": [
+                {
+                  "text": "Base",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-ebdb988810",
+                  "spans": [
+                    {
+                      "text": "Cloud Serpent [W]",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-83e6bd77ea",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that allowed Cloud Serpent casts on allied Heroes to become disjointed.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/3acbb1821c3df66abf23b0c0e7e742d8d08d7e6e#diff-b4584332077144f5a9c91ce52bf69baca5280e1b8bc10bbabd20df5d7ad0ce15R1281"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "meta": {
+            "hero": "Li Li",
+            "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/0badecc979b6d400674fb6cda2223b6fb086dde5#diff-b4584332077144f5a9c91ce52bf69baca5280e1b8bc10bbabd20df5d7ad0ce15"
+          }
+        },
+        {
+          "id": "b-5f017248a6",
+          "spans": [
+            {
+              "text": "Medivh",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-b2dfc6dc9a",
+              "spans": [
+                {
+                  "text": "Level 13",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-e0606d82f6",
+                  "spans": [
+                    {
+                      "text": "Circle of Protection",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-b8e7253dd2",
+                      "spans": [
+                        {
+                          "text": "Added a radius indicator to Force of Will's cast guide after selecting Circle of Protection.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b-95da5a830b",
+              "spans": [
+                {
+                  "text": "Level 20",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-11027ce308",
+                  "spans": [
+                    {
+                      "text": "Dust of Disappearance",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-c0320749d7",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that caused targeted allies to not automatically acquire nearby targets after Stealth expires.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/c4a0ea1e6dac1bcc89140d687660ae2fcf42d154#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72cR1742"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "meta": {
+            "hero": "Medivh",
+            "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/5b06f90826fd932c7992f803631a36187c7b8552#diff-2dec2ff5d0e1817c6142bede19b5d35cd514f8169cb3a1e661fd626c3cc8a72c"
+          }
+        },
+        {
+          "id": "b-cf306097c1",
+          "spans": [
+            {
+              "text": "Tassadar",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-1ebf06d2de",
+              "spans": [
+                {
+                  "text": "Level 13",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-2a21880354",
+                  "spans": [
+                    {
+                      "text": "Shadow Walk",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-c0fd2f338a",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that caused Tassadar to no longer automatically acquire nearby targets after Shadow Walk expires.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/baa4cb8650f10d293b710922bfa201917f628491#diff-5d6a91cccac819769ec01b4da0d90677c4bc593879cdea6bda23f0706864d4b1R132"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "meta": {
+            "hero": "Tassadar",
+            "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/baa4cb8650f10d293b710922bfa201917f628491#diff-5d6a91cccac819769ec01b4da0d90677c4bc593879cdea6bda23f0706864d4b1"
+          }
+        },
+        {
+          "id": "b-fa76e7c03f",
+          "spans": [
+            {
+              "text": "Xal'atath",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-f23e3d21ad",
+              "spans": [
+                {
+                  "text": "Base",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-e55319885e",
+                  "spans": [
+                    {
+                      "text": "Fixed an issue with Xal'atath's Health Regeneration.",
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [],
+                  "meta": {
+                    "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/671932307996372d9be12604a75dd3e210b55cb6#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953"
+                  }
+                },
+                {
+                  "id": "b-91b40adec5",
+                  "spans": [
+                    {
+                      "text": "Shadow Mark [Q]",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-875e4d0f31",
+                      "spans": [
+                        {
+                          "text": "Fixed issues that caused Structures to be marked by Shadow Mark in unintended situations.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/697e7eb023666d98b91702ac7ee132070e01b465#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R44"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "b-01bf8a7ee7",
+                  "spans": [
+                    {
+                      "text": "Dark Heart Ritual [W]",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-7adc94b5a0",
+                      "spans": [
+                        {
+                          "text": "Fixed issues related to Dark Heart Ritual's self reveal logic.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/1949e31748ad46bf2984103b51e136c48b14aafd#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "b-7809903e2c",
+                  "spans": [
+                    {
+                      "text": "Void Volley [D]",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-628ccfaa37",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that caused Void Volley to gain progress when attacking a target with 1 Evasion charge remaining.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/3c1a92efd839b92d767c334c0f47958fc2674373#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R1291"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b-116f8e310f",
+              "spans": [
+                {
+                  "text": "Level 4",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-955a6e487b",
+                  "spans": [
+                    {
+                      "text": "Void Acolyte",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-e6b8f1829a",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that caused Void Acolyte to not empower Void Volley.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/ce574499382f52e290b059f2b42150a262267a0c#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b-777e7067a1",
+              "spans": [
+                {
+                  "text": "Level 7",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-fc288dfbb9",
+                  "spans": [
+                    {
+                      "text": "Void Summoner",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-1ecff24595",
+                      "spans": [
+                        {
+                          "text": "Fixed an issue that caused Void Summoner to not spawn the Void Minion at Xal'atath's position at cast time.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": [],
+                      "meta": {
+                        "dataLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/5d916018227093fb0119282989df12acf171acc2#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953R2360"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "meta": {
+            "hero": "Xal'atath",
+            "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/224be553165b6f5f0bfed284f33d77f40043da25#diff-a758f081cbae0d57bb2e453d4bfbfbba1b0914e49e5cf4f1ed1d9cbc06d1c953"
+          }
+        },
+        {
+          "id": "b-763698aa09",
+          "spans": [
+            {
+              "text": "Xul",
+              "strong": true,
+              "origin": "official"
+            }
+          ],
+          "children": [
+            {
+              "id": "b-eacb4581fe",
+              "spans": [
+                {
+                  "text": "Base",
+                  "strong": true,
+                  "origin": "official"
+                }
+              ],
+              "children": [
+                {
+                  "id": "b-95d32004fa",
+                  "spans": [
+                    {
+                      "text": "Bone Prison [E]",
+                      "strong": true,
+                      "origin": "official"
+                    }
+                  ],
+                  "children": [
+                    {
+                      "id": "b-576bc70cd3",
+                      "spans": [
+                        {
+                          "text": "Xul will no longer be revealed to the enemy if he is in the fog of war when Bone Prison activates.",
+                          "origin": "official"
+                        }
+                      ],
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "meta": {
+            "hero": "Xul"
+          }
+        }
+      ]
+    },
+    {
+      "type": "separator"
+    },
+    {
+      "type": "image",
+      "alt": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Additional changes found by Probius"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Cho",
+      "hero": "Cho",
+      "heroLink": "https://github.com/LawfulGremlin/probius-data-debug/commit/f3a27cb766b1e7b5a63ad99a1a2884cac6a6cd69#diff-919f7b0d59d9f9ef227a393db6dae03cd0ceb3f8c4b1800a00deb55f6d33e570"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "c-01338ead53",
+          "spans": [
+            {
+              "origin": "addition",
+              "label": true,
+              "text": "Probius addition — not in official notes"
+            },
+            {
+              "origin": "addition",
+              "text": "After Surging Fist ends, Cho's inner unit radius is now reset to 0.9375 instead of 1."
+            }
+          ],
+          "children": [],
+          "meta": {
+            "heroName": "Cho",
+            "target": "",
+            "tier": "T1",
+            "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/4a86af08b0199a41ce05c37f91b0fd904808797a#diff-919f7b0d59d9f9ef227a393db6dae03cd0ceb3f8c4b1800a00deb55f6d33e570R3609"
+          }
+        },
+        {
+          "id": "c-492b673b5d",
+          "spans": [
+            {
+              "origin": "addition",
+              "label": true,
+              "text": "Probius addition — not in official notes"
+            },
+            {
+              "origin": "addition",
+              "text": "Surging Fist (Q): Surging Fist's second activation is now a targeted command with a 500 range and 360-degree arc, quick-cast forced, that can be held continuously. The dash direction is now taken from the point where the player clicked or targeted, rather than from a tracked mouse position."
+            }
+          ],
+          "children": [],
+          "meta": {
+            "heroName": "Cho",
+            "target": "Surging Fist (Q)",
+            "tier": "T1",
+            "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/1064e4b1cf29623004f2fbefd5ecfcf3af81df75#diff-919f7b0d59d9f9ef227a393db6dae03cd0ceb3f8c4b1800a00deb55f6d33e570R36"
+          }
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Mercenaries and map units"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "id": "unit-TyrandeHarshMoonlight",
+          "spans": [
+            {
+              "text": "TyrandeHarshMoonlight",
+              "origin": "generated"
+            }
+          ],
+          "children": [
+            {
+              "id": "c-3863db90ef",
+              "spans": [
+                {
+                  "origin": "addition",
+                  "label": true,
+                  "text": "Probius addition — not in official notes"
+                },
+                {
+                  "origin": "addition",
+                  "text": "The Harsh Moonlight talent, which modified Sentinel Shot, has been removed. The Sentinel Shot button's tooltip line for it and the check for it can no longer apply."
+                }
+              ],
+              "children": [],
+              "meta": {
+                "heroName": "TyrandeHarshMoonlight",
+                "target": "",
+                "tier": "T1",
+                "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/96e3063d7498cf06e64d6795a3a757ded9ba87b4#diff-3a9093d46af55787989ffc753945827ea6351c39acc05f16f80b432b868302f6L3"
+              }
+            }
+          ]
+        },
+        {
+          "id": "unit-TyrandeMoonlitArrows",
+          "spans": [
+            {
+              "text": "TyrandeMoonlitArrows",
+              "origin": "generated"
+            }
+          ],
+          "children": [
+            {
+              "id": "c-892d0d965f",
+              "spans": [
+                {
+                  "origin": "addition",
+                  "label": true,
+                  "text": "Probius addition — not in official notes"
+                },
+                {
+                  "origin": "addition",
+                  "text": "The Moonlit Arrows talent for Light of Elune has been removed from the game data. Its tooltip text on Light of Elune can no longer appear."
+                }
+              ],
+              "children": [],
+              "meta": {
+                "heroName": "TyrandeMoonlitArrows",
+                "target": "",
+                "tier": "T1",
+                "link": "https://github.com/LawfulGremlin/probius-data-debug/commit/96e3063d7498cf06e64d6795a3a757ded9ba87b4#diff-3a9093d46af55787989ffc753945827ea6351c39acc05f16f80b432b868302f6L7"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "appendix": {
+    "blocks": [
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Coverage of the official notes"
+      },
+      {
+        "type": "para",
+        "spans": [
+          {
+            "text": "90 game-data claims compared with the official section: covered 63, conflicting 2, absent 25; 3 official bullets have no related claim.",
+            "origin": "generated"
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Source-level changes not interpreted"
+      },
+      {
+        "type": "para",
+        "spans": [
+          {
+            "text": "6 changes in 2 groups could not be tied to a player-facing statement.",
+            "origin": "generated"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "id": "g-ceb2c685a0",
+            "spans": [
+              {
+                "text": "Lúcio (1)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-c821afa9da",
+                "spans": [
+                  {
+                    "text": "Heavy Casters: The effect that cancels Push Off's enemy-search (used for Heavy Casters' first-hit stun) no longer names the casting unit as its search location. It still removes one Push Off search within 1.25 range, requiring the same caster. The search is started with Push Off itself, and nothing in the data refers to this cancel effect, so what location it now uses and whether Heavy Casters behaves differently cannot be determined.",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "g-cb67d16c49",
+            "spans": [
+              {
+                "text": "Xal'atath (5)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-415e0c9edd",
+                "spans": [
+                  {
+                    "text": "Xal'atath: Xal'atath's base Health Regeneration is now tied to her base Health, at 1/480 of it per second, instead of the fixed 2.6484 per second. Whether this changes the starting value depends on her base Health, which is not shown here.",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-cf7f6acaf7",
+                "spans": [
+                  {
+                    "text": "Unstable Core: The per-level damage scaling of 4% for Unstable Core now applies to the effect named XalatathUnstableCoreDamage instead of XalatathUnstableCoreFireDamage. The new effect exists and is a hidden damage effect whose amount comes from a constant. The scaling value is unchanged at 4% per level. It is not yet clear whether the old effect still exists or dealt the pool damage, so a change in actual damage scaling cannot be confirmed or ruled out.",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-128e824c66",
+                "spans": [
+                  {
+                    "text": "Harbinger's Consumption: New effect: each enemy Hero hit reduces a Void Eruption cooldown by 10 seconds when the talent is taken, matching the tooltip. It is still open whether this reaches the reworked Void Eruption that the hero now uses, because the effect points at the older Void Eruption ability.",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-b752578010",
+                "spans": [
+                  {
+                    "text": "Dark Heart Ritual: The Dark Heart now tracks the units it damages with the generic summoned-unit trackers instead of the Shadow Mark trackers. Every second, and when it is summoned, its link buff now also creates a persistent effect on a damaged unit, but only if the Dark Heart has damaged at least one unit. That persistent only runs an empty dummy effect, and nothing else in the data refers to that dummy. No change to damage, reveal or other results is visible, so any effect would have to come from script code.",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-af1826e000",
+                "spans": [
+                  {
+                    "text": "Dark Heart Ritual: Enemies hit by the Dark Heart's damage link are now also recorded in the Dark Heart's list of damaged units (a generic list kept by summoned units, holding up to 15 units, the oldest being replaced when full). The Dark Heart already carried this list, and it is also on Void Minions, Arthas' Ghouls and Anub'arak's Beetles. No change to damage, slow or other numbers is visible. What the game does with the list for the Dark Heart is not shown by the given data.",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Collection and cosmetics"
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "id": "g-1c62add68a",
+            "spans": [
+              {
+                "text": "sapper.xml: 4 changed",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-f420718095",
+            "spans": [
+              {
+                "text": "artanisdata.xml: 2 changed",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-2f26d106bb",
+            "spans": [
+              {
+                "text": "jainadata.xml: 1 changed",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-74da71670e",
+            "spans": [
+              {
+                "text": "dryaddata.xml: 5 changed",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-f7af1ef449",
+            "spans": [
+              {
+                "text": "medivhdata.xml: 1 added",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-029674892b",
+            "spans": [
+              {
+                "text": "medivhbasedata.xml: 1 added",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-6c2af401a0",
+            "spans": [
+              {
+                "text": "xalatathdata.xml: 5 added, 13 changed, 2 removed",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-24adb32fd5",
+            "spans": [
+              {
+                "text": "xalatathbasedata.xml: 1 added",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-a4f16146c0",
+            "spans": [
+              {
+                "text": "xalatathvoideruptionv2data.xml: 47 added",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Assets"
+      },
+      {
+        "type": "para",
+        "spans": [
+          {
+            "text": "9 asset paths changed.",
+            "origin": "generated"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "id": "g-e8390e7b2c",
+            "spans": [
+              {
+                "text": "core.stormmod/base.stormdata: 0 added, 2 changed, 0 removed (bin 2)",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-22c10af0b7",
+            "spans": [
+              {
+                "text": "heroes.stormmod/base.stormassets: 0 added, 1 changed, 0 removed (m3 1)",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-dcc3a3b92a",
+            "spans": [
+              {
+                "text": "heroes.stormmod/enus.stormassets: 0 added, 2 changed, 0 removed (fxe 2)",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-6f609cda7b",
+            "spans": [
+              {
+                "text": "heromods/chogall.stormmod: 0 added, 2 changed, 0 removed ((none) 2)",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-8bfc3f0cdc",
+            "spans": [
+              {
+                "text": "heromods/xalatath.stormmod: 0 added, 2 changed, 0 removed ((none) 2)",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Coverage"
+      },
+      {
+        "type": "para",
+        "spans": [
+          {
+            "text": "75 changed paths; claims: 90 player-facing, 0 from game data, 6 not interpreted, 14 excluded or duplicate.",
+            "origin": "generated"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "id": "g-6406b979b5",
+            "spans": [
+              {
+                "text": "asset-index: 9 paths, 8 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-028a8195e0",
+            "spans": [
+              {
+                "text": "hero-structured: 9 paths, 9 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-a8e0086b9e",
+            "spans": [
+              {
+                "text": "layout-ui: 1 path, 0 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-d1af89916a",
+            "spans": [
+              {
+                "text": "metadata: 8 paths, 0 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-23f3b77158",
+            "spans": [
+              {
+                "text": "other: 2 paths, 0 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-0f0edcc73d",
+            "spans": [
+              {
+                "text": "script: 4 paths, 0 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-3ae7777fdb",
+            "spans": [
+              {
+                "text": "strings: 5 paths, 5 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-299ce0248e",
+            "spans": [
+              {
+                "text": "tooltip-derived: 2 paths, 0 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-cf973cfeb3",
+            "spans": [
+              {
+                "text": "unit-structured: 2 paths, 1 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          },
+          {
+            "id": "g-69efd17167",
+            "spans": [
+              {
+                "text": "xml-catalog: 33 paths, 26 with claims",
+                "origin": "generated"
+              }
+            ],
+            "children": []
+          }
+        ]
+      },
+      {
+        "type": "para",
+        "spans": [
+          {
+            "text": "Changed paths without claims, by reason:",
+            "origin": "generated"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "items": [
+          {
+            "id": "g-ab7da1be98",
+            "spans": [
+              {
+                "text": "no semantic difference after flattening (6)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-aabf707273",
+                "spans": [
+                  {
+                    "text": "heroes-mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/chendata/chendata.xml",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-2b5bb2676c",
+                "spans": [
+                  {
+                    "text": "heroes-mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/tyrandedata/tyrandedata.xml",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-7359245ca9",
+                "spans": [
+                  {
+                    "text": "heroes-mods/heroesdata.stormmod/base.stormdata/gamedata/heroes/utherdata/utherdata.xml",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "g-9d0c014016",
+            "spans": [
+              {
+                "text": "script, not interpreted (4)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-f7130a7b61",
+                "spans": [
+                  {
+                    "text": "heroes-mods/heroesdata.stormmod/base.stormdata/triggerlibs/uilib.galaxy",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-a24a969c76",
+                "spans": [
+                  {
+                    "text": "heroes-mods/heromods/chogall.stormmod/base.stormdata/libhcho.galaxy",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-2aa9562624",
+                "spans": [
+                  {
+                    "text": "heroes-mods/heromods/xalatath.stormmod/base.stormdata/libhxal.galaxy",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "g-4a6942691c",
+            "spans": [
+              {
+                "text": "not interpreted (2)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-600e545aa8",
+                "spans": [
+                  {
+                    "text": "heroes-mods/heromods/chogall.stormmod/triggers.version",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-b36af7623b",
+                "spans": [
+                  {
+                    "text": "heroes-mods/heromods/xalatath.stormmod/triggers.version",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "g-3b9c94d95d",
+            "spans": [
+              {
+                "text": "tooltip-derived duplicate of hero JSON (2)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-62c4e708a9",
+                "spans": [
+                  {
+                    "text": "heroes-talents/.tooltip_markup.json",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              },
+              {
+                "id": "g-f6cc323a5e",
+                "spans": [
+                  {
+                    "text": "heroes-talents/.tooltip_simple.json",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "g-c9837c56e5",
+            "spans": [
+              {
+                "text": "asset index (1)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-80fce2e6cc",
+                "spans": [
+                  {
+                    "text": "heroes-mods/.files/_build.txt",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "g-6007681633",
+            "spans": [
+              {
+                "text": "include list (1)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-0b736eaa75",
+                "spans": [
+                  {
+                    "text": "heroes-mods/heromods/xalatath.stormmod/base.stormdata/gamedata.xml",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "g-4cc34ba5e5",
+            "spans": [
+              {
+                "text": "layout or interface file, not interpreted (1)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-4ab0a18246",
+                "spans": [
+                  {
+                    "text": "heroes-mods/core.stormmod/base.stormdata/ui/layout/ui/channelbars.stormlayout",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "g-034b8e69a9",
+            "spans": [
+              {
+                "text": "version-renamed unit data, compared by content (1)",
+                "origin": "generated"
+              }
+            ],
+            "children": [
+              {
+                "id": "g-4d9d806f14",
+                "spans": [
+                  {
+                    "text": "heroes-talents/unitdata_2.57.0.98348.json",
+                    "origin": "generated"
+                  }
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "coverage": {
+      "claims": {
+        "c-492b673b5d": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-01338ead53": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-9ff3eccf7a": {
+          "status": "covered",
+          "bulletId": "b-9a4c9aa5bb"
+        },
+        "c-f38c4f2ffb": {
+          "status": "covered",
+          "bulletId": "b-d4e726182c"
+        },
+        "c-8020f6679f": {
+          "status": "covered",
+          "bulletId": "b-ed86e8dccd"
+        },
+        "c-e5e3d515c9": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-d29aa009a9": {
+          "status": "covered",
+          "bulletId": "b-c8ae7e629b"
+        },
+        "c-60ea1b0c34": {
+          "status": "covered",
+          "bulletId": "b-fffcfb2b47",
+          "note": "related"
+        },
+        "c-ecd4c65598": {
+          "status": "covered",
+          "bulletId": "b-6258822e58"
+        },
+        "c-a4f5698b15": {
+          "status": "covered",
+          "bulletId": "b-c8891ea87f"
+        },
+        "c-d32bc5a0c2": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-afee0b9c8a": {
+          "status": "covered",
+          "bulletId": "b-e133502b59",
+          "note": "related"
+        },
+        "c-b056412332": {
+          "status": "covered",
+          "bulletId": "b-83e6bd77ea",
+          "note": "related"
+        },
+        "c-52e2ffff8a": {
+          "status": "covered",
+          "bulletId": "b-84755cc3e0"
+        },
+        "c-a963a48586": {
+          "status": "covered",
+          "bulletId": "b-84755cc3e0"
+        },
+        "c-3f747c3feb": {
+          "status": "covered",
+          "bulletId": "b-eb23c54bfb"
+        },
+        "c-27bae075e6": {
+          "status": "covered",
+          "bulletId": "b-6820005001"
+        },
+        "c-d58648b6a0": {
+          "status": "covered",
+          "bulletId": "b-3640e66833"
+        },
+        "c-29ec94f579": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-af9008372a": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-4b92a1723c": {
+          "status": "covered",
+          "bulletId": "b-4519086b65"
+        },
+        "c-398735bac1": {
+          "status": "covered",
+          "bulletId": "b-0fc01b2052"
+        },
+        "c-6fa551a8a1": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-5d57f69b67": {
+          "status": "covered",
+          "bulletId": "b-daabf689f7"
+        },
+        "c-bffbcbdd5e": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-1fbc36fd6b": {
+          "status": "covered",
+          "bulletId": "b-eb8842e283"
+        },
+        "c-b336b1e7fa": {
+          "status": "covered",
+          "bulletId": "b-bc525a5b3a"
+        },
+        "c-aa0f6f2387": {
+          "status": "covered",
+          "bulletId": "b-2d8f74709d"
+        },
+        "c-b3e8287f59": {
+          "status": "covered",
+          "bulletId": "b-d7054b842c"
+        },
+        "c-8e849e869e": {
+          "status": "covered",
+          "bulletId": "b-c0320749d7",
+          "note": "related"
+        },
+        "c-29943aaffc": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-b92ef3b72a": {
+          "status": "conflicting",
+          "bulletId": "b-a30ca02bb5"
+        },
+        "c-59e1c498af": {
+          "status": "conflicting",
+          "bulletId": "b-a30ca02bb5"
+        },
+        "c-9bb255abe8": {
+          "status": "covered",
+          "bulletId": "b-210ae5d155"
+        },
+        "c-ff1d26f2ae": {
+          "status": "covered",
+          "bulletId": "b-0e0d5a8bc9"
+        },
+        "c-ebac237bf7": {
+          "status": "covered",
+          "bulletId": "b-4d6618d65d"
+        },
+        "c-e97887a637": {
+          "status": "covered",
+          "bulletId": "b-63f434ce6f"
+        },
+        "c-714ef8b787": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-abb9f24c79": {
+          "status": "covered",
+          "bulletId": "b-f29bd4af88"
+        },
+        "c-00682d24ea": {
+          "status": "covered",
+          "bulletId": "b-7559aa9d25"
+        },
+        "c-ab6f6a8afb": {
+          "status": "covered",
+          "bulletId": "b-145faa0bc3"
+        },
+        "c-25a2558221": {
+          "status": "covered",
+          "bulletId": "b-6f681411f8"
+        },
+        "c-7c5a1795eb": {
+          "status": "covered",
+          "bulletId": "b-c0dcb2dc79"
+        },
+        "c-fb6d2dc983": {
+          "status": "covered",
+          "bulletId": "b-13fcedf4ec",
+          "note": "related"
+        },
+        "c-7b6b61bbe8": {
+          "status": "covered",
+          "bulletId": "b-298c6e53f1",
+          "note": "related"
+        },
+        "c-3863db90ef": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-892d0d965f": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-41939cfa5c": {
+          "status": "covered",
+          "bulletId": "b-cb423cdc75"
+        },
+        "c-c9b20a1f2f": {
+          "status": "covered",
+          "bulletId": "b-0f5774f2da"
+        },
+        "c-b4be69cbcd": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-c66825c8d3": {
+          "status": "covered",
+          "bulletId": "b-c0fd2f338a"
+        },
+        "c-ae9a1b9f86": {
+          "status": "covered",
+          "bulletId": "b-cf3b94e7f6"
+        },
+        "c-79f9ffa7d2": {
+          "status": "covered",
+          "bulletId": "b-af17585b17"
+        },
+        "c-d267f88ec0": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-4b92dfd54d": {
+          "status": "covered",
+          "bulletId": "b-33ddc06c11"
+        },
+        "c-cb5591617b": {
+          "status": "covered",
+          "bulletId": "b-feb1cd5f34"
+        },
+        "c-26570ac759": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-c10d414209": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-f776994780": {
+          "status": "covered",
+          "bulletId": "b-e55319885e",
+          "note": "related"
+        },
+        "c-00104fc804": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-f35303c4ea": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-faa3f42e82": {
+          "status": "covered",
+          "bulletId": "b-d799da8816"
+        },
+        "c-111cd2ac9b": {
+          "status": "covered",
+          "bulletId": "b-84fee14f24"
+        },
+        "c-fa298ad2d0": {
+          "status": "covered",
+          "bulletId": "b-ddf6ca9713"
+        },
+        "c-6fbb82ca82": {
+          "status": "covered",
+          "bulletId": "b-8264cd1823"
+        },
+        "c-1979426b67": {
+          "status": "covered",
+          "bulletId": "b-7adc94b5a0",
+          "note": "related"
+        },
+        "c-b97b5d6224": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-714cd80fc2": {
+          "status": "covered",
+          "bulletId": "b-566d477f7b"
+        },
+        "c-4fac200509": {
+          "status": "covered",
+          "bulletId": "b-4c9744c5e6"
+        },
+        "c-044c4809dd": {
+          "status": "covered",
+          "bulletId": "b-e20643c202"
+        },
+        "c-b83bc8a1a1": {
+          "status": "covered",
+          "bulletId": "b-a3afe54d04"
+        },
+        "c-8c41e34f48": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-a702f2b7f5": {
+          "status": "covered",
+          "bulletId": "b-e55319885e",
+          "note": "related"
+        },
+        "c-4077db1b5a": {
+          "status": "covered",
+          "bulletId": "b-6873dbb474"
+        },
+        "c-4b73f0e82f": {
+          "status": "covered",
+          "bulletId": "b-ee0f95a4ec"
+        },
+        "c-76ef213c58": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-2b6beadc9c": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-a0d01683ab": {
+          "status": "covered",
+          "bulletId": "b-5040fd97b9"
+        },
+        "c-c366d439d9": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-c1fb30b5c9": {
+          "status": "covered",
+          "bulletId": "b-9f6ac19343"
+        },
+        "c-3ec0214a0e": {
+          "status": "covered",
+          "bulletId": "b-628ccfaa37",
+          "note": "related"
+        },
+        "c-c9679fe1db": {
+          "status": "covered",
+          "bulletId": "b-e6b8f1829a",
+          "note": "related"
+        },
+        "c-e60ce3b5a4": {
+          "status": "covered",
+          "bulletId": "b-566d477f7b"
+        },
+        "c-bbd3b99de5": {
+          "status": "covered",
+          "bulletId": "b-1ecff24595"
+        },
+        "c-b2bd3a353e": {
+          "status": "covered",
+          "bulletId": "b-e2cc65f4eb"
+        },
+        "c-9bac4ea482": {
+          "status": "covered",
+          "bulletId": "b-2258cfe003"
+        },
+        "c-8b19e6658d": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-6e0fee71c5": {
+          "status": "absent",
+          "bulletId": null
+        },
+        "c-adb487e598": {
+          "status": "covered",
+          "bulletId": "b-78802e2f3c"
+        },
+        "c-f5848310de": {
+          "status": "covered",
+          "bulletId": "b-307452aa08"
+        }
+      },
+      "officialOnly": [
+        {
+          "bulletId": "b-4ab842b07a",
+          "text": "Fixed an issue with the death icon at certain resolutions. Begone pesky pixel!"
+        },
+        {
+          "bulletId": "b-921065ee32",
+          "text": "Fixed an issue that caused Wrath of Heaven's full Spell Power bonus to apply to healing."
+        },
+        {
+          "bulletId": "b-875e4d0f31",
+          "text": "Fixed issues that caused Structures to be marked by Shadow Mark in unintended situations."
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "label": "Blizzard: Heroes of the Storm PTR Patch Notes - November 9, 2026",
+      "url": "https://news.blizzard.com/en-us/article/24317084/heroes-of-the-storm-ptr-patch-notes-november-9-2026",
+      "observedAt": "2026-11-09T19:03:38Z"
+    },
+    {
+      "label": "LawfulGremlin/probius-data-debug 2.57.0.98348...2.57.1.98644 (PTR data changes)",
+      "url": "https://github.com/LawfulGremlin/probius-data-debug/compare/v2.57.0.98348...v2.57.1.98644",
+      "observedAt": "2026-11-09T18:37:23Z"
+    }
+  ],
+  "generatedAt": "2026-11-14T20:38:49Z",
+  "generator": {
+    "comparator": 11,
+    "parser": 1,
+    "prompts": 3,
+    "render": 14
+  }
+}

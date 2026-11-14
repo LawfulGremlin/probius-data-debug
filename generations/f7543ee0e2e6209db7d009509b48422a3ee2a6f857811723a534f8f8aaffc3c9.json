@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f7543ee0e2e6209db7d009509b48422a3ee2a6f857811723a534f8f8aaffc3c9",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "889f9dbc853bbe73cdac331a3ca5cf4c89a39925d7c75feb20488e5751d125fa",
+  "output": {
+    "verdict": "conflict",
+    "explanation": "The new build matches the bullet's end value: MeiOWIcing CastIntroTime is now 0.5. But the old value in the data is 0.125, not 0.625, so the data shows a cast delay increase from 0.125 to 0.5. The bullet claims a reduction from 0.625 to 0.5. Nothing in the entries I checked supplies 0.625 or a second cast time. The parent StormSkillshotDashParent has no cast time. MeiOWIcingPrepSet and MeiOWIcingPrepBuff add no delay (the prep buff has no duration). The dash buff duration went from 0.9375 to 0.875, which does not fit either. No sum of these values gives 0.625 or a net reduction, so the bullet's direction and old value contradict the data.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 7433,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 641,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 919,
+    "output_tokens_details": {
+      "thinking_tokens": 639
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.02412,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UYgGjPE1Fe6vryXNw2",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

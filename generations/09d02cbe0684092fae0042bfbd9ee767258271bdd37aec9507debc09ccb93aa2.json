@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "genKey": "09d02cbe0684092fae0042bfbd9ee767258271bdd37aec9507debc09ccb93aa2",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "9f13dd5af49e5fc024269a7b758eb57d9db68f86ac94384dca734cc28df8324b",
+  "output": {
+    "verdict": "uncertain",
+    "explanation": "The data shows CastIntroTime on MeiOWIcing rising from 0.125 to 0.5 s. That is an increase, so on its own it does not match a bullet saying 'reduced from 0.625 to 0.5'. The bullet could still be right if the old 0.625 s was the intro time plus a second 0.5 s delay that no longer applies (0.125 + 0.5 = 0.625), and the new value is the intro time alone (0.5). No such second delay appears in the entries shown. The slide duration change (0.9375 to 0.875) does not bear on cast time. The prep and initial effect sets only reference other effects, so I am looking at those for a delay or a period that could explain 0.625.",
+    "lookups": [
+      {
+        "id": "MeiOWIcingPrepBuffApplyBehavior",
+        "mode": "entry"
+      },
+      {
+        "id": "MeiOWIcingDashBuffApplyBehavior",
+        "mode": "entry"
+      },
+      {
+        "id": "MeiOWIcing",
+        "mode": "entry"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6424,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 641,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1026,
+    "output_tokens_details": {
+      "thinking_tokens": 679
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.023172,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UXzMdcbiX1vuaJrWQM",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

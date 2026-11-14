@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "genKey": "bd525542f42f6f5067e507b5b5f6bd4f747836cdb0909ccdd37e753d813fe606",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "541069af2e3676bc92f7fbf7029ff15a5fe09ff3ac3995d65200ee4e327b88e1",
+  "output": {
+    "verdict": "confirmed",
+    "explanation": "Both weapon missile actions and launch effects now point at XalatathWeaponMissilesImpactSwitch (E76, E77, E98, E99). The switch (E201) sends TargetIsHero to XalatathWeaponMissilesHeroImpactSet (E199). That set runs the normal impact set and then, on every hit, XalatathVoidVolleyChargeIncrementTokenCount plus the duration-controller and primed behaviors. So each Basic Attack on a Hero gives 1 charge. All other targets go to XalatathWeaponMissilesNonHeroImpactSet (E200), which runs the normal impact set and then XalatathVoidVolleyNonHeroChargeSwitch (E198). The first hit has no caster marker, so the default case applies the hidden marker (E195, E193) and gives no charge. The second hit finds the marker (E194), so the complete set (E197) increments the charge token and removes the marker (E196). The result is 1 charge per 2 non-Hero Basic Attacks, which matches the bullet. The old E179 charge set is no longer in the impact set (E100), so the removed blinded/evading validator does not affect the charge rate described in the bullet.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 4466,
+    "cache_creation_input_tokens": 641,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 641
+    },
+    "output_tokens": 598,
+    "output_tokens_details": {
+      "thinking_tokens": 176
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.017476,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3U9qLHi36D53irWQEi1",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

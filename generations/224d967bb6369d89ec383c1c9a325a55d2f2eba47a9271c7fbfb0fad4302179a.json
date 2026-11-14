@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "genKey": "224d967bb6369d89ec383c1c9a325a55d2f2eba47a9271c7fbfb0fad4302179a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1465108222e27f924036c2193f6553b1667e4a3018682d0daf519195d89f7ea3",
+  "output": {
+    "items": [
+      {
+        "subject": "Xal'atath",
+        "kind": "gameplay",
+        "text": "Xal'atath's Health Regeneration no longer increases by 4% per level.",
+        "basis": "E163 removes the LevelScalingArray Modification for Unit HeroXalatath, Field LifeRegenRate, Value 0.04.",
+        "entries": [
+          "E163"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "unclear",
+        "text": "Xal'atath's base Health Regeneration is now tied to her base Health, at 1/480 of it per second, instead of the fixed 2.6484 per second. Whether this changes the starting value depends on her base Health, which is not shown here.",
+        "basis": "E171 changes LifeRegenRate from 2.6484 to $XalatathLifeRegen, which is /($XalatathLife 480). The new value equals $XalatathLife / 480. It matches the old value only if $XalatathLife is about 1271.2 (2.6484 * 480), and that value is not in the data given.",
+        "entries": [
+          "E171"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathLife",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 10426,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1084,
+    "output_tokens_details": {
+      "thinking_tokens": 672
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.031867,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UPi1AVsRmNWLaYupf4",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

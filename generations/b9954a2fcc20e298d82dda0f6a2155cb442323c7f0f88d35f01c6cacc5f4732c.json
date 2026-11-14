@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b9954a2fcc20e298d82dda0f6a2155cb442323c7f0f88d35f01c6cacc5f4732c",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "94a84e5c10e6b4b5fc056112967d41a092c9b651cb2822c1c45c32d8105179ed",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "The flight paths of the six Void Volley missiles (inner, middle and outer, left and right) were changed. The final fast-flight stage now lasts 0.75 seconds. A new 0.5 second stage with a very high turn rate follows it. Previously that stage had no time limit. The data does not show how this affects the missiles' range, hit timing or damage.",
+        "basis": "In E56-E61 the last MotionPhase (Speed 50, MaxSpeed 50, YawPitchRoll 720) now has Timeout 0.75 and Outro -1,-1. A new phase follows it with Speed 50, Acceleration 80, YawPitchRoll 5759, IgnoresClearanceChecks 1 and Timeout 0.5. The movers are used only by the CUnit XalatathVoidVolley2Missile{Inner,Outer}{Left,Right} missile units, which carry the XalatathVoidVolley2MissileBehaviorUnitTracker behavior. Nothing seen shows how the missiles are removed, how they deal damage, or what happens when the movers run out of phases.",
+        "entries": [
+          "E56",
+          "E57",
+          "E58",
+          "E59",
+          "E60",
+          "E61"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidVolley2MissileBehaviorUnitTracker",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidVolley2MissileInnerLeft",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidVolley2MissileOuterLeft",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 8039,
+    "cache_creation_input_tokens": 1748,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1748
+    },
+    "output_tokens": 974,
+    "output_tokens_details": {
+      "thinking_tokens": 429
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.03281,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3U5VTrFxyGnG1ibF26i",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

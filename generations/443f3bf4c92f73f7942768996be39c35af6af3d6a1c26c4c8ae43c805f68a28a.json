@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "443f3bf4c92f73f7942768996be39c35af6af3d6a1c26c4c8ae43c805f68a28a",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "bd75f1ae9deccc28b634e11f760a0c87fd1c2f61a47caafe93fa4b1483164e55",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect: the changes only move when the Goblin Sapper's impact warning is created and removed and shorten how long it is shown.",
+        "basis": "The CreatePersistent effects have no periodic or other effects, only an actor Create/Destroy trigger change, a LaunchEffect hook and a shorter ExpireDelay. The damage and missile effects are unchanged."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "No gameplay effect: this only changes when party frame ally pings are allowed, not any combat or game rules.",
+        "basis": "The change swaps a ping-blocking condition from slowed units to units in a special death state. Pings are communication only and do not alter simulation state."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2239,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 781,
+    "output_tokens_details": {
+      "thinking_tokens": 524
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.012344,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3US2KYcEhupGvFdoSb1",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

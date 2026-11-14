@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "011d8445bc33aa5c7585039d2f06be72fd445187748a1466e5f038f855833585",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "be002d374cc0fdb262febaccf5dfeede8e614caa71590553200af016220fd62f",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Step",
+        "kind": "internal",
+        "text": "No change to Void Step's behavior is visible. The Void Step caster behavior now inherits from a generic armor template that sets no armor values, so it grants no Armor by itself.",
+        "basis": "E143 adds parent=\"StormArmor\" to XalatathVoidStepCasterBehavior. The StormArmor entry only contains ArmorModification StackCount=\"1\" and no armor amounts, so it adds no Armor. The AbilLinkDisableArray rename to XalatathVoidEruptionV2 in the same entry is a separate change. The data does not show the effect of the new parent beyond the template itself.",
+        "entries": [
+          "E143"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5430,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 974,
+    "output_tokens_details": {
+      "thinking_tokens": 708
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.020775,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3URL4bwju4LwKJghSKG",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

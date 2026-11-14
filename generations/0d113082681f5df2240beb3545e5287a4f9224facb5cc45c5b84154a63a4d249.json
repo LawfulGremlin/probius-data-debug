@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0d113082681f5df2240beb3545e5287a4f9224facb5cc45c5b84154a63a4d249",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "6b4ec8130d76a54135cc6a7798af964a43d42485870ff25de29b5e6c6d2457be",
+  "output": {
+    "items": [
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The per-level damage scaling of 4% for Unstable Core now applies to the effect named XalatathUnstableCoreDamage instead of XalatathUnstableCoreFireDamage. The new effect exists and is a hidden damage effect whose amount comes from a constant. The scaling value is unchanged at 4% per level. It is not yet clear whether the old effect still exists or dealt the pool damage, so a change in actual damage scaling cannot be confirmed or ruled out.",
+        "basis": "E163 LevelScalingArray: Effect entry XalatathUnstableCoreFireDamage replaced by XalatathUnstableCoreDamage, Field Amount, Value 0.04 unchanged. The requested effect CEffectDamage XalatathUnstableCoreDamage (parent StormSpell, Amount=$XalatathUnstableCoreDamage, Visibility Hidden) exists in the new build. It was not listed as added, so it probably existed before. Whether XalatathUnstableCoreFireDamage still exists, and what refers to each effect, is not shown.",
+        "entries": [
+          "E163"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreFireDamage",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathUnstableCoreDamage",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 8478,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1437,
+    "output_tokens_details": {
+      "thinking_tokens": 957
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.031501,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UQSEtzgrKNKYhfEUZ4",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

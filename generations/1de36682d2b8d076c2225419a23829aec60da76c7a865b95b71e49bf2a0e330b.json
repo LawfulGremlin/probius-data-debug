@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "genKey": "1de36682d2b8d076c2225419a23829aec60da76c7a865b95b71e49bf2a0e330b",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "8bf74709f4589b4b5909939b1682994e989d9ad16397e7498a8208c1db639361",
+  "output": {
+    "items": [
+      {
+        "subject": "Goblin Sapper",
+        "kind": "gameplay",
+        "text": "Goblin Sapper ranged attacks aimed at a target closer than 0.5 range to the Sapper now launch their missile from a point 0.5 forward of the Sapper.",
+        "basis": "New CEffectSwitch (MercLaner/MercDefenderGoblinSapperWeaponLaunchMissileSwitch) uses validator MercSapperWeaponMinimumDistanceCast (CompareRange LT 0.5). If it passes, the switch runs a new LaunchMissile child with LaunchOffset Y=0.5; otherwise the default missile runs. The launch sets now point to the switch, and the attack actions create an actor event on the offset launch.",
+        "entries": [
+          "E74",
+          "E75",
+          "E78",
+          "E83",
+          "E86",
+          "E87",
+          "E88",
+          "E89",
+          "E90"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Goblin Sapper",
+        "kind": "cosmetic",
+        "text": "The Goblin Sapper's ranged attack impact warning is now created when the missile launches and is removed when the warning effect ends, instead of when the damage lands. Its duration is reduced from 1.25 to 1.125 seconds.",
+        "basis": "The warning CreatePersistent effects move from the launch set to LaunchEffect on the missiles. ExpireDelay 1.25 -> 1.125, and they gain WhichLocation (the launch set), PersistUntilDestroyed=1, PeriodicPeriodArray 0.0625 and PeriodicValidator SourceNotDead. The warning actors now Destroy on the persistent's Stop instead of on the Damage effect's Start.",
+        "entries": [
+          "E76",
+          "E77",
+          "E79",
+          "E80",
+          "E81",
+          "E82"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "TyrandeHarshMoonlight",
+        "kind": "unclear",
+        "text": "The Harsh Moonlight talent entry for Tyrande (linked to Sentinel Shot) was removed.",
+        "basis": "CTalent TyrandeHarshMoonlight removed (Face TyrandeHarshMoonlight, Abil TyrandeSentinelShot). It is unclear whether other data still uses it.",
+        "entries": [
+          "E84"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "TyrandeHarshMoonlight",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "TyrandeMoonlitArrows",
+        "kind": "unclear",
+        "text": "The Moonlit Arrows talent entry for Tyrande (linked to Light of Elune) was removed.",
+        "basis": "CTalent TyrandeMoonlitArrows removed (Face TyrandeMoonlitArrows, Abil TyrandeLightofElune). It is unclear whether other data still uses it.",
+        "entries": [
+          "E85"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "TyrandeMoonlitArrows",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "",
+        "kind": "cosmetic",
+        "text": "Party frame ally pings are now blocked for units in a special death state instead of units that are slowed.",
+        "basis": "uilib.galaxy libUIUI_gf_PartyFrameAllyPing: the check changed from c_behaviorCategorySlow to c_behaviorCategorySpecialDeathState. This is a UI script with no E entry.",
+        "entries": [],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5624,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2082,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 904
+    }
+  },
+  "usd": 0.032232,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UE4nncdeSxNjtUkHN1",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

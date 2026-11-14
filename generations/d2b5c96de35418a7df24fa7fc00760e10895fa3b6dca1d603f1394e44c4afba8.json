@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d2b5c96de35418a7df24fa7fc00760e10895fa3b6dca1d603f1394e44c4afba8",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ed973c87dc41371a7b5c55c2d16f529dde1abb3ce9463a1be1724851e47b04ee",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Void Eruption has been reworked into a new channeled version. It is now cast as a channel that can be launched after 0.25 seconds and reaches full charge at 2.25 seconds. A separate cancel button ends the channel. The old version was a targeted cast with a 10 second cooldown penalty if interrupted; no such penalty appears on the new version. The Orb travels 16.5 range in 2 seconds. Its contact radius grows from 1 to 4 as it charges. It deals 90 contact damage every 0.25 seconds and a 320 explosion, plus charge bonuses of up to 75% contact damage and 110% explosion damage. Energy cost (80 Mana) and cooldown (75 seconds) are unchanged. Per-level damage scaling (4%) now applies to the new damage effects. Void Eruption stays disabled during Void Step and Void Convergence. Harbinger's Consumption still reduces cooldown by 10 seconds per enemy Hero hit. The old damage values are not in the data shown, so no before and after is given for damage.",
+        "basis": "New XalatathVoidEruptionV2 and XalatathVoidEruptionV2Cancel replace XalatathVoidEruption in the hero HeroAbilArray, talent Abil, unit AbilArray and card layout, and in the Void Step and Void Convergence disable lists. Old XalatathVoidEruption: Energy 80, Cooldown 75, InterruptCost cooldown 10, QuickCastOnReleaseOnly. V2: Energy 80, Cooldown 75, channel cancelable, Cancel cooldown 0.5. Max channel 2.25, min 0.25, TokenMaxCount = floor(2.25/0.0625) = 36. FlightDamage = 360 / (1/0.25) = 90 per 0.25s. ExplosionDamage 320. Charge bonus +0.75 flight, +1.1 explosion. Flight radius 1 to 4. Travel distance 16.5, time 2. Harbinger's Consumption reduction 10. Level scaling 0.04 moved from the old Tier1-4 flight and final damage effects, and the orbital variants, to the V2 FlightDamage and ExplosionDamage effects.",
+        "entries": [
+          "E163",
+          "E164",
+          "E171",
+          "E143",
+          "E151",
+          "E290",
+          "E291",
+          "E292",
+          "E293",
+          "E294",
+          "E295",
+          "E237",
+          "E239",
+          "E241",
+          "E242",
+          "E243",
+          "E244",
+          "E245",
+          "E246",
+          "E247",
+          "E248",
+          "E252",
+          "E265",
+          "E266",
+          "E267",
+          "E268",
+          "E272",
+          "E273",
+          "E274",
+          "E275",
+          "E276",
+          "E282",
+          "E283",
+          "E284",
+          "E285",
+          "E286",
+          "E287",
+          "E288",
+          "E289"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says the Orb reaches maximum size after 2 seconds and that charging raises contact and explosion damage up to 90 and 320. The data gives a maximum channel of 2.25 seconds, with 90 and 320 as the base values. Charge bonuses of +75% and +110% on top would give about 157.5 and 672, if they apply to the base values."
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "gameplay",
+        "text": "Xal'atath's Health Regeneration no longer gains 4% per level from level scaling. Her base regeneration now comes from a shared constant instead of the fixed value 2.6484. Whether that constant changes the base value is not shown.",
+        "basis": "E163 removes the LevelScalingArray modification for HeroXalatath LifeRegenRate (0.04). E171 changes LifeRegenRate from 2.6484 to $XalatathLifeRegen, whose value is not in the diff.",
+        "entries": [
+          "E163",
+          "E171"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathLifeRegen",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "internal",
+        "text": "The level-scaling reference for the Unstable Core damage effect now points to a renamed effect. The scaling stays at 4% per level, so no change is shown.",
+        "basis": "E163 LevelScalingArray: XalatathUnstableCoreFireDamage renamed to XalatathUnstableCoreDamage, value 0.04 unchanged. No other lines show a behaviour change.",
+        "entries": [
+          "E163"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreDamage",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "unclear",
+        "text": "The Void Step caster behavior now inherits from the standard armor behavior. The data shown does not say what armor this grants, if any.",
+        "basis": "E143 adds parent=\"StormArmor\" to XalatathVoidStepCasterBehavior. The Void Eruption disable-list rename in the same entry is covered under Void Eruption.",
+        "entries": [
+          "E143"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormArmor",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 20321,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3897,
+    "output_tokens_details": {
+      "thinking_tokens": 2207
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.079787,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UMZRAeFqqfAX9jkMKj",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

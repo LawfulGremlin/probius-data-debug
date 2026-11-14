@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b57b2fa31e6314af33ec5fa429eab6970880aff78b270fb3393bb69fabebafa6",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "bfda6f08dc5503027bf7f0b6f38c534213394256580d50f1f47fe0dab62b04b9",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloak of Shadows",
+        "kind": "internal",
+        "text": "Cloak of Shadows now grants its 25 Spell Armor during Void Step's teleport through the talent modifying Void Step's caster effect. The value is 25 and matches the tooltip. The data shows no change in the amount.",
+        "basis": "E166 adds FlatModification entries on XalatathVoidStepCasterBehavior for ArmorSet[Hero/Merc/Monster/Summon/Structure/Minion].ArmorMitigationTable[Ability] with $XalatathCloakOfShadowsSpellArmorBonus = 25 (requested const). E143 gives the behavior parent StormArmor, which these armor modifications need. No earlier implementation is visible, so this is read as moving the same 25 Spell Armor to a different mechanism.",
+        "entries": [
+          "E166",
+          "E143"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "internal",
+        "text": "Void Step's teleport still disables Void Eruption. The disable now points at the Void Eruption ability the hero actually uses.",
+        "basis": "E143: AbilLinkDisableArray changed from XalatathVoidEruption to XalatathVoidEruptionV2. CHero Xalatath's HeroAbilArray lists XalatathVoidEruptionV2 with the Void Eruption button, so this is a reference update with the same intent.",
+        "entries": [
+          "E143"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 8537,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1849,
+    "output_tokens_details": {
+      "thinking_tokens": 1325
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.035739,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UNG8PJG3B5zdW7Tdgo",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

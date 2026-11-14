@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c3a6f527ff2ef0e9452f1a270ec790123cf217a5b47400cd09f4ee069fc2e9c2",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "effc9cd2450419b3619f440039e53ae321f798411bf1d9ae0d386ecf45009402",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The reveal applied by the Dark Heart Ritual's impact now also affects stealthed (Hidden) enemies in its radius. It now marks enemies as Detected and lasts 1.1 seconds, up from 0.125 seconds.",
+        "basis": "E79 XalatathDarkHeartRitualImpactSelfReveal: Duration 0.125 -> 1.1, RevealUnit (Effect XalatathDarkHeartRitualSelfRevealSearchArea, Value Source) replaced by Modification ModifyFlags Detected=1. E96 XalatathDarkHeartRitualSelfRevealSearchArea: SearchFilters no longer exclude Hidden. The search area's only area effect, XalatathDarkHeartRitualApplyImpactSelfReveal, applies the changed buff and is itself unchanged. The affected radius is $XalatathDarkHeartRitualLinkRadius, which is unchanged.",
+        "entries": [
+          "E79",
+          "E96"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5409,
+    "cache_creation_input_tokens": 1748,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1748
+    },
+    "output_tokens": 1154,
+    "output_tokens_details": {
+      "thinking_tokens": 764
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.02935,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3U5VGBxRfDwa8mQgHdp",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

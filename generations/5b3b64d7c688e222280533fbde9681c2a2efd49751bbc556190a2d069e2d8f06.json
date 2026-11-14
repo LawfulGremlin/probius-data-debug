@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "genKey": "5b3b64d7c688e222280533fbde9681c2a2efd49751bbc556190a2d069e2d8f06",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "aeeca988f856edbb6b2261d4c7e3ed8dd1033d48e18cac0d65bb5ae69f996961",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Void Eruption has been rebuilt as a new ability. It now scales with channel time up to 2.25 seconds, and it can be launched after a minimum of 0.25 seconds. The orb deals 90 contact damage every 0.25 seconds and a 320 explosion, travels 16.5 range and reaches its destination in 2 seconds. Its radius grows from about 1 to 4 as it charges. The old values are not in the diff, so no before and after is given. Heroic cost (80 Mana), cooldown (75 seconds) and damage scaling (4% per level) are still defined. The ability is now disabled during Void Step and Void Convergence under its new name.",
+        "basis": "New XalatathVoidEruptionV2 and XalatathVoidEruptionV2Cancel replace XalatathVoidEruption in the hero, talent, unit and caster-behavior disable lists. Cost: Energy 80, cooldown 75. $MaxChannelTime 2.25, $MinChannelTime 0.25. FlightDamage = 360 / (1/0.25) = 90 per 0.25s. ExplosionDamage 320. Flight radius 1 to 4. TravelDistance 16.5, TimeToReach 2. Charge bonuses: flight +0.75, explosion +1.1. TokenMaxCount = floor(2.25/0.0625) = 36. Level scaling moved to the V2 FlightDamage and ExplosionDamage effects at 0.04 each.",
+        "entries": [
+          "E163",
+          "E164",
+          "E171",
+          "E143",
+          "E151",
+          "E290",
+          "E291",
+          "E292",
+          "E293",
+          "E294",
+          "E295",
+          "E237",
+          "E239",
+          "E241",
+          "E242",
+          "E243",
+          "E244",
+          "E245",
+          "E246",
+          "E247",
+          "E248",
+          "E252",
+          "E265",
+          "E266",
+          "E267",
+          "E268",
+          "E272",
+          "E273",
+          "E274",
+          "E275",
+          "E276",
+          "E282",
+          "E283",
+          "E284",
+          "E285",
+          "E286",
+          "E287",
+          "E288",
+          "E289"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruption",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": "The tooltip says the orb reaches maximum size after 2 seconds. The data scales charge over a 2.25 second maximum channel time ($XalatathVoidEruptionV2MaxChannelTime)."
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Left-clicking while channeling Void Eruption now launches the orb early toward the cursor, unless Alt is held.",
+        "basis": "libhxal.galaxy: new triggers watch XalatathVoidEruptionV2CasterBehavior on and off and keep a player count. On a left mouse click, the player's Xal'atath with that behavior is ordered to cast XalatathVoidEruptionV2Cancel at the clicked point, if Alt is not pressed. A hero-spawn trigger registers the click event.",
+        "entries": [],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "Harbinger's Consumption has been moved onto the rebuilt Void Eruption. The three orbs are launched with a 3.5 shorter projection distance, orbit 4.5 range from the center at 120 degree spacing, and each enemy Hero hit by their explosions still reduces the cooldown by 10 seconds.",
+        "basis": "E170 retargets the talent to XalatathVoidEruptionV2 and adds a -3.5 ProjectionDistanceScale on LaunchMissile plus a -3.5 Height on the guide actors. Orbit distance 4.5, rotational offsets 90, 210 and 330 degrees, 1.25 rotations. E210 adds -10 s to the cooldown per hero hit, but it targets Abil XalatathVoidEruption,Execute, not the V2 ability. Travel distance for the orbs is 16.5 - 3.5 = 13.",
+        "entries": [
+          "E170",
+          "E210",
+          "E249",
+          "E250",
+          "E251",
+          "E258",
+          "E259",
+          "E260",
+          "E261",
+          "E262",
+          "E263",
+          "E264"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruption",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruption",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "cosmetic",
+        "text": "Void Eruption animations, sounds, aiming guides, orb sizes and impact indicators have been reworked for the new implementation.",
+        "basis": "HeroXalatath actor events now key off XalatathVoidEruptionV2 (cast start, cancel, launch) and create guide actors. The cast sound moved to XalatathVoidEruptionV2Cancel. New guide quads, regions, models, scale and opacity constants, team-color macros and site-op offsets (E238, E240, E253-257, E269-271, E277-281, E296-307, E311-316).",
+        "entries": [
+          "E129",
+          "E238",
+          "E240",
+          "E253",
+          "E254",
+          "E255",
+          "E256",
+          "E257",
+          "E269",
+          "E270",
+          "E271",
+          "E277",
+          "E278",
+          "E279",
+          "E280",
+          "E281",
+          "E296",
+          "E297",
+          "E298",
+          "E300",
+          "E301",
+          "E302",
+          "E303",
+          "E304",
+          "E306",
+          "E307",
+          "E311",
+          "E312",
+          "E313",
+          "E314",
+          "E315",
+          "E316"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "The Mythic Reward damage bonus (100 stacks) to Void Volley and Basic Attacks is reduced from 50% to 35%.",
+        "basis": "$XalatathVoidVolleyQuestCompleteDamageModifier 0.5 to 0.35. It is used by the Quest multiplicative modifier on XalatathVoidVolleyDamage and XalatathHeroWeaponDamage.",
+        "entries": [
+          "E127"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Fractured Reality",
+        "kind": "gameplay",
+        "text": "The Void Volley projectile damage bonus is reduced from 25% to 15%.",
+        "basis": "XalatathVoidVolleyDamage MultiplicativeModifierArray XalatathFracturedReality Modifier 0.25 to 0.15.",
+        "entries": [
+          "E154"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Anchored Core",
+        "kind": "gameplay",
+        "text": "No longer increases the Dark Heart's duration by 25%. The +25% radius is unchanged.",
+        "basis": "E165 removes the MultiplyLevelModification of XalatathDarkHeartRitualTimedLife Duration by 1.25. The radius modifications remain, and the other changes in the entry are renamed effects or value formatting (1.25 to 1.250000). The self-reveal search radius modification was also removed with that effect.",
+        "entries": [
+          "E165"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "gameplay",
+        "text": "The void flames now last 6 seconds (previously 5) and deal 75 damage every second (previously 45). The old version also applied a lingering damage-over-time effect, which is now gone. Total damage is up to 450.",
+        "basis": "Old: XalatathUnstableCoreFireUnit with a timed life of $XalatathUnstableCoreFireDuration 5 s. Each second it searched, dealt $XalatathUnstableCoreFireDOTDamage 45, and applied a 3 s DOT behavior that dealt 45 per second. New: XalatathUnstableCoreCreatePersistent with PeriodCount 6 and period 1, each tick dealing $XalatathUnstableCoreDamage 75, so 6 x 75 = 450. The search radius is unchanged. Reveal duration changed from 0.75 to 1. Level scaling and the final effect of the DamageLinkBuff were repointed.",
+        "entries": [
+          "E144",
+          "E165",
+          "E163",
+          "E188",
+          "E189",
+          "E193",
+          "E194",
+          "E197",
+          "E198",
+          "E199",
+          "E200",
+          "E201",
+          "E202",
+          "E209",
+          "E213",
+          "E220",
+          "E221",
+          "E222",
+          "E223"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The Dark Heart's periodic self-reveal of nearby enemies was removed. It was applied on summon and after 1 second and lasted 1.1 seconds. It is replaced by a reveal that is tied to enemies the Dark Heart has damaged. The Dark Heart now tracks its damaged targets with the generic summoned-unit trackers instead of the Shadow Mark trackers.",
+        "basis": "Removed: TimedLife InitialEffect and PeriodicEffect, SelfRevealDelayPersistent, SelfRevealSearchArea, ApplyImpactSelfReveal and the 1.1 s Detected behavior. Added: XalatathDarkHeartRitualTargetSearchSet, which adds CreatePersistentRevealDummy to the DamageLinkBuff, guarded by HasDamagedUnitsTracked. The unit's tracker behaviors changed from ShadowMarkUnitTracker and ShadowMarkDummyUnitTracker to StormSummonedUnitTargetTracker and StormSummonedUnitDamagedUnitTracker. The exact effect of the new reveal depends on the parent persistent, which is not shown.",
+        "entries": [
+          "E144",
+          "E145",
+          "E172",
+          "E195",
+          "E196",
+          "E203",
+          "E204",
+          "E205",
+          "E217",
+          "E219",
+          "E235"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitSpellDamageDealtPersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "StormSummonedUnitHasDamagedUnitsTracked",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Cloak of Shadows",
+        "kind": "unclear",
+        "text": "Void Step's caster behavior now has Spell Armor modifications from Cloak of Shadows (all armor sets, using a shared bonus constant) and uses the standard armor parent. The previous implementation and values are not visible here.",
+        "basis": "E166 adds FlatModification of ArmorMitigationTable[Ability] for the Hero, Merc, Monster, Summon, Structure and Minion armor sets to XalatathVoidStepCasterBehavior, with value $XalatathCloakOfShadowsSpellArmorBonus. E143 gives the behavior parent StormArmor. The constant is not shown.",
+        "entries": [
+          "E166",
+          "E143"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathCloakOfShadowsSpellArmorBonus",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathCloakOfShadows",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Toxic Mark",
+        "kind": "gameplay",
+        "text": "No longer extends Shadow Mark's duration by 1 second.",
+        "basis": "E167 removes the FlatModification XalatathShadowMarkDebuff Duration +1.0 from the talent.",
+        "entries": [
+          "E167"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Cold Feet",
+        "kind": "gameplay",
+        "text": "Shadow Mark duration bonus increased from +1 to +2 seconds. The same +2 seconds also extends Toxic Mark's Armor reduction.",
+        "basis": "E168 changes XalatathShadowMarkDebuff Duration from 1.0 to 2.0 and adds XalatathToxicMarkArmorDebuff Duration +2.0.",
+        "entries": [
+          "E168"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Relentless Whispers",
+        "kind": "unclear",
+        "text": "The talent now carries an explicit modification adding 0.75 to the Basic Attack damage fraction of Void Step's attack-bonus buff. How this compares with the earlier implementation is not visible here.",
+        "basis": "E169 adds FlatModification XalatathVoidStepChargeWeaponBehaviorBuff Modification.DamageDealtFraction[Basic] +0.75. The base fraction is not shown. The tooltip describes it as a 75% increase to the per-teleport bonus.",
+        "entries": [
+          "E169"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidStepChargeWeaponBehaviorBuff",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathPummelingStep",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "gameplay",
+        "text": "Health regeneration is now defined as maximum Health divided by 480 per second, instead of a fixed 2.6484, and it no longer has its own 4% per level scaling entry.",
+        "basis": "HeroXalatath LifeRegenRate 2.6484 became $XalatathLifeRegen = $XalatathLife / 480. The LevelScalingArray entry for HeroXalatath LifeRegenRate 0.04 was removed. The value of $XalatathLife is not shown.",
+        "entries": [
+          "E212",
+          "E171",
+          "E163"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathLife",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Rift Invasion",
+        "kind": "cosmetic",
+        "text": "The Void Portal's self-decay effect is no longer hidden from the buff display.",
+        "basis": "E152 removes InfoFlags Hidden=1 from XalatathVoidConvergenceRiftInvasionPortalDecayBehavior.",
+        "entries": [
+          "E152"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Rift Invasion",
+        "kind": "internal",
+        "text": "The decay-floor validator no longer states its vital explicitly.",
+        "basis": "E153 removes Vital=Life from XalatathVoidConvergenceRiftInvasionPortalAboveDecayFloor. It is probably the default, so the behavior is unchanged: Caster Life > 5.6875.",
+        "entries": [
+          "E153"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "internal",
+        "text": "Dark Heart range indicator scale values were reformatted from .55 to 0.55.",
+        "basis": "Scale .550000 to 0.550000 on XalatathDarkHeartRitualRangeFXSplatAlly and Enemy, which is the same number.",
+        "entries": [
+          "E138",
+          "E139"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Talents",
+        "kind": "cosmetic",
+        "text": "Removed the unused simple display text from several Xal'atath talent buttons.",
+        "basis": "SimpleDisplayText lines removed from the CButton entries; icons are unchanged.",
+        "entries": [
+          "E104",
+          "E105",
+          "E106",
+          "E107",
+          "E108",
+          "E110",
+          "E111",
+          "E112",
+          "E113",
+          "E114",
+          "E115",
+          "E117",
+          "E118",
+          "E119",
+          "E121",
+          "E122",
+          "E123"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 70631,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 13834,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 8790
+    }
+  },
+  "usd": 0.279766,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UE597zefEFqEzKdTum",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

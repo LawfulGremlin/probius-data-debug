@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a0d7061601a515711db336092ce09187a3bb01e770f050ea1d184bd02fe80254",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "550cf388e05b55b8d67ddcfce76833e999cd48611889ad25da0c9ed0548ce8cb",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only a removal of the unreferenced-looking CEffectDamage XalatathDarkHeartDetonateBonusDamage appears, alongside other cleanup removals; no entry shown changes any damage amount, validator or reference."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only CActorTriangle/CActorModel/CActorSiteOp entries changed (Scale, offsets, an actor destroy event on CasterIsRooted); these are actor visuals, with no change to abilities, effects or behaviors."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only UI animation frames changed, with no game-data rule entries."
+      },
+      {
+        "item": "V4",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only minimap/status/unit icon fields were removed from a CActorUnit."
+      },
+      {
+        "item": "V5",
+        "verdict": "agree",
+        "text": "",
+        "basis": "CActorUnit changes are limited to MinimapIcon, MinimapIconType and actor Scale, and the placement model Scale is also actor-only; none of these affect game rules."
+      },
+      {
+        "item": "V6",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only CActorQuad guide widths changed and a new guide quad was added; these are targeting visuals."
+      },
+      {
+        "item": "V7",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only CLight colors and CModel portrait flags changed."
+      },
+      {
+        "item": "V8",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only CModel assets and CSkin model ReplacementArray entries changed, which are skin visuals."
+      },
+      {
+        "item": "V9",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only an unused const was removed, with no referencing entry shown."
+      },
+      {
+        "item": "V10",
+        "verdict": "gameplay",
+        "text": "Void Volley's six-charge second-milestone condition now also requires the caster to have fewer than 8 charges.",
+        "basis": "E106 modifies the existing CValidatorCombine XalatathVoidVolleySixChargesSecondMilestoneValidatorCombine to add CombineArray XalatathHasLT8VoidVolleyCharges (token count < 8), so this existing validator now fails at 8 or more charges."
+      },
+      {
+        "item": "V11",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Changes are actor PauseScale events, per-tier impact actor models with scales, and new empty CBehaviorBuffs (duration/period only, no modifiers) applied purely to drive the visual growth; no damage, targeting or timing of the ability changes."
+      },
+      {
+        "item": "V12",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only the Model field in the CActorAction ImpactMap was removed; the sound remains and the effects are untouched."
+      },
+      {
+        "item": "V13",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only portrait CModel flags, CLight values and an unused shared CModel (shoulder orb) were removed or changed."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 33470,
+    "cache_creation_input_tokens": 560,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 560
+    },
+    "output_tokens": 2439,
+    "output_tokens_details": {
+      "thinking_tokens": 1444
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.09357,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3U6tyjhPGjayssgmBcg",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

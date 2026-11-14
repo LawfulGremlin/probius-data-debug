@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "genKey": "5adb4d6ef63224ce1af6407ee8f7c832073b5e3bd74b2f94c5df5269a9b39e3d",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "716d2af289d4456fb3a73a0f1e1622a37824eb5bc9614125f08065330b73fe3c",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "After Surging Fist ends, Cho's inner unit radius is now reset to 0.9375 instead of 1.",
+        "basis": "E8 changes ChoSurgingFistResetUnitRadius InnerRadius from the literal Value=\"1\" to $ChoUnitInnerRadius, which E12 defines as 0.9375, so the reset value is not the same as before. The HeroCho unit radii in E9 and the Radius reset in E8 do keep their old values."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1872,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 302,
+    "output_tokens_details": {
+      "thinking_tokens": 114
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.00682,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3US2F5goxBLmLiTHqSF",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

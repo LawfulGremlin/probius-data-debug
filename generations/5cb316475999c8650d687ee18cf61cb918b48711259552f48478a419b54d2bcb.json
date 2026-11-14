@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "5cb316475999c8650d687ee18cf61cb918b48711259552f48478a419b54d2bcb",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "565a819845b8ec6278fd2813a5887daee6122e83588a9613f55a6c88610f35d2",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "The channel's aiming and facing update now runs every 0.0625 seconds instead of every 0.0125 seconds, so it updates less often.",
+        "basis": "XalatathVoidEruptionTargeting Period 0.0125 -> $XalatathVoidEruptionLoopPeriod, which is defined as 0.0625. The periodic effect XalatathVoidEruptionFacePeriodicPersistent now fires every 0.0625 s instead of every 0.0125 s. What that effect does is inferred from its name, so the effect on aim responsiveness is a reading of engine semantics.",
+        "entries": [
+          "E151"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5094,
+    "cache_creation_input_tokens": 1748,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1748
+    },
+    "output_tokens": 622,
+    "output_tokens_details": {
+      "thinking_tokens": 360
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.0234,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3U5VHvtAwP5Zvw9WcL5",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

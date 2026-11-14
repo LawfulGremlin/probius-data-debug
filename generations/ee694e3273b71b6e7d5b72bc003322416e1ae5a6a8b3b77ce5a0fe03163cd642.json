@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ee694e3273b71b6e7d5b72bc003322416e1ae5a6a8b3b77ce5a0fe03163cd642",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1993cd5e91a69f625486e3d6567513fcdd15acbc1eec0aba2d2f8fde0f328476",
+  "output": {
+    "verdict": "uncertain",
+    "explanation": "The data changes the offsets, but nothing in it gives 7 -> 6.5. Taken as absolute offsets from the origin point, the old points (0,-5.5), (5.5,3.5), (-5.5,3.5) are 10.5 and 11 apart. The new points (0,-4.5), (4.5,2.85), (-4.5,2.85) are about 8.6 and 9 apart. Taken as chained offsets, the legs after the first are about 6.5 long (sqrt(5.5^2+3.5^2)=6.52) before and about 5.3 long after. Neither reading matches 7 -> 6.5, but the bullet may use a different definition of distance, or the teleport effect itself may apply its own offset or scaling. XalatathVoidStepTeleport is the entry that would show how the points are used, and I have not seen it yet, so I cannot call this a clear conflict or a confirmation.",
+    "lookups": [
+      {
+        "id": "XalatathVoidStepTeleport",
+        "mode": "entry"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2599,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 641,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1151,
+    "output_tokens_details": {
+      "thinking_tokens": 800
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.016772,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UBSLFJf7vvfGXGQ6ud",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "genKey": "af6c96f45a1c54056b0285f4a6a2d8224b193424ce60aa053b2060638cb1b0db",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "7d469d66883cafc64581252b26ce1d2df192d29de15b6a596d01d950d383e02a",
+  "output": {
+    "verdict": "uncertain",
+    "explanation": "The changed data does not contain the bullet's 7 -> 6.5. The offsets from OriginPoint change from (0,-5.5), (5.5,3.5), (-5.5,3.5) to (0,-4.5), (4.5,2.85), (-4.5,2.85). The point-to-point distances are about 10.5 or 11 before and about 8.6 or 9 after, and the radius-like values are 5.5 -> 4.5. Neither matches 7 -> 6.5. The bullet's figures may come from another value, such as a cast range, a Void Step ability or effect that uses these points, or a different measure of distance. I cannot confirm or contradict that from these two entries, so I am requesting the entries that use this persistent and its periodic set to look for a 7 or 6.5 value.",
+    "lookups": [
+      {
+        "id": "XalatathVoidStepPeriodicPersistent",
+        "mode": "references"
+      },
+      {
+        "id": "XalatathVoidStepPeriodicSet",
+        "mode": "entry"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1411,
+    "cache_creation_input_tokens": 641,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 641
+    },
+    "output_tokens": 938,
+    "output_tokens_details": {
+      "thinking_tokens": 592
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.014766,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3U9qopvqZTbaH1GsEpJ",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

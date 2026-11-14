@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c23dab5d7a7ae0c02ac23e1cdc806dc5e4dcf0485352270bf3c264e91c458d70",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "874ffd0aaefdd3551781dd1d9fbcad1e9f35d56a19aa5b837676cf9891fb40c9",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay change; the StormArmor parent sets no armor values and the disable link only follows the Void Eruption ability's rename to V2.",
+        "basis": "E143 adds parent=\"StormArmor\" and swaps AbilLinkDisableArray XalatathVoidEruption for XalatathVoidEruptionV2, so Void Eruption stays disabled during Void Step."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "No gameplay change; these are animation, sound, guide and indicator updates.",
+        "basis": "E129 only changes actor event hooks, animations and sounds. The added consts and actors (E238-E315) are scales, opacity, tint, guide quads and region visuals."
+      },
+      {
+        "item": "V3",
+        "verdict": "gameplay",
+        "text": "Dark Heart's linked damage now uses a new target search set each second and leaves void flames through a persistent effect instead of a unit when it ends.",
+        "basis": "E144 swaps InitialEffect and PeriodicEffect from XalatathDarkHeartRitualDamageLinkPeriodicSearch to XalatathDarkHeartRitualTargetSearchSet, and FinalEffect from XalatathUnstableCoreCreateUnit to XalatathUnstableCoreCreatePersistent."
+      },
+      {
+        "item": "V4",
+        "verdict": "gameplay",
+        "text": "Cloak of Shadows now grants its Spell Armor during Void Step's teleport through modifications of Void Step's caster behavior.",
+        "basis": "E166 adds AbilityModificationArray entries that raise ArmorMitigationTable[Ability] on XalatathVoidStepCasterBehavior for six armor sets, a behavior that now inherits StormArmor (E143)."
+      },
+      {
+        "item": "V5",
+        "verdict": "agree",
+        "text": "No gameplay change; Void Step still disables Void Eruption, now under the new ability link.",
+        "basis": "E143 only replaces AbilLinkDisableArray XalatathVoidEruption with XalatathVoidEruptionV2, the replacement ability."
+      },
+      {
+        "item": "V6",
+        "verdict": "agree",
+        "text": "No gameplay change; the decay buff is no longer hidden from the buff display.",
+        "basis": "E152 removes only InfoFlags Hidden; the decay modification and validator are untouched."
+      },
+      {
+        "item": "V7",
+        "verdict": "agree",
+        "text": "No gameplay change; the validator compares Life by default.",
+        "basis": "E153 removes an explicit Vital=Life that matches the default; Compare, Value and WhichUnit are unchanged."
+      },
+      {
+        "item": "V8",
+        "verdict": "agree",
+        "text": "No gameplay change; the value is only reformatted.",
+        "basis": "E138 and E139 change .550000 to 0.550000 on actor models, the same value."
+      },
+      {
+        "item": "V9",
+        "verdict": "agree",
+        "text": "No gameplay change; this is tooltip text on buttons.",
+        "basis": "E104-E123 remove only SimpleDisplayText from CButton entries."
+      },
+      {
+        "item": "V10",
+        "verdict": "gameplay",
+        "text": "Void Eruption was rebuilt: it is now a channeled, growing orb that can be recast to launch early, damages and Blinds enemies along its flight, and explodes at the end of its path.",
+        "basis": "New behaviors, effects, missile unit and mover in xalatathvoideruptionv2data.xml (E343-E469), including XalatathVoidEruptionV2FlightDamage, the Blind behaviors, token-scaled explosion damage and early-fire handling."
+      },
+      {
+        "item": "V11",
+        "verdict": "gameplay",
+        "text": "Harbinger's Consumption now spawns three tracked orbiting Void Orbs that deal flight damage and detonate with the main orb.",
+        "basis": "E354 and E431-E448 add an orbital tracker, orbit units, kinetics and a flight damage controller, plus switches that choose the Harbinger's Consumption effects (E366-E425)."
+      },
+      {
+        "item": "V12",
+        "verdict": "agree",
+        "text": "No gameplay change; these are visual models and indicators only.",
+        "basis": "E317-E336 and E449-E450 are CActorModel, CActorUnit and CModel entries covering visuals, scales, tint and host offsets."
+      },
+      {
+        "item": "V13",
+        "verdict": "agree",
+        "text": "No gameplay change; button tooltip text only.",
+        "basis": "E109 removes SimpleDisplayText from a CButton."
+      },
+      {
+        "item": "V14",
+        "verdict": "agree",
+        "text": "No gameplay change; button tooltip text only.",
+        "basis": "E116 removes SimpleDisplayText from a CButton."
+      },
+      {
+        "item": "V15",
+        "verdict": "agree",
+        "text": "No gameplay change; button tooltip text only.",
+        "basis": "E120 removes SimpleDisplayText from a CButton."
+      },
+      {
+        "item": "V16",
+        "verdict": "agree",
+        "text": "No gameplay change; numeric values are only reformatted.",
+        "basis": "E130-E135 rewrite .809, -5.10, 0.85 and -1.08 with trailing zeros on actor scale and offset entries."
+      },
+      {
+        "item": "V17",
+        "verdict": "agree",
+        "text": "No gameplay change; Unstable Core's flame visuals and sounds were rebuilt.",
+        "basis": "E136, E137, E190, E191, E214, E215 and E236 are actor, sound and model entries only; the sound triggers change only from the old fire effect to XalatathUnstableCoreDamage."
+      },
+      {
+        "item": "V18",
+        "verdict": "agree",
+        "text": "No gameplay change; the marker buff's hidden-info flag was removed.",
+        "basis": "E160 removes only InfoFlags Hidden from XalatathVoidVolleyNonHeroChargeMarker, a display flag."
+      },
+      {
+        "item": "V19",
+        "verdict": "gameplay",
+        "text": "Void Acolyte's teleport counter now resets when the Void Step teleport persistent starts, and only if the teleport is active, rather than from the ability's initial effect set.",
+        "basis": "E146 removes XalatathVoidAcolyteResetTeleportCounter from XalatathVoidStepInitialSet, where it ran last and unconditionally; E147 adds it as InitialEffect of XalatathVoidStepPeriodicPersistent, which has the CheckTeleportActive validator."
+      },
+      {
+        "item": "V20",
+        "verdict": "agree",
+        "text": "No gameplay change; these are guide, site, sound and impact visuals.",
+        "basis": "E299-E342 are actor site offsets, actor regions and queries used for guides, a unit-filter validator for the actor query, sounds and impact models."
+      },
+      {
+        "item": "V21",
+        "verdict": "agree",
+        "text": "No gameplay change; mastery ring entries and rewards only.",
+        "basis": "E229-E234 are CHeroMastery and CRewardHeroMastery entries with product and license IDs."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 75814,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4351,
+    "output_tokens_details": {
+      "thinking_tokens": 2099
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.195194,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3US2sXZcahGkNtzPXJX",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

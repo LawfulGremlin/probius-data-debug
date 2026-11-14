@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "genKey": "de484b58f2a0e4565ab9c2484b819b4fc1a376f29578f5015a77995f80c4c1fa",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "6493fd85430016d4e54e74bf4cee7e07d5d49f9b7794559bca9465a0f00e73ce",
+  "output": {
+    "items": [
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "Harbinger's Consumption now applies to the reworked Void Eruption instead of the old one. The three orbiting Void Orbs travel 3.5 less distance than the base orb. They orbit 4.5 range from the center, spaced 120 degrees apart, and complete 1.25 rotations over the orb's flight.",
+        "basis": "E170 changes Abil from XalatathVoidEruption to XalatathVoidEruptionV2. It adds FlatModification -3.5 to XalatathVoidEruptionV2LaunchMissile ImpactLocation.ProjectionDistanceScale and -3.5 Height on the XalatathVoidEruptionV2Guide and XalatathVoidEruptionV2ActiveGuide actors. E249 sets OrbitDistance to 4.5. E250 and E251 derive half and sqrt3/2 offsets from it. E258 sets the offset fraction to 0.25, so E259 gives A = 360*0.25 = 90 degrees. E260 gives B = 90+120 = 210 and E261 gives C = 210+120 = 330. E262 sets 1.25 rotations. E263 derives the revolution period from the channel time, the missile travel time and the rotations. E264 defines the missile travel distance as MissileTravelDistance minus ChargeForwardOffset, and neither value is shown. The unit conversion of the -3.5 projection scale is not shown.",
+        "entries": [
+          "E170",
+          "E249",
+          "E250",
+          "E251",
+          "E258",
+          "E259",
+          "E260",
+          "E261",
+          "E262",
+          "E263",
+          "E264"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "A new effect reduces Void Eruption's cooldown each time an enemy Hero is hit, when the talent is taken. The tooltip says 10 seconds per Hero hit, but the reduction amount is not shown in these entries. It is also unclear whether the effect acts on the reworked Void Eruption, because it modifies the cooldown of the old Void Eruption ability, while the hero and the talent now use the V2 ability.",
+        "basis": "E210 is a CEffectModifyUnit with validators XalatathHasXalatathOrbitalEruptionTalent and TargetIsHero. It targets the Caster and has a Cost entry for Abil XalatathVoidEruption,Execute with CooldownOperation Add and CooldownTimeUse = -$XalatathVoidEruptionV2HarbingersConsumptionCooldownReductionPerHeroHit. The constant's value is not given. The hero's heroic slot uses XalatathVoidEruptionV2 with Button XalatathVoidEruption, so the cooldown link of V2 decides whether the reduction applies.",
+        "entries": [
+          "E210"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2",
+            "mode": "entry"
+          },
+          {
+            "id": "$XalatathVoidEruptionV2HarbingersConsumptionCooldownReductionPerHeroHit",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 11791,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2314,
+    "output_tokens_details": {
+      "thinking_tokens": 1245
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.046897,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UMZT9ZP7jvsdUas4wU",
+  "createdAt": "2026-11-14T20:38:49Z"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "genKey": "443a87f519c462943f54b980eb73de6852ba06d0869cba6b44b4d564ee3f929a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "74372bc91eb29ad094b306049328672501baa378337e91e77627ddd9722b7e21",
+  "output": {
+    "items": [
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "New effect: each enemy Hero hit reduces a Void Eruption cooldown by 10 seconds when the talent is taken, matching the tooltip. It is still open whether this reaches the reworked Void Eruption that the hero now uses, because the effect points at the older Void Eruption ability.",
+        "basis": "E210 is a CEffectModifyUnit with validators XalatathHasXalatathOrbitalEruptionTalent and TargetIsHero. It targets the Caster. Its Cost entry names Abil XalatathVoidEruption,Execute with CooldownOperation Add and CooldownTimeUse = -$XalatathVoidEruptionV2HarbingersConsumptionCooldownReductionPerHeroHit. That constant is 10, so each hit subtracts 10 seconds. XalatathVoidEruptionV2 has Cooldown TimeUse=75 and no visible Link, so its cooldown is probably tied to its own ability name. Whether it shares a cooldown link with XalatathVoidEruption is not shown here.",
+        "entries": [
+          "E210"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruption",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5635,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1042,
+    "output_tokens_details": {
+      "thinking_tokens": 600
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.021865,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Ch3UNpfyGhNy34X3auCsN",
+  "createdAt": "2026-11-14T20:38:49Z"
+}
