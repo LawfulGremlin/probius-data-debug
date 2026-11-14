@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d52bf4884b1c76fd02b3276bfbefb9ad29c83ebaccfbb10eb641994de78c39ed",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "a98e1d823d22abdbc27864c676d5b36bd812017cdf5f1cc4081e378493794546",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Enemies damaged by the Dark Heart's damage link are now also added to a generic summoned-unit damaged-unit tracker, which is a new addition. No change to damage, slow or other numbers is visible in the given lines. What the tracker does with the tracked units is not shown.",
+        "basis": "E156 adds XalatathDarkHeartRitualDamagedUnitTrackedAdd to XalatathDarkHeartRitualDamageLinkImpactSet. E218 (parent StormSummonedUnitDamagedUnitTrackerAdd) adds the effect Target as TrackedUnit to behavior StormSummonedUnitDamagedUnitTracker, with TrackerUnit taken from the target of effect XalatathDarkHeartRitualApplyDamageLinkBuff. The tracker behavior's own definition and consumers are not yet seen.",
+        "entries": [
+          "E156",
+          "E218"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitDamagedUnitTracker",
+            "mode": "entry"
+          },
+          {
+            "id": "StormSummonedUnitDamagedUnitTracker",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5699,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 934,
+    "output_tokens_details": {
+      "thinking_tokens": 466
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5699,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 934,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5699,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5699
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.032327,
+  "stopReason": "end_turn",
+  "requestId": "e8d5a7c2-e9e9-4d0d-a53d-4d3b5cac5cd4",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

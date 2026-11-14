@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "47fe7f495d99a8e26e7b5fc38c276efac2b91b297e443312a265a46ad1233115",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "4dcf0c49ac8d6b845352d76797bfb8ead0fbefac68feb1544e6b8c4575ec2d66",
+  "output": {
+    "items": [
+      {
+        "subject": "Bomb Toss",
+        "kind": "gameplay",
+        "text": "No longer gives Xplodium Charge a second charge. Xplodium Charge now keeps its single charge (12 second recharge) with this talent, which previously raised it to 2 charges.",
+        "basis": "E101: CTalent GazloweXplodiumChargeBombToss lost its AbilityModificationArray (FlatModification on TinkerXplodiumBomb Cost.Charge.CountMax +1 and Cost.Charge.HideCount -1). The base ability TinkerXplodiumBomb has Charge CountMax 1, HideCount 1, TimeUse 12, so the talent no longer raises the max from 1 to 2 or shows the charge count. The current tooltip's 'launches 2 more bombs when it detonates' is not visible in the lines given. The other entries that refer to the talent (button tooltip appender, GazloweHasXplodiumChargeBombToss validator) only show the tooltip.",
+        "entries": [
+          "E101"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7109,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1003,
+    "output_tokens_details": {
+      "thinking_tokens": 587
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7109,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1003,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 7109,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7109
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.038657,
+  "stopReason": "end_turn",
+  "requestId": "e333f61d-6f55-4d64-b9d3-abe693dc6b6e",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

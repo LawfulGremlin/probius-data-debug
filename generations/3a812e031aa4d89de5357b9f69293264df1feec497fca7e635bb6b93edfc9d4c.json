@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "genKey": "3a812e031aa4d89de5357b9f69293264df1feec497fca7e635bb6b93edfc9d4c",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ff28c2d5edd386771b5c0f44e6cd46f350fe0b2344056f2cf2e78767098a79ea",
+  "output": {
+    "items": [
+      {
+        "subject": "Ice Wall",
+        "kind": "internal",
+        "text": "Cleanup of the data behind the time-stop effect on heroes trapped by Ice Wall. Two explicit settings were removed (a global-time setting on the preparatory timer and a duration of -1 on the initial trap application). The trap's behaviour as listed in the tooltip, 2.5 seconds, is not changed by the data shown.",
+        "basis": "E64: removed TimeScaleSource=Global on MeiOWIceWallTimeStopPrepPersistentHandler (ExpireDelay 1.0625 kept). The final effect MeiOWIceWallTimeStopDebuffApplyBehavior applies MeiOWIceWallTimeStopDebuff with no explicit duration. That debuff is a child of StormTimeStopParent, which already has TimeScaleSource=Global, so the time-stop itself still runs on global time. E65: removed Duration=-1 on MeiOWIceWallTimeStopDebuffApplyUntimedBehavior (UseDuration flag kept); the debuff's own Duration=$MeiOWIceWallDuration (2.5 s) is unchanged. Reading both removals as redundant explicit values rests on engine defaults, which could not be checked.",
+        "entries": [
+          "E64",
+          "E65"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5311,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1575,
+    "output_tokens_details": {
+      "thinking_tokens": 1065
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5311,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1575,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5311,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5311
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.037185,
+  "stopReason": "end_turn",
+  "requestId": "631e4720-b164-4aba-8b17-64d6660fe216",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "504eda0d1254efa8ab6fb7d2e92b485824a1257a4907c48f62b9b2ef3614e141",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "9a434173c06ccbb7c42fa0b72257588969608720fc35f5ea45aba2caae5c8809",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "internal",
+        "text": "Removed an unused leftover damage effect for the Dark Heart detonation. The effect could never apply damage, so Dark Heart Ritual's detonation damage is unchanged.",
+        "basis": "Removed CEffectDamage XalatathDarkHeartDetonateBonusDamage has Chance 0 (never fires) and Amount $XalatathDarkHeartRitualDetonationBonusDamage. The only entry in the new build that refers to it is the CHero Xalatath (shown truncated, presumably its level-scaling list). No ability, talent or behaviour entry refers to it, so nothing triggers it.",
+        "entries": [
+          "E180"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6486,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 724,
+    "output_tokens_details": {
+      "thinking_tokens": 407
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6486,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 724,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 6486,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6486
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.033375,
+  "stopReason": "end_turn",
+  "requestId": "529a35b4-2ebe-41e8-a754-a86b3a36f5cc",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

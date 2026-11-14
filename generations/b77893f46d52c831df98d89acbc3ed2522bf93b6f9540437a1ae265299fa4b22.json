@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b77893f46d52c831df98d89acbc3ed2522bf93b6f9540437a1ae265299fa4b22",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0dbc0e7449e69935d3f082f3ac6b144f6de25717a29a631a8de43c6b95cdec5b",
+  "output": {
+    "items": [
+      {
+        "subject": "Shadow Walk",
+        "kind": "gameplay",
+        "text": "When Shadow Walk ends, Tassadar's Hold Fire state is now removed, provided he is no longer cloaked, so that he can resume Basic Attacking automatically.",
+        "basis": "CBehaviorBuff TassadarShadowWalk gains FinalEffect TassadarShadowWalkHoldFireRemoveSet, which runs two CEffectRemoveBehavior effects on the Caster: one removes HoldFire (1 stack) if validator CasterIsNotCloaked passes, the other removes HoldFireInitial (1 stack) if HoldFireRemovalValidatorCombine passes. The exact in-game consequence is read from the behavior names, not shown in the data.",
+        "entries": [
+          "E93",
+          "E94",
+          "E95",
+          "E96"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4998,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 598,
+    "output_tokens_details": {
+      "thinking_tokens": 245
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4998,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 598,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 4998,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4998
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.026153,
+  "stopReason": "end_turn",
+  "requestId": "3487a39f-4364-428d-b0a5-3056cdd4fd81",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

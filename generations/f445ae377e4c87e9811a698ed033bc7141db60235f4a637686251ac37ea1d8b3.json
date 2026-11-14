@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f445ae377e4c87e9811a698ed033bc7141db60235f4a637686251ac37ea1d8b3",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "76b7561375cbed54f064d7f482b87163d351874053196f0af0480af72a9b4a09",
+  "output": {
+    "items": [
+      {
+        "subject": "Thornwood Vine",
+        "kind": "cosmetic",
+        "text": "The targeting indicator for Thornwood Vine, including the extra For the Wildlands vine indicators, now uses a different visual style.",
+        "basis": "Guide actors DryadThornwoodVineGuide and the ForTheWildlands Left/Right/FarLeft/FarRight guides changed parent from StormGuideVisualQuadDown to StormGuideVisualQuadDownFantasy. These are actor guide visuals only.",
+        "entries": [
+          "E16",
+          "E17",
+          "E18",
+          "E19",
+          "E20"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "For the Wildlands",
+        "kind": "cosmetic",
+        "text": "The outer two vine targeting indicators from For the Wildlands now match the length of the main Thornwood Vine indicator, which is the same as the inner ones. Before, they were set to fixed lengths of 13 and 12. The ability's actual range is not changed in this data.",
+        "basis": "Actors DryadThornwoodVineForTheWildlandsFarLeftGuide Height 13.0 -> $DryadThornwoodVineRange, FarRightGuide Height 12.0 -> $DryadThornwoodVineRange. Only guide quad actors changed, no effect or ability fields.",
+        "entries": [
+          "E19",
+          "E20"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5945,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 700,
+    "output_tokens_details": {
+      "thinking_tokens": 173
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5945,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 700,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 5945,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5945
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.030961,
+  "stopReason": "end_turn",
+  "requestId": "04bebdec-9cb5-4d26-a17a-b819f070ffbd",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

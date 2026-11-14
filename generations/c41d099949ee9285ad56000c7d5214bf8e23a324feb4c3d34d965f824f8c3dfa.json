@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c41d099949ee9285ad56000c7d5214bf8e23a324feb4c3d34d965f824f8c3dfa",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "d8ff07d6d9a1a9d28f1bd7800ed60805a3fd5db6ff868adc81b05b0bf62516fe",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "The flight paths of the Void Volley orbs were extended with additional movement phases (an extra 0.75 second and 0.5 second guided phase after the existing homing phase). The effect on gameplay (orb lifetime, travel or homing) is not clear from the data.",
+        "basis": "All six Void Volley inner/middle/outer missile movers (Left/Right) gain a phase with Timeout 0.75 and Outro -1,-1 on the former last phase, plus a new phase (Guidance, Accel 80, Speed/MaxSpeed 50, YawPitchRoll 5759, Timeout 0.5). Previously the last phase had no Timeout.",
+        "entries": [
+          "E56",
+          "E57",
+          "E58",
+          "E59",
+          "E60",
+          "E61"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidVolleyInnerMissileMoverLeft",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Shadow Mark",
+        "kind": "gameplay",
+        "text": "Shadow Mark's projectile flight time reduced from 0.7 to 0.65 seconds.",
+        "basis": "CMoverMissile XalatathShadowMarkLobMissile FlightTime 0.7,-1 -> 0.65,-1; XalatathShadowMarkClose FlightTime 0.7 -> 0.65.",
+        "entries": [
+          "E62",
+          "E63"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "Detonation radius reduced from 4 to 3. This also reduces the radius of the Unstable Core flames.",
+        "basis": "$XalatathDarkHeartRitualDetonationRange 4 -> 3, used as Radius of XalatathDarkHeartRitualDetonateSearchArea and XalatathUnstableCoreFireSearchArea.",
+        "entries": [
+          "E64"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Anchored Core",
+        "kind": "gameplay",
+        "text": "Radius bonus reduced from +50% to +25%. The +25% Duration is unchanged.",
+        "basis": "Radius/scale MultiplyLevelModification values 1.5 -> 1.25 on the Dark Heart actors and search areas (reveal, damage link, Dark Heart's Protection, detonate, Unstable Core); TimedLife Duration 1.250000 -> 1.25 (same value). Tooltip already reads +25% Radius.",
+        "entries": [
+          "E102"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "gameplay",
+        "text": "Void Step range reduced from 5 to 2.",
+        "basis": "$XalatathVoidStepRange 5 -> 2, used as Range of CAbilEffectTarget XalatathVoidStep and in $XalatathVoidStepRangeScale (range + 6.25).",
+        "entries": [
+          "E65"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "cosmetic",
+        "text": "Void Step's targeting guide, landing splat and Silence of the Lamb seal visuals were rescaled and repositioned to fit the new range.",
+        "basis": "Guide host offset SOpMoveForwardBy5 replaced by SOpMoveForwardBy5Dot5 (Y -5.10); Scale .809 added to target guide and splat; splat offset Y -1.0 -> -1.08; Silence anchor and seal FX Scale 0.85.",
+        "entries": [
+          "E68",
+          "E69",
+          "E70",
+          "E71",
+          "E72",
+          "E178",
+          "E185"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "gameplay",
+        "text": "Void Step is now also interrupted when Xal'atath is Rooted.",
+        "basis": "XalatathVoidStepCasterInterruptValidatorCombine gains CasterNotRooted; the Void Step target splat actor is also destroyed on cast stop while Rooted.",
+        "entries": [
+          "E105",
+          "E72"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Damage per orb reduced from 90 to 72.",
+        "basis": "$XalatathVoidVolleyDamage 90 -> 72, used as Amount of XalatathVoidVolleyDamage. Tooltip already shows 72.",
+        "entries": [
+          "E66"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Void Volley now deals 50% less damage to enemy Structures.",
+        "basis": "XalatathVoidVolleyDamage gains MultiplicativeModifierArray 'Structure', Validator IsEnemyStructure, Modifier -0.5.",
+        "entries": [
+          "E88"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Void Volley's range is no longer extended by Xal'atath's radius, and the targeting cursor is now clamped to maximum range as well as minimum range.",
+        "basis": "CAbilEffectTarget XalatathVoidVolley: Flags RangeUseCasterRadius 0 added; CursorRangeFlags ClampMax 1 added. Cost/cast time field reorder has no effect.",
+        "entries": [
+          "E67"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "The way Basic Attacks generate Void Volley charge was restructured: hits on Heroes now add charge through their own effect set, while hits on non-Heroes use a marker that completes a charge on every second hit. The old condition that the caster is not Blinded and the target is not evading is no longer in these paths. Whether the net charge behavior differs is not clear from the data.",
+        "basis": "Basic attack missile impact now goes through XalatathWeaponMissilesImpactSwitch (TargetIsHero -> HeroImpactSet, else NonHeroImpactSet with NonHeroChargeSwitch/marker behavior). The old XalatathVoidVolleyChargeApplyStackSet (validator CasterNotBlindedAndTargetNotEvading) was removed from XalatathWeaponMissilesImpactSet. The layout file adds second-milestone charge counter animations (UI only).",
+        "entries": [
+          "E76",
+          "E77",
+          "E98",
+          "E99",
+          "E100",
+          "E179",
+          "E193",
+          "E194",
+          "E195",
+          "E196",
+          "E197",
+          "E198",
+          "E199",
+          "E200",
+          "E201"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidVolleyChargeIncrementTokenCount",
+            "mode": "entry"
+          },
+          {
+            "id": "CasterNotBlindedAndTargetNotEvading",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "cosmetic",
+        "text": "Added charge counter interface animations for the second charge milestone of Void Volley.",
+        "basis": "xalatath.stormlayout: new UnitStatusValidatorAnimElement frames VoidVolleyChargeCounterAnim1Milestone2, Anim2Milestone2, VoidVolleyChargeMilestone2BaseOverride.",
+        "entries": [],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Convergence",
+        "kind": "gameplay",
+        "text": "While channeling Void Convergence, Xal'atath is now prevented from moving and from using her other abilities (Void Step, Dark Heart Ritual, Shadow Mark, Void Eruption, Void Volley). The restriction ends when the Portal is created or the channel is interrupted.",
+        "basis": "New CBehaviorBuff XalatathVoidConvergenceCasterBehavior (SuppressMoving, CAbilMove/CAbilStop disabled, AbilLinkDisableArray for the listed abilities, RemoveValidator XalatathVoidStepCasterInterruptValidatorCombine) applied in XalatathVoidConvergencePrepSet (Count 6) and removed in InitialSet. Helper validator/requirement entries added.",
+        "entries": [
+          "E86",
+          "E87",
+          "E186",
+          "E187",
+          "E188",
+          "E189",
+          "E190"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Convergence",
+        "kind": "gameplay",
+        "text": "The Void Portal is now a Structure and is immune to friendly abilities.",
+        "basis": "XalatathVoidConvergencePortalUnit gains Attributes Structure 1 and ImmuneToFriendlyAbilities 1.",
+        "entries": [
+          "E103"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Rift Invasion",
+        "kind": "gameplay",
+        "text": "Rift Invasion Void Portals now lose Health over time, but the decay stops once their Health reaches about 5.7 (scaling with level), so it is not lethal. Previously these Portals had no Health decay.",
+        "basis": "RiftInvasionPortalUnit adds XalatathVoidConvergenceRiftInvasionPortalDecayBehavior (Life regen -$XalatathVoidConvergencePortalLifeDecayRate), disabled when Life is not GT 5.6875 (validator AboveDecayFloor); previously LifeRegenRate 0 only. The hero entry scales the floor and decay rate by 4% per level.",
+        "entries": [
+          "E104",
+          "E191",
+          "E192",
+          "E101"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Convergence",
+        "kind": "cosmetic",
+        "text": "Void Portal and Void Minion minimap icons and unit icons were changed (the Portal now uses a teleporter minimap icon; the Void Minion's minimap icon and unit icon entries were removed), and the Portal model scale override was removed.",
+        "basis": "CActorUnit XalatathVoidMinion loses MinimapUnitStatusFrame/MinimapIconType/MinimapIcon/MinimapIconBackground/UnitIcon; PortalBaseActor loses MinimapIconType Hidden and Scale 2.25 and gains MinimapIcon; PortalPlacement loses Scale 2.25.",
+        "entries": [
+          "E73",
+          "E74",
+          "E75"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "Enemies within the Dark Heart's radius, including stealthed ones, are now Detected for 1.1 seconds (was a 0.125 second reveal on those not hidden).",
+        "basis": "XalatathDarkHeartRitualImpactSelfReveal: Duration 0.125 -> 1.1, RevealUnit effect replaced by Modification Detected flag; SelfRevealSearchArea SearchFilters no longer exclude Hidden.",
+        "entries": [
+          "E79",
+          "E96"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The Dark Heart's damage link/bounce search now only affects visible targets.",
+        "basis": "XalatathDarkHeartRitualDamageLinkPeriodicSearch SearchFilters '-' -> 'Visible' (required filter).",
+        "entries": [
+          "E91"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "An unused-looking bonus damage effect for Dark Heart detonation (0% chance) was removed. Whether this changes anything is not clear.",
+        "basis": "Removed CEffectDamage XalatathDarkHeartDetonateBonusDamage (Chance 0, Amount $XalatathDarkHeartRitualDetonationBonusDamage).",
+        "entries": [
+          "E180"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartDetonateBonusDamage",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Void Eruption now handles Xal'atath being Time Stopped: casting or releasing the Orb while time stopped is deferred and resumed, and the channel is cancelled if other orders are queued in the meantime.",
+        "basis": "New TargetingEnterSwitch (CasterIsTimeStopped branch), pending/queued-release behaviors, order-queue validators and cancel-order effects; UseValidator changed to XalatathVoidEruptionUseAllowedValidatorCombine; TargetingExit switch gains time-stop release case; ExecuteSet and RemoveBehaviors gain time-stop effects. Effect order in TargetingEnterSet partly reordered.",
+        "entries": [
+          "E136",
+          "E148",
+          "E150",
+          "E152",
+          "E153",
+          "E222",
+          "E223",
+          "E224",
+          "E225",
+          "E226",
+          "E227",
+          "E228",
+          "E229",
+          "E230",
+          "E231",
+          "E232",
+          "E233",
+          "E234",
+          "E235",
+          "E236",
+          "E237",
+          "E238",
+          "E239",
+          "E240",
+          "E241",
+          "E242",
+          "E243",
+          "E244",
+          "E245",
+          "E246",
+          "E247",
+          "E248",
+          "E249",
+          "E250",
+          "E251",
+          "E252",
+          "E253"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Void Eruption can no longer begin targeting while already targeting it or while a Void Step teleport is in progress.",
+        "basis": "TargetingEnterSet gains ValidatorArray XalatathVoidEruptionTargetingStartAllowedValidatorCombine (no Targeting behavior and Void Step teleport inactive).",
+        "entries": [
+          "E254",
+          "E255",
+          "E150"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "The update period of Void Eruption's targeting/facing loop now uses a constant instead of 0.0125 seconds. The new value is not shown.",
+        "basis": "XalatathVoidEruptionTargeting Period 0.0125 -> $XalatathVoidEruptionLoopPeriod (value not given).",
+        "entries": [
+          "E151"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathVoidEruptionLoopPeriod",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "cosmetic",
+        "text": "Void Eruption's aiming guide widths were enlarged (center 1.25 to 2.5, tier 2 3 to 5.5, tier 4 6 to 9.75) and a tier 3 guide (7.75) was added.",
+        "basis": "CActorQuad Width changes on XalatathVoidEruptionCenterMissileGuide, MissileGuideTier2, Tier4; new MissileGuideTier3 Width 7.75.",
+        "entries": [
+          "E137",
+          "E138",
+          "E139",
+          "E217"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "cosmetic",
+        "text": "Updated portrait lighting and portrait model flags; each skin now uses its own shoulder orb model, with new variant orb models added and the base one removed.",
+        "basis": "Storm_Portrait_Xalatath_Base lighting colors changed; ForcePortraitModel/TeenSafe flags removed from portrait models; XalatathVar1-4 gain ReplacementArray XalatathShoulderOrb -> _Var1.._Var4 (Var1/Var2 also reformatted); added XalatathShoulderOrb_Var1-4, removed XalatathShoulderOrb.",
+        "entries": [
+          "E107",
+          "E108",
+          "E109",
+          "E112",
+          "E114",
+          "E116",
+          "E118",
+          "E182",
+          "E213",
+          "E214",
+          "E215",
+          "E216"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 45162,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 10308,
+    "output_tokens_details": {
+      "thinking_tokens": 4865
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 45162,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 10308,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 45162,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 45162
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.283909,
+  "stopReason": "end_turn",
+  "requestId": "1575b60d-84d4-41cd-9809-cfcbd1c49aef",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

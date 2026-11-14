@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c6159fe1c3e119c30c79a9a104be9b13a2d4ba1deca99f9748ceb2fd18454571",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "043371108355d54a76c02d4c81e7c629fef4f37a93ae79f46a6b7d0996d182b9",
+  "output": {
+    "items": [
+      {
+        "subject": "Flailing Swipe",
+        "kind": "gameplay",
+        "text": "Damage increased from 48 to 62.",
+        "basis": "CEffectDamage StukovFlailingSwipeDamage Amount 48 -> 62.",
+        "entries": [
+          "E91"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Fetid Touch",
+        "kind": "gameplay",
+        "text": "Quest reward: the cooldown reduction of Weighted Pustule increased from 5 to 6 seconds.",
+        "basis": "CEffectModifyPlayer StukovWeightedPustuleFetidTouchQuestModification: Subtract on Abil StukovWeightedPustule Cost[0].Cooldown.TimeUse changed from 5.0 to 6.0.",
+        "entries": [
+          "E92"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says the reward reduces the cooldown of Weighted Pustule by 5 seconds, but the data now subtracts 6 seconds."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4453,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 560,
+    "output_tokens_details": {
+      "thinking_tokens": 162
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4453,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 560,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 4453,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4453
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.023593,
+  "stopReason": "end_turn",
+  "requestId": "4df12400-8216-4dcb-abaf-b6e62cc338a6",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

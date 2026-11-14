@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "8abb58f340d084f4770c9bf709c79f81448bf1134521b940ea01f0f8fe6e47f7",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1a8db7174fcce47dc5da64b23cceb458008cd7d1673ad389791991bdfd9b177d",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "All edits are to CActorQuad guide actors (parent swapped to StormGuideVisualQuadDownFantasy, Height set to $DryadThornwoodVineRange). Actors are client-side visuals and no abilities, effects, or validators are touched."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "Only the Height of the FarLeft and FarRight CActorQuad guide visuals changes (13 and 12 to $DryadThornwoodVineRange). These are display-only targeting indicators, and the ability's range, effects, and validators are not modified."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3897,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 380,
+    "output_tokens_details": {
+      "thinking_tokens": 92
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 3897,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 380,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 3897,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3897
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.01947,
+  "stopReason": "end_turn",
+  "requestId": "ae5c7486-26f6-450f-8c8d-87a69b6f7dca",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

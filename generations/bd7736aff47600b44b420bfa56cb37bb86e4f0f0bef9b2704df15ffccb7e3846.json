@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "bd7736aff47600b44b420bfa56cb37bb86e4f0f0bef9b2704df15ffccb7e3846",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "8b29103405207be9d9dd306785ffced6a01bf832a25dfd4375979407cb6e48c8",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "All entries are new skin assets: models, portrait actors, death ragdoll, texture-select macros, lighting and CSkin replacement arrays, info text, attribute IDs and product IDs. None touch abilities, stats, validators or behaviours."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The entries are CRewardSkin records that only set License IDs for the store and reward entitlements of the new skins. They have no effect on game rules."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4976,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 426,
+    "output_tokens_details": {
+      "thinking_tokens": 195
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4976,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 426,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 4976,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4976
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.024246,
+  "stopReason": "end_turn",
+  "requestId": "d616b2bd-0900-457f-9ec3-923a4dba3055",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

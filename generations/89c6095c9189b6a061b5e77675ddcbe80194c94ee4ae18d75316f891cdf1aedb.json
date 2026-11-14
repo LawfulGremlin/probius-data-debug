@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "89c6095c9189b6a061b5e77675ddcbe80194c94ee4ae18d75316f891cdf1aedb",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0849afee5452c3f555ab292c35223961d426e62eb4d45cce43541c867c799164",
+  "output": {
+    "verdict": "uncertain",
+    "explanation": "The new value matches, but the old value and the direction do not. CastIntroTime on MeiOWIcing goes from 0.125 to 0.5, which is an increase. The bullet says the cast time was reduced from 0.625 to 0.5. The 0.5 end value fits, but nothing in the data gives 0.625 as the old value. One reading is that the old cast was 0.125 plus a separate 0.5 s phase that is gone in the new build. The shown entries do not support that. MeiOWIcingPrepBuff has no duration, and the parent StormSkillshotDashParent has no cast timing. The other candidate is the slide duration (0.9375 to 0.875), which is not the bullet's 0.625 to 0.5. The data does not clearly contradict the bullet, because the bullet may count a different timing than CastIntroTime. It also does not confirm it, so this can't be settled from the data given.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7643,
+    "cache_read_input_tokens": 847,
+    "output_tokens": 1589,
+    "output_tokens_details": {
+      "thinking_tokens": 1192
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7643,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1589,
+        "cache_read_input_tokens": 847,
+        "cache_creation_input_tokens": 7643,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7643
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.046551,
+  "stopReason": "end_turn",
+  "requestId": "72296fb8-a5e7-423e-b7f1-7ad17112ea39",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

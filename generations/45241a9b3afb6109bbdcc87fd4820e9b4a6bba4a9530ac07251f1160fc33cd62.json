@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "genKey": "45241a9b3afb6109bbdcc87fd4820e9b4a6bba4a9530ac07251f1160fc33cd62",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "82dfbd5b2576fc1ea4c3e12d9b2765698d58db8fc82d5fd10488a2485ef09acc",
+  "output": {
+    "items": [
+      {
+        "subject": "Goblin Sapper",
+        "kind": "gameplay",
+        "text": "Lane Goblin Sapper ranged attack: the impact warning marker now appears when the missile launches and lasts 1.125 seconds, down from 1.25 seconds, and is removed when that duration ends. When the target point is within 0.5 range of the Sapper, the missile now launches from a point 0.5 forward of the Sapper.",
+        "basis": "MercLanerGoblinSapperWeaponLaunchMissile gains LaunchEffect=...RangedWarningCreatePersistent (removed from LaunchSet EffectArray; LaunchSet now uses new Switch). Warning persistent: ExpireDelay 1.25->1.125, PersistUntilDestroyed=1, PeriodicPeriodArray 0.0625, PeriodicValidator SourceNotDead, WhichLocation=LaunchSet. New Switch uses MercSapperWeaponMinimumDistanceCast (location compare range LT 0.5) to pick MissileOffset (LaunchOffset Y=0.5), else default missile.",
+        "entries": [
+          "E79",
+          "E80",
+          "E83",
+          "E86",
+          "E87",
+          "E90"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Goblin Sapper",
+        "kind": "gameplay",
+        "text": "Defender Goblin Sapper ranged attack: the impact warning marker now appears when the missile launches and lasts 1.125 seconds, down from 1.25 seconds, and is removed when that duration ends. When the target point is within 0.5 range of the Sapper, the missile now launches from a point 0.5 forward of the Sapper.",
+        "basis": "MercDefenderGoblinSapperWeaponLaunchMissile gains LaunchEffect=...RangedWarningCreatePersistent (removed from LaunchSet EffectArray; LaunchSet now uses new Switch). Warning persistent: ExpireDelay 1.25->1.125, PersistUntilDestroyed=1, PeriodicPeriodArray 0.0625, PeriodicValidator SourceNotDead, WhichLocation=LaunchSet. New Switch uses MercSapperWeaponMinimumDistanceCast (LT 0.5) to pick MissileOffset (LaunchOffset Y=0.5), else default missile.",
+        "entries": [
+          "E78",
+          "E81",
+          "E82",
+          "E88",
+          "E89"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Goblin Sapper",
+        "kind": "cosmetic",
+        "text": "Sapper attack warning visuals now disappear when the warning effect ends instead of when the damage effect starts; the attack actions also create an actor at the Sapper when the offset launch begins.",
+        "basis": "Warning actor models: Destroy trigger changed from Effect.*SapperDamage.Start to Effect.*RangedWarningCreatePersistent.Stop (FromEffectTreeDescendant). CActorAction gains On Effect.*WeaponLaunchMissileOffset.Start At Caster Send Create.",
+        "entries": [
+          "E74",
+          "E75",
+          "E76",
+          "E77"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Tyrande",
+        "kind": "unclear",
+        "text": "Removed the talent entries TyrandeHarshMoonlight (linked to Sentinel Shot) and TyrandeMoonlitArrows (linked to Light of Elune). The data shows only the removed entries, not whether any talent in the game is affected.",
+        "basis": "Removed CTalent entries with only Face and Abil (TyrandeSentinelShot, TyrandeLightofElune). Whether other data still references them is unknown.",
+        "entries": [
+          "E84",
+          "E85"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "TyrandeHarshMoonlight",
+            "mode": "references"
+          },
+          {
+            "id": "TyrandeMoonlitArrows",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "",
+        "kind": "cosmetic",
+        "text": "Interface: the death/stun icon in the channel bar is now rendered with subpixel rendering.",
+        "basis": "channelbars.stormlayout: added SubpixelRendering=true to the DeathStun icon frame.",
+        "entries": [],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "",
+        "kind": "cosmetic",
+        "text": "Interface: the ally ping on the party frame now checks whether the target is in a special death state instead of whether it is slowed.",
+        "basis": "uilib.galaxy libUIUI_gf_PartyFrameAllyPing: UnitHasBehaviorWithCategoryFlag changed from c_behaviorCategorySlow to c_behaviorCategorySpecialDeathState.",
+        "entries": [],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6256,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 2571,
+    "output_tokens_details": {
+      "thinking_tokens": 890
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6256,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2571,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 6256,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6256
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.050915,
+  "stopReason": "end_turn",
+  "requestId": "4af7554f-72a3-485d-a11e-c49d4480254b",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

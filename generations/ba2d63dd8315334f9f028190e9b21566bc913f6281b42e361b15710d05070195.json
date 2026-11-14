@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ba2d63dd8315334f9f028190e9b21566bc913f6281b42e361b15710d05070195",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "797cec7dc0cb32f37c8d660d62f60b159059eeabc2feaf4bf29cd41394c78a80",
+  "output": {
+    "verdict": "uncertain",
+    "explanation": "The data is consistent with the bullet, but I can't confirm it without the validator definition. The new XalatathVoidVolleyChargeApplyStackSet is gated by CasterNotBlindedAndTargetNotEvading. It now runs in XalatathWeaponPreImpactSet, which comes before XalatathHeroWeaponDamage. So the evasion check is made before the hit uses up the target's last Evasion charge. Previously the charge increment ran after the damage in the Hero and NonHero impact sets, with no evasion validator. A target on 1 charge would already have lost it by then, so the old order is a plausible cause of the bug. Whether that gating actually stops progress at 1 Evasion charge depends on what the validator checks. If it tests for the Evasion behavior being present, it fits. If it tests the charge count or a different behavior, it might not. The definition of CasterNotBlindedAndTargetNotEvading and the behavior it tests are not in the data given, so I'm requesting that entry.",
+    "lookups": [
+      {
+        "id": "CasterNotBlindedAndTargetNotEvading",
+        "mode": "entry"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5152,
+    "cache_read_input_tokens": 847,
+    "output_tokens": 804,
+    "output_tokens_details": {
+      "thinking_tokens": 338
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5152,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 804,
+        "cache_read_input_tokens": 847,
+        "cache_creation_input_tokens": 5152,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5152
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.028737,
+  "stopReason": "end_turn",
+  "requestId": "030e3219-97c4-4718-94ca-7def89ae5458",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

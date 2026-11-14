@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0931216baf38448504437f8bfee7400a71f7a03c3c8bda690685cce287e44a99",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "3a5e37222dc5e23b7ef33fa06e73fa4752a35ad05a4389f2e4170c55faad71ac",
+  "output": {
+    "items": [
+      {
+        "subject": "Party Mix",
+        "kind": "gameplay",
+        "text": "Crossfade's radius bonus upon completing the Quest increased from 20% to 30%. The Boombox's armor aura radius is increased by the same amount.",
+        "basis": "LucioCrossfadePartyMixQuestCompleteModifyPlayer: LucioCrossfadeSearchArea AreaArray[0].Radius (base 7) modifier 1.4 -> 2.1 (1.4/7=20%, 2.1/7=30%); LucioCrossfadeHealingRange/SpeedRange and Boombox ranges 1.4 -> 2.1; LucioBoomboxArmorSearchArea radius 1.4 -> 2.1.",
+        "entries": [
+          "E41"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Party Mix",
+        "kind": "cosmetic",
+        "text": "Visual scale of the Crossfade pulse effects and the Boombox team color ring adjusted to match the larger radius.",
+        "basis": "LucioCrossfadePulseHeal/PulseSpeed Scale 0.2 -> 0.3; LucioBoomboxTeamColor Scale multiply 1.2 -> 1.3; LucioCrossfadeHoverRangeSplat Scale 1.4 -> 2.1 (actor-only fields).",
+        "entries": [
+          "E41"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Summer Anthem",
+        "kind": "gameplay",
+        "text": "Unkillable duration increased from 1.5 to 2.5 seconds.",
+        "basis": "LucioSummerAnthemUnkillableBehavior Duration 1.5 -> 2.5.",
+        "entries": [
+          "E36"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Sound Barrier",
+        "kind": "gameplay",
+        "text": "Shield amount increased from 1296 to 1488.",
+        "basis": "LucioSoundBarrierShield DamageResponse ModifyLimit 27 -> 31, MaxStackCount 48: 27*48=1296, 31*48=1488 (matches tooltip 1488).",
+        "entries": [
+          "E37"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Slip",
+        "kind": "gameplay",
+        "text": "Movement Speed and Armor bonus duration increased from 1 to 2 seconds.",
+        "basis": "LucioWallRideSlip Duration 1 -> 2.",
+        "entries": [
+          "E38"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Soundwave",
+        "kind": "gameplay",
+        "text": "Knockback speed very slightly reduced (10.7 to 10.6992), shortening the knockback distance by about 0.0002.",
+        "basis": "LucioSoundwaveKnockback MoveSpeedMaximum/Minimum 10.7 -> 10.6992; Duration 0.25 so distance 2.675 -> 2.6748.",
+        "entries": [
+          "E34"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Subwoofer",
+        "kind": "gameplay",
+        "text": "Subwoofer knockback speed very slightly reduced (16.55 to 16.5468), shortening the knockback distance by about 0.001.",
+        "basis": "LucioSoundwaveKnockbackSubwoofer MoveSpeedMaximum/Minimum 16.55 -> 16.5468; Duration 0.3125 so distance 5.172 -> 5.171.",
+        "entries": [
+          "E35"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Heavy Casters",
+        "kind": "unclear",
+        "text": "The effect that removes the Push Off search persistent no longer specifies its location as the caster unit; the effect on gameplay is unknown.",
+        "basis": "LucioPushOffHeavyCastersDestroySearchPersistent: removed <WhichLocation Value=\"CasterUnit\" />; the engine default is not visible.",
+        "entries": [
+          "E39"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "LucioPushOffHeavyCastersDestroySearchPersistent",
+            "mode": "references"
+          },
+          {
+            "id": "LucioPushOffScanPersistent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Crossfade",
+        "kind": "internal",
+        "text": "Reordered the Hidden entry in Crossfade's search filter list; the same filters apply.",
+        "basis": "LucioCrossfadeSearchArea SearchFilters: Hidden moved from before Stasis to the end of the exclusion list; same set of flags.",
+        "entries": [
+          "E40"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7242,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 2855,
+    "output_tokens_details": {
+      "thinking_tokens": 1197
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7242,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2855,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 7242,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7242
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.057699,
+  "stopReason": "end_turn",
+  "requestId": "ee539e3f-2e42-4e68-9939-19ccd69cb93f",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

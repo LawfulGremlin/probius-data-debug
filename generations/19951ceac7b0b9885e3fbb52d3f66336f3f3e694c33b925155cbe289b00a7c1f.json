@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "genKey": "19951ceac7b0b9885e3fbb52d3f66336f3f3e694c33b925155cbe289b00a7c1f",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "9e1a38a5f1fbfd9410324b4377eff0731b1fefda66f087dda195e341fbf8ab37",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay change.",
+        "basis": "The change only swaps the LaunchActor, CenterActor and ImpactActor references on the CActorQuad JainaFrostboltElementalGuide to the Fantasy-style guide visual actors. This is a client-side targeting-guide display with SuppressSaveLoad, and no numbers, validators, effects or behaviours change."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1204,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 195,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1204,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 195,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 1204,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1204
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.006848,
+  "stopReason": "end_turn",
+  "requestId": "c845872f-3086-4ec9-adcc-4d4553837f3c",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

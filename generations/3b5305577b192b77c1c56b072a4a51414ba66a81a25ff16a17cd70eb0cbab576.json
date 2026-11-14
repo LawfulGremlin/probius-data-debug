@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "genKey": "3b5305577b192b77c1c56b072a4a51414ba66a81a25ff16a17cd70eb0cbab576",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "af4d2b54ef3ac00800cc5d64f2a9b8d1bcdff207120c82b9fcd6de016c5da15a",
+  "output": {
+    "items": [
+      {
+        "subject": "Eyes in the Dark",
+        "kind": "gameplay",
+        "text": "When Eyes in the Dark's Stealth ends after its 3 seconds, Greymane's short Unrevealable safety effect from the talent (0.625 seconds long) is now also removed at that moment, along with the existing hold-fire removal. Previously only the hold-fire effect was removed.",
+        "basis": "E26 FinalEffect RemoveHoldFireBehavior -> GreymaneDisengageEyeInTheDarkRemoveSet (E29), which runs E30 (remove GreymaneDisengageEyesInTheDarkDecloakSafety) then RemoveHoldFireBehavior. Looked-up DecloakSafety is a CBehaviorBuff with parent StormUnrevealableCloak, Duration 0.625. It is applied to the caster by an existing apply effect, and a validator checks for its absence. Where the apply effect runs is not shown, so how often the early removal matters is a reading of engine semantics.",
+        "entries": [
+          "E26",
+          "E29",
+          "E30"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5879,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 923,
+    "output_tokens_details": {
+      "thinking_tokens": 491
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5879,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 923,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5879,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5879
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.032937,
+  "stopReason": "end_turn",
+  "requestId": "1fd81602-47cf-470b-b71f-825c46af8650",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

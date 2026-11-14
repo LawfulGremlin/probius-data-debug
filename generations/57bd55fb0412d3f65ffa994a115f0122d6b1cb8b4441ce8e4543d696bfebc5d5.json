@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "genKey": "57bd55fb0412d3f65ffa994a115f0122d6b1cb8b4441ce8e4543d696bfebc5d5",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "c1950cee8cab55096f6bc061d6d5d9ad5e1cab4163e98d235639a1c8c21badb1",
+  "output": {
+    "items": [
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "Harbinger's Consumption's orbiting Void Orbs now carry a new behavior that ties their orbital rotation to Void Eruption charging and to time stop (a time-stop effect on the caster). The orbs also gain a visual growth controller when they spawn. The data shows that the orbit rotation is removed and re-applied depending on these conditions, but not in which direction the old and new behavior differ in play, so the player-visible effect is not confirmed.",
+        "basis": "New buff XalatathOrbitalEruptionOrbTimeStopBehaviorBuff: DisableValidatorArray = CasterIsTimeStopped and XalatathVoidEruptionChargingActiveValidatorUnitCompareBehaviorCount (Creator has XalatathVoidEruptionCharging count > 0); EnableEffect = XalatathOrbitalEruptionOrbitRotateRemoveKinetic (removes XalatathOrbitalEruptionOrbitKineticRotate); DisableEffect = XalatathOrbitalEruptionOrbitRotateReapplyEffectSet (re-applies it via XalatathOrbitalEruptionOrbitRotateApplyKinetic). The buff and XalatathVoidEruptionVisualGrowControllerApplyBehavior are added to XalatathOrbitalEruptionOrbChargeSpawnEffectSet. The rotate kinetic's Around now has Effect=XalatathOrbitalEruptionOrbChargeSpawnEffectSet. The enable/disable effect pairing looks inverted relative to the validator names and the engine's validator-combination semantics (any vs. all) are not shown, so the net behavior cannot be determined from these lines.",
+        "entries": [
+          "E155",
+          "E158",
+          "E264",
+          "E265",
+          "E266",
+          "E267"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7164,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1772,
+    "output_tokens_details": {
+      "thinking_tokens": 1070
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7164,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1772,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 7164,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7164
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.046567,
+  "stopReason": "end_turn",
+  "requestId": "5dc42ed1-2900-4a9b-823c-12c1fa86bade",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

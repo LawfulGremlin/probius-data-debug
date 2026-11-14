@@ -1,0 +1,440 @@
+{
+  "schemaVersion": 1,
+  "genKey": "838e8386814dffbb58cff9cde651e4711b88542c3f9ad5769cd5bf5650c11d4e",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "6dd3fb80432a3d455f2a67c02bc606de7a5141e0a886d3f5103fc033dd05b6f2",
+  "output": {
+    "items": [
+      {
+        "subject": "Silence of the Lamb",
+        "kind": "gameplay",
+        "text": "Silence duration increased from 1 to 1.5 seconds.",
+        "basis": "XalatathSilenceOftheLambSilenceEnemyBehavior (StormSilence child) Duration 1 -> 1.5.",
+        "entries": [
+          "E78"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says enemies are Silenced for 2 seconds; the data now gives the silence behavior a duration of 1.5 seconds (it was 1)."
+      },
+      {
+        "subject": "Void Step",
+        "kind": "gameplay",
+        "text": "The triangular teleport pattern is smaller. The first teleport distance is reduced from 5.5 to 4.5, and the other two points move from (5.5, 3.5) to (4.5, 2.85).",
+        "basis": "XalatathVoidStepPeriodicPersistent PeriodicOffsetArray: Y -5.5 -> -4.5; X 5.5,Y 3.5 -> X 4.5,Y 2.85; X -5.5,Y 3.5 -> X -4.5,Y 2.85. Paradox Loop's persistent (XalatathParadoxLoopPeriodicPersistent) gets the same offset changes.",
+        "entries": [
+          "E81",
+          "E85"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "gameplay",
+        "text": "The first teleport now happens immediately. The delay before it is reduced from 0.0625 to 0 seconds.",
+        "basis": "XalatathVoidStepPeriodicPersistent first PeriodicPeriodArray 0.0625 -> 0.",
+        "entries": [
+          "E81"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "gameplay",
+        "text": "The area where Void Step reveals and searches for enemies is smaller. It shrinks to match the new teleport triangle, with its points moving from 5.5/3.5 to 4.5/2.85.",
+        "basis": "Triangle vertices in XalatathVoidStepEnemySearch (which applies XalatathVoidStepImpactSet), XalatathVoidStepSearchAINotifyEffect and XalatathVoidStepInitialAreaReveal changed from (±5.5, 3.5)/(0, -5.5) to (±4.5, 2.85)/(0, -4.5).",
+        "entries": [
+          "E82",
+          "E83",
+          "E84"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "gameplay",
+        "text": "Void Step no longer takes effect while Xal'atath is Rooted.",
+        "basis": "XalatathVoidStepInitialSet gained ValidatorArray CasterNotRooted.",
+        "entries": [
+          "E80"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart's Protection",
+        "kind": "gameplay",
+        "text": "The Silence is now applied by the Dark Heart's detonation itself, both on a Marked target and on a normal detonation impact. It is no longer applied through a radius search that started when the Dark Heart spawned.",
+        "basis": "Removed XalatathDarkHeartsProtectionApplySilenceSearchDebuff from XalatathDarkHeartRitualSpawnSet. Removed the Radius area ($XalatathDarkHeartRitualLinkRadius) from XalatathDarkHeartsProtectionSilenceSearch. Added XalatathDarkHeartsProtectionApplySilenceBehavior to XalatathDarkHeartRitualDetonateOnMarkedSet and XalatathDarkHeartRitualDetonationImpactSet. The exact set of enemies silenced depends on how the impact sets are targeted.",
+        "entries": [
+          "E89",
+          "E90",
+          "E94",
+          "E95"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartsProtectionApplySilenceBehavior",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartRitualDetonationImpactSet",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Anchored Core",
+        "kind": "gameplay",
+        "text": "Dark Heart damage bounces now only target enemies that are visible to Xal'atath's team.",
+        "basis": "SearchFilters of XalatathDarkHeartRitualChainDamageSearchForNewTarget and XalatathDarkHeartRitualDamageLinkChainTargetSearchForNewTarget2 changed from required '-' to 'Visible'; the excluded filters are unchanged.",
+        "entries": [
+          "E92",
+          "E93"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Anchored Core",
+        "kind": "unclear",
+        "text": "A constant for an Anchored Core link range increase (1.5) was removed. The given lines do not show what used it.",
+        "basis": "Removed const $XalatathAnchoredCoreLinkRangeIncrease = 1.5. No changed entry in this set references it.",
+        "entries": [
+          "E177"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathAnchoredCoreLinkRangeIncrease",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Barrier",
+        "kind": "gameplay",
+        "text": "Dark Barrier Shield stacks are now only gained when the Dark Heart damages a Hero.",
+        "basis": "XalatathDarkBarrierApplyStack gained ValidatorArray TargetIsHero.",
+        "entries": [
+          "E97"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "New charge-count conditions were added around the 60-stack quest milestone (2, 4 and 6 charges, with a new upper bound of fewer than 8 charges). The given lines do not show which behavior they control.",
+        "basis": "Added XalatathHasLT2/LT4/LT8VoidVolleyCharges and the combines XalatathVoidVolleyBaseChargeSecondMilestoneValidatorCombine, XalatathVoidVolleyTwoChargesBeforeSecondMilestone, XalatathVoidVolleyTwoChargesSecondMilestoneValidatorCombine and XalatathVoidVolleySixChargesBeforeSecondMilestone. XalatathVoidVolleySixChargesSecondMilestoneValidatorCombine now also requires LT 8 charges (and its entry order changed).",
+        "entries": [
+          "E106",
+          "E205",
+          "E208",
+          "E202",
+          "E210",
+          "E203",
+          "E206",
+          "E211"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidVolleySixChargesSecondMilestoneValidatorCombine",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidVolleyTwoChargesBeforeSecondMilestone",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Crushing Cascade",
+        "kind": "gameplay",
+        "text": "The slow now uses its own behavior: 6.25% Movement Speed reduction per projectile hit for 1.5 seconds, stacking up to 8 times (50% maximum).",
+        "basis": "Added XalatathCrushingCascadeSlowBehavior: MaxStackCount 8, Duration 1.5, UnifiedMoveSpeedFactor -0.0625 (8 x 6.25% = 50%). Applied by XalatathCrushingCascadeApplySlowBehavior, which is validated by TargetNotUnstoppable and the Crushing Cascade talent check. The previous values are not shown.",
+        "entries": [
+          "E183",
+          "E184"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says 6% for 2 seconds, up to 50%. The data gives 6.25% per stack and a 1.5 second duration (maximum 8 x 6.25% = 50%)."
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Contact damage dealt while the Orb flies is reduced by 20% / 15% / 10% / 5% at charge tiers 1 / 2 / 3 / 4.",
+        "basis": "$XalatathVoidEruptionFlightDamagePerSecondTier1-4: 1800->1440 (x0.80), 2000->1700 (x0.85), 2400->2160 (x0.90), 2800->2660 (x0.95). The per-period damage consts multiply these by $XalatathVoidEruptionFlightDamagePeriod.",
+        "entries": [
+          "E124",
+          "E125",
+          "E126",
+          "E127"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "The orbiting Void Orbs' contact damage is reduced by 20% / 15% / 10% / 5% at charge tiers 1 / 2 / 3 / 4.",
+        "basis": "$XalatathOrbitalEruptionFlightDamagePerSecondTier1-4: 1800->1440, 2000->1700, 2400->2160, 2800->2660 (x0.80 / 0.85 / 0.90 / 0.95). The per-period consts multiply these by $XalatathVoidEruptionFlightDamagePeriod.",
+        "entries": [
+          "E132",
+          "E133",
+          "E134",
+          "E135"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "The orbs' explosion base damage by charge tier is reduced: 400 to 320, 500 to 425, 600 to 540 and 700 to 665.",
+        "basis": "$XalatathOrbitalEruptionDamageTier1-4 changed 400->320, 500->425, 600->540, 700->665. They are used as Amount in XalatathOrbitalEruptionFinalDamageTier1-4.",
+        "entries": [
+          "E128",
+          "E129",
+          "E130",
+          "E131"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Void Eruption's charge timer and contact damage ticks now follow Xal'atath's own time scale instead of running independently.",
+        "basis": "XalatathVoidEruptionTimestamp gained UseTimeScale=1 and TimeScaleSource=Caster. XalatathVoidEruptionOrbDamageControllerBehaviorBuff gained TimeScaleSource=Caster.",
+        "entries": [
+          "E149",
+          "E157"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "The Void Eruption missile, carrier and center units, and the Harbinger's Consumption orb units, can no longer be selected or targeted and are immune to friendly abilities.",
+        "basis": "Added FlagArray Unselectable=1 and Untargetable=1, and Attributes ImmuneToFriendlyAbilities=1, to XalatathOrbitalEruptionOrbUnit, XalatathVoidEruptionDummyMissile, XalatathOrbitalEruptionCenterDummyUnit, XalatathVoidEruptionCarrierMissileTier1-4Unit and XalatathOrbitalEruptionCenterMissileTier1-4Unit.",
+        "entries": [
+          "E154",
+          "E146",
+          "E156",
+          "E163",
+          "E164",
+          "E165",
+          "E166",
+          "E167",
+          "E168",
+          "E169",
+          "E170"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "The orbit binding for the center missiles no longer skips units that are in Stasis.",
+        "basis": "SearchFilters of XalatathOrbitalEruptionBindCenterMissileTier1-4EnumArea changed from '-;Dead,Stasis' to '-;Dead'.",
+        "entries": [
+          "E159",
+          "E160",
+          "E161",
+          "E162"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "The orbiting orbs' rotation now reacts to time stop and to Void Eruption charging: a new behavior removes and reapplies the orbit rotation. The given lines do not show exactly when the orbs stop or resume orbiting.",
+        "basis": "Added XalatathOrbitalEruptionOrbTimeStopBehaviorBuff (DisableValidators CasterIsTimeStopped and XalatathVoidEruptionChargingActiveValidatorUnitCompareBehaviorCount; EnableEffect removes the rotate kinetic; DisableEffect reapplies it). It is applied in XalatathOrbitalEruptionOrbChargeSpawnEffectSet. XalatathOrbitalEruptionOrbitKineticRotate's Around now carries the effect XalatathOrbitalEruptionOrbChargeSpawnEffectSet.",
+        "entries": [
+          "E155",
+          "E158",
+          "E264",
+          "E265",
+          "E266",
+          "E267"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionChargingActiveValidatorUnitCompareBehaviorCount",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathOrbitalEruptionOrbitRotateApplyKinetic",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "The time ranges that define the Orb's size tiers 2 and 3 changed: their upper bounds now use new tier-specific MaxLoops constants instead of the next tier's MinLoops. The given lines do not show whether the values differ.",
+        "basis": "XalatathVoidEruptionScaleTier2Elapsed MaxLoopsElapsed $XalatathVoidEruptionScaleTier3MinLoops -> $XalatathVoidEruptionScaleTier2MaxLoops; XalatathVoidEruptionScaleTier3Elapsed $XalatathVoidEruptionScaleTier4MinLoops -> $XalatathVoidEruptionScaleTier3MaxLoops.",
+        "entries": [
+          "E144",
+          "E145"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathVoidEruptionScaleTier2MaxLoops",
+            "mode": "entry"
+          },
+          {
+            "id": "$XalatathVoidEruptionScaleTier3MaxLoops",
+            "mode": "entry"
+          },
+          {
+            "id": "$XalatathVoidEruptionScaleTier3MinLoops",
+            "mode": "entry"
+          },
+          {
+            "id": "$XalatathVoidEruptionScaleTier4MinLoops",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "cosmetic",
+        "text": "The Orb's visual growth now pauses and resumes together with the charge state. The explosion splat visual is now a separate model per charge tier, with scales 0.45, 0.65, 0.85 and 1.",
+        "basis": "Added XalatathVoidEruptionVisualGrow* behaviors and effects (controller buff with period $XalatathVoidEruptionLoopPeriod). Actors got PauseScale on XalatathVoidEruptionVisualGrowBehaviorBuff On/Off, and the spawn sets apply the controller. XalatathVoidEruptionMissileInitialImpact lost its tier triggers, which moved to the new Tier1-4 child actors with Scale .45/.65/.85/1.",
+        "entries": [
+          "E140",
+          "E141",
+          "E142",
+          "E147",
+          "E143",
+          "E218",
+          "E219",
+          "E220",
+          "E221",
+          "E256",
+          "E257",
+          "E258",
+          "E259",
+          "E260",
+          "E261",
+          "E262",
+          "E263"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "cosmetic",
+        "text": "The Void Volley impact visual effect was removed. Only the impact sound remains.",
+        "basis": "ImpactMap Model=XalatathVoidVolleyImpact removed from the six XalatathVoidVolley2Attack* actions.",
+        "entries": [
+          "E171",
+          "E172",
+          "E173",
+          "E174",
+          "E175",
+          "E176"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "cosmetic",
+        "text": "Portrait model flags and portrait lighting were updated for the base, variant and Voidflame skins. The Var1 shoulder orb model was removed.",
+        "basis": "XalatathPortraitAddition lost the ForcePortraitModel and TeenSafe flags. CLight Storm_Portrait_Xalatath_Var1-4 and Voidflame/Voidflame_Var1-4 got new directional light colors and multipliers. CModel XalatathShoulderOrb was removed.",
+        "entries": [
+          "E110",
+          "E111",
+          "E113",
+          "E115",
+          "E117",
+          "E119",
+          "E120",
+          "E121",
+          "E122",
+          "E123",
+          "E181"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 43481,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 12372,
+    "output_tokens_details": {
+      "thinking_tokens": 6590
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 43481,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 12372,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 43481,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 43481
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.297825,
+  "stopReason": "end_turn",
+  "requestId": "e61c75bc-f53a-40d2-87bd-b9d49b13c92e",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

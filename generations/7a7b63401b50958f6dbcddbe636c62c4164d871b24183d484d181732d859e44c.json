@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7a7b63401b50958f6dbcddbe636c62c4164d871b24183d484d181732d859e44c",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "f9e2a7300c2179d53ee9e0455db4bdbba24eda328f6b609bb3fe24a322e05c46",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Dark Heart now uses the generic summoned-unit trackers instead of the Shadow Mark trackers, and Unstable Core's void flames are now a persistent area effect instead of a unit.",
+        "basis": "E172 swaps the XalatathShadowMarkUnitTracker and XalatathShadowMarkDummyUnitTracker behaviors on XalatathDarkHeartRitual for StormSummonedUnitTargetTracker and StormSummonedUnitDamagedUnitTracker. E144 replaces XalatathUnstableCoreCreateUnit with XalatathUnstableCoreCreatePersistent. E217, E219 and E235 add a new pulse effect with a tracked-units validator."
+      },
+      {
+        "item": "V2",
+        "verdict": "gameplay",
+        "text": "Void Eruption now uses the reworked V2 ability with new damage effects and level scaling. Xal'atath's life regeneration now comes from a constant and no longer scales per level.",
+        "basis": "E163 removes the LevelScalingArray LifeRegenRate modification on HeroXalatath, and swaps the Void Eruption scaling entries for the XalatathVoidEruptionV2FlightDamage and XalatathVoidEruptionV2ExplosionDamage effects. E171 changes LifeRegenRate from 2.6484 to $XalatathLifeRegen. E164 and E171 repoint the talent, ability and card layout to XalatathVoidEruptionV2. E143 gives XalatathVoidStepCasterBehavior the StormArmor parent."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only actor events, sounds, guide quads, regions, visual constants and an actor-scale accumulator token are added or changed. The guide regions only drive tint and visibility, and the entries contain no damage, cost or validator changes."
+      },
+      {
+        "item": "V4",
+        "verdict": "gameplay",
+        "text": "Cloak of Shadows now grants Spell Armor to every armor set (Hero, Merc, Monster, Summon, Structure, Minion) through a modification of the Void Step caster buff, which now has the StormArmor parent.",
+        "basis": "E166 adds six FlatModification entries on XalatathVoidStepCasterBehavior ArmorModification.ArmorSet[*].ArmorMitigationTable[Ability] using $XalatathCloakOfShadowsSpellArmorBonus. E143 sets parent=\"StormArmor\". No entry here removes an equivalent armor source, so this adds a new armor mechanism."
+      },
+      {
+        "item": "V5",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E143 only renames the disabled ability link from XalatathVoidEruption to XalatathVoidEruptionV2, which is the hero's current ability. The StormArmor parent adds no values without the talent's modifications."
+      },
+      {
+        "item": "V6",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only the Hidden InfoFlag on the portal decay buff is removed. This controls display, and the regen modification and validator are unchanged."
+      },
+      {
+        "item": "V7",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The explicit <Vital value=\"Life\"/> is removed from a CValidatorUnitCompareVital. Life is the default vital, so the comparison against 5.6875 is unchanged."
+      },
+      {
+        "item": "V8",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Actor scale text changes from .550000 to 0.550000, the same value on cosmetic splat actors."
+      },
+      {
+        "item": "V9",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only SimpleDisplayText tooltip references are removed from CButton entries."
+      },
+      {
+        "item": "V10",
+        "verdict": "gameplay",
+        "text": "Void Eruption was rebuilt as a new channeled orb ability with early-recast launch, flight damage with Blind and an explosion, daze interrupt handling, and token-based growth and crit conditions.",
+        "basis": "E343-E469 add new behaviors, effects, validators, damage effects (E399, E430), Blind buffs (E355, E356), a missile mover and a missile unit. The entries show an entire rule set being created, with no old-versus-new value comparison in the data."
+      },
+      {
+        "item": "V11",
+        "verdict": "gameplay",
+        "text": "Harbinger's Consumption now spawns three orbiting orbs that follow Xal'atath and detonate with the Void Eruption missile. This is a new implementation with its own units, kinetics and effects.",
+        "basis": "E354-E454 add the XalatathHarbingersConsumptionOrbitalTracker (3 units), a missile unit, orbit units with follow and rotate kinetics, launch and impact effect switches, and orbit-based impact searches. This is new behavior logic."
+      },
+      {
+        "item": "V12",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only CActorModel, CActorUnit with Invisible models, and CModel entries are added. They handle visuals, scaling, tint and pausing on time stop, and carry no gameplay logic."
+      },
+      {
+        "item": "V13",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only SimpleDisplayText is removed from a CButton."
+      },
+      {
+        "item": "V14",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only SimpleDisplayText is removed from a CButton."
+      },
+      {
+        "item": "V15",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only SimpleDisplayText is removed from a CButton."
+      },
+      {
+        "item": "V16",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Actor scale and site-op offset values are rewritten with extra decimals (.809 to 0.809000, 5.10 to 5.100000, and so on), with the same numeric values on guide and splat actors."
+      },
+      {
+        "item": "V17",
+        "verdict": "agree",
+        "text": "",
+        "basis": "All changes are CActorModel and CActorSound events plus a CModel. The actors and sounds are triggered from the new persistent or damage effects, and the removed actors only played visuals and sound."
+      },
+      {
+        "item": "V18",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only the Hidden InfoFlag is removed from a marker buff that has no other fields."
+      },
+      {
+        "item": "V19",
+        "verdict": "gameplay",
+        "text": "Void Step's teleport counter reset now happens when the teleport persistent starts, only if the teleport is active, instead of in Void Step's initial effect set.",
+        "basis": "E146 removes XalatathVoidAcolyteResetTeleportCounter from XalatathVoidStepInitialSet. E147 adds it as the InitialEffect of XalatathVoidStepPeriodicPersistent, which is gated by the CheckTeleportActive validator. This changes both when the reset runs and the conditions it requires."
+      },
+      {
+        "item": "V20",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The entries are actor sounds, actor models, actor sites and regions, an actor query response, and a unit-filter validator used only by the actor query. They have no gameplay effect."
+      },
+      {
+        "item": "V21",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only CHeroMastery and CRewardHeroMastery entries are added, with product IDs and licenses for cosmetic Mastery rings."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 84922,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 5639,
+    "output_tokens_details": {
+      "thinking_tokens": 3177
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 84922,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 5639,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 84922,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 84922
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.39616,
+  "stopReason": "end_turn",
+  "requestId": "df050889-73e0-48d8-91db-a9c0bf00f763",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

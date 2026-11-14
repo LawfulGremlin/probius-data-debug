@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ef01b038ac6f47a24fb2841021bc1df2f0ff0ab61a441837737b5d594d24e362",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ea752028ade3d1f2cdb262d6d46f717aa564e0d82108fa5b909cea51e8578f82",
+  "output": {
+    "items": [
+      {
+        "subject": "Surging Fist",
+        "kind": "gameplay",
+        "text": "The second activation of Surging Fist, which releases the charged dash, now takes its direction from the point targeted or clicked when it is activated, instead of from a continuously tracked mouse position. The release command can now be used as a targeted, quick-cast ability and can be held down.",
+        "basis": "ChoSurgingFistTrigger changed from CAbilEffectInstant to CAbilEffectTarget with Range=500, Arc=360, SharedFlags ForceQuickCast=1, Flags TransientPreferred=1, and Continuous=1 on the Execute button. Galaxy: the SurgingFistMouseTracker mouse-moved trigger is no longer enabled or added. SurgingFistExecuteChargetomouse now builds the target point from EventMouseClickedPosXWorld/YWorld, or from EventPlayerEffectUsedPoint when the click was not the left mouse button, instead of the tracked mouse position.",
+        "entries": [
+          "E10"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Surging Fist",
+        "kind": "gameplay",
+        "text": "After Surging Fist ends, Cho's collision inner radius is now reset to 0.9375, the same as his base value. It was reset to 1 before.",
+        "basis": "ChoSurgingFistResetUnitRadius set Unit,HeroCho,InnerRadius to the literal 1; it now uses $ChoUnitInnerRadius = 0.9375. Radius is unchanged at 1.1875 ($ChoUnitRadius).",
+        "entries": [
+          "E8",
+          "E11",
+          "E12"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Cho",
+        "kind": "internal",
+        "text": "Cho's unit radius and inner radius are now stored as shared constants. Their values are unchanged, at 1.1875 and 0.9375.",
+        "basis": "CUnit#HeroCho Radius changed from the literal 1.1875 to $ChoUnitRadius (1.1875), and InnerRadius from the literal 0.9375 to $ChoUnitInnerRadius (0.9375). The values are identical.",
+        "entries": [
+          "E9"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8494,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 1285,
+    "output_tokens_details": {
+      "thinking_tokens": 465
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 8494,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1285,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 8494,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8494
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.047007,
+  "stopReason": "end_turn",
+  "requestId": "eb87e041-3f02-4b5e-955a-fb1ded41cdcf",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

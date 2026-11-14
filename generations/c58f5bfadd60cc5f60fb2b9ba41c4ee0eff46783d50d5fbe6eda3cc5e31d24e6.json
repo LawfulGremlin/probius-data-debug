@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c58f5bfadd60cc5f60fb2b9ba41c4ee0eff46783d50d5fbe6eda3cc5e31d24e6",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "07a56799dc3f442704616068b642ec7319199984da7f1d9be9424b14c918afe6",
+  "output": {
+    "items": [
+      {
+        "subject": "Valla",
+        "kind": "cosmetic",
+        "text": "Added a new Valla skin variant set (OWC20 No Mask) with Variations 3, 4 and 5, including a new unmasked model, death ragdoll, portrait and portrait lighting, and recolored textures for Variations 4 and 5.",
+        "basis": "New CActorPortrait, CActorModel, CModel (DemonHunterSkinOWC20NoMask*, portrait, ragdoll, PortraitVar1/Var2), CSkin DemonHunterOWC20NoMaskCommon, Var3/Var4/Var5 and texture macros; no ability or talent data touched.",
+        "entries": [
+          "E18",
+          "E19",
+          "E20",
+          "E21",
+          "E22",
+          "E23",
+          "E24",
+          "E26",
+          "E27",
+          "E28",
+          "E30",
+          "E31",
+          "E32",
+          "E34"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Valla",
+        "kind": "internal",
+        "text": "Added store and reward entries for the new skin variants (licenses and product IDs); no gameplay effect.",
+        "basis": "New CRewardSkin DemonHunterOWC20Var3/Var4/Var5 with License values 1064006, 1064007, 1064026; no gameplay fields.",
+        "entries": [
+          "E25",
+          "E29",
+          "E33"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8168,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 499,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 8168,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 499,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 8168,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8168
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.037843,
+  "stopReason": "end_turn",
+  "requestId": "5db0484a-58b5-4320-8463-1b0110499e85",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

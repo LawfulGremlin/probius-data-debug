@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "genKey": "822e9d0009759a4aa9794bfe464ee466f6d5b3331d68747939fa9837474e5893",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0ba70013be598305aa07b19da4bd36cf8b85493fef7f7ed1f0fb14773465d227",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The only change swaps the literal Radius (1.1875) and InnerRadius (0.9375) on HeroCho for the $ChoUnitRadius and $ChoUnitInnerRadius constants. The description says the constants keep the same values, and nothing in the shown entries contradicts that. The constant definitions aren't in the diff, so I could not check them directly. Assuming they resolve to 1.1875 and 0.9375, collision and selection sizes stay the same."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2014,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 448,
+    "output_tokens_details": {
+      "thinking_tokens": 215
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 2014,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 448,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 2014,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2014
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.012618,
+  "stopReason": "end_turn",
+  "requestId": "2e4d4441-2fc5-4eae-8744-63fb718137a6",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "11a5f247cbb856b0a90db4ca4dcb724c6875bceb57041d6c96b6064bde60899d",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0a31c893e9c367e1b3c81291019bd03d5fe8c3638f61c19c95b82e348dd09811",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "E1–E4 only remove the LeechScoreArray entry, which controls which post-game score stat the leech is credited to. LeechFraction (0.2), damage amounts and modifiers are unchanged."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "E5 only adds a LeechScoreArray entry (SelfHealing, validated by SourceIsHero), which is statistics tracking. LeechFraction (1), LeechValidator (TargetIsHero), LeechRecipientArray (Source) and Amount (137) are unchanged."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2278,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 359,
+    "output_tokens_details": {
+      "thinking_tokens": 76
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 2278,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 359,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 2278,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2278
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.012784,
+  "stopReason": "end_turn",
+  "requestId": "3500b0fd-4e1d-4c3e-8e45-0e2b62ddcb9f",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

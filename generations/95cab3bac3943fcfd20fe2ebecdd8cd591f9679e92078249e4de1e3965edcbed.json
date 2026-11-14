@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "95cab3bac3943fcfd20fe2ebecdd8cd591f9679e92078249e4de1e3965edcbed",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "001312dbdfebeec48d0556dd791b3f72cd95bb0ac6ea3abe8d11016871ad590f",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Lúcio's Crossfade (with the Party Mix quest reward) now has its aura radius increased from 1.4 to 2.1 for both the Crossfade and Boombox armor search areas.",
+        "basis": "E41 changes LucioCrossfadePartyMixQuestCompleteModifyPlayer: Effect LucioCrossfadeSearchArea AreaArray[0].Radius 1.4 -> 2.1 and Effect LucioBoomboxArmorSearchArea AreaArray[0].Radius 1.4 -> 2.1. These are effect radii that determine who is affected, not just visual scale; the actor Range and Scale changes are only the cosmetic part."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E40 only moves 'Hidden' from the middle to the end of the SearchFilters list in LucioCrossfadeSearchArea. The set of filter flags is identical, and order within a filter list does not change targeting."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2263,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 536,
+    "output_tokens_details": {
+      "thinking_tokens": 136
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 2263,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 536,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 2263,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2263
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.014494,
+  "stopReason": "end_turn",
+  "requestId": "cc6fe0ae-f5d4-49f8-b12b-d6ecf6aa519d",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

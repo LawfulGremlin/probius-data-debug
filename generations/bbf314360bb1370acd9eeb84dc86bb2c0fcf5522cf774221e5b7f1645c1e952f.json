@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "bbf314360bb1370acd9eeb84dc86bb2c0fcf5522cf774221e5b7f1645c1e952f",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "088c5870b2cdbe693f8d9b632968d8a83fcbca7e0d76da4b852ba5076db8114e",
+  "output": {
+    "verdict": "confirmed",
+    "explanation": "The data matches the bullet. Before the change, XalatathWeaponMissilesImpactSwitch routed every impact to a hero or non-hero impact set. Both sets built Void Volley charge with no evasion check. After the change, E162 puts XalatathWeaponPreImpactSet into the impact set ahead of XalatathHeroWeaponDamage (the old Marked Resilience set now sits inside that pre-impact set). PreImpactSet (E227) contains XalatathVoidVolleyChargeApplyStackSet (E224). That set is gated by CasterNotBlindedAndTargetNotEvading, which is CasterNotBlinded AND TargetNotEvading. The check runs before damage is applied, so a target with 1 Evasion charge left still counts as evading when the attack lands. The hit would use up that last charge, but no Void Volley charge is gained from it. This is the case the bullet describes. The remaining changes (E155, E161, E225) only move the duration and primed behaviors into the gated set and do not change this reading.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5345,
+    "cache_read_input_tokens": 847,
+    "output_tokens": 795,
+    "output_tokens_details": {
+      "thinking_tokens": 349
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5345,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 795,
+        "cache_read_input_tokens": 847,
+        "cache_creation_input_tokens": 5345,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5345
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.029419,
+  "stopReason": "end_turn",
+  "requestId": "2eaa183e-953c-4232-9eec-86c93b80271e",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

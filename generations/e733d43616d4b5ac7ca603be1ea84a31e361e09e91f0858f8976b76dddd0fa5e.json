@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e733d43616d4b5ac7ca603be1ea84a31e361e09e91f0858f8976b76dddd0fa5e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "5b3a94f7368bb5c68661efac6e47010f12dec076625364a43290b57d79e9b292",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Void Volley orbs now have a time-limited final flight. After their initial curving phase, they home for up to 0.75 seconds, then for up to 0.5 seconds with a much higher turn rate (about 8 times higher). Before, the last homing phase had no time limit. The data does not show what happens to an orb that has not hit anything after the last phase, so a change in maximum range or lifetime is likely but not confirmed.",
+        "basis": "The six Void Volley mover entries (inner, middle and outer, left and right) are used by the XalatathVoidVolley2MissileInnerLeft missile unit and its siblings. In each, the former last phase (Guidance, Accel 80, Speed/MaxSpeed 50, YawPitchRoll 720) gains Timeout 0.75 and Outro -1,-1. A new phase follows (Guidance, Accel 80, Speed/MaxSpeed 50, YawPitchRoll 5759, Timeout 0.5). Previously the last phase had no Timeout. 5759/720 is about 8. I read the end of the last phase as ending the mover, which rests on engine semantics. Only the Inner Left unit lookup was returned; the other five are assumed to be wired the same way.",
+        "entries": [
+          "E56",
+          "E57",
+          "E58",
+          "E59",
+          "E60",
+          "E61"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8487,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1011,
+    "output_tokens_details": {
+      "thinking_tokens": 484
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 8487,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1011,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 8487,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8487
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.044249,
+  "stopReason": "end_turn",
+  "requestId": "486bd4cc-0db7-4ee6-91bd-1426faf8bc7c",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "genKey": "fe77460a9b5ff0e62559f0205eaa2e0718f1f95fcb5e47315a6beaccc8c860cc",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "37532079b2c14a1bbbdc989a257bdb6cc75478bd5fede291461f397cc4d96502",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Basic Attacks against non-Heroes now build Void Volley charge only on every second hit. Previously every Basic Attack that landed added charge, whatever the target. Basic Attacks against Heroes still add charge on every hit.",
+        "basis": "Basic attack impact is now XalatathWeaponMissilesImpactSwitch: TargetIsHero -> XalatathWeaponMissilesHeroImpactSet (impact set + XalatathVoidVolleyChargeIncrementTokenCount + duration controller + primed behavior on every hit); default -> XalatathWeaponMissilesNonHeroImpactSet -> XalatathVoidVolleyNonHeroChargeSwitch. Switch: if caster has XalatathVoidVolleyNonHeroChargeMarker (count >= 1) -> NonHeroChargeCompleteSet (increment token count, remove one marker, refresh duration, primed); otherwise apply the hidden marker only. So the 1st non-hero hit only applies the marker and the 2nd completes a charge. The old XalatathVoidVolleyChargeApplyStackSet incremented the token count on every impact with no hero/non-hero split. This matches the current tooltip wording.",
+        "entries": [
+          "E193",
+          "E194",
+          "E195",
+          "E196",
+          "E197",
+          "E198",
+          "E200"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Basic Attacks now build Void Volley charge without the old requirement that Xal'atath is not Blinded and the target is not evading. Charge is now applied on every Basic Attack impact against Heroes, and on the qualifying hits against non-Heroes.",
+        "basis": "The removed XalatathVoidVolleyChargeApplyStackSet carried validator CasterNotBlindedAndTargetNotEvading (CasterNotBlinded AND TargetNotEvading). XalatathWeaponMissilesImpactSet no longer includes it. The new XalatathWeaponMissilesHeroImpactSet and NonHeroChargeCompleteSet apply the charge effects with no such validator. The left and right attack actions and launch missile effects (E76, E77, E98, E99) now point impact at XalatathWeaponMissilesImpactSwitch (E201), which routes the hit by TargetIsHero. If a blinded caster's or evading target's attacks already never reach the impact, there is no practical change.",
+        "entries": [
+          "E76",
+          "E77",
+          "E98",
+          "E99",
+          "E100",
+          "E179",
+          "E199",
+          "E201"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9770,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1831,
+    "output_tokens_details": {
+      "thinking_tokens": 884
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 9770,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1831,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 9770,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 9770
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.057581,
+  "stopReason": "end_turn",
+  "requestId": "d1a8dc62-56e3-4a1b-be51-00510b88825b",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

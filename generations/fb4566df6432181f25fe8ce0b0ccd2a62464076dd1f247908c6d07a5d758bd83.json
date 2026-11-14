@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "genKey": "fb4566df6432181f25fe8ce0b0ccd2a62464076dd1f247908c6d07a5d758bd83",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "d8233c584ce926958b935a09410872fdce9e7321d7569308d4de3461ac755738",
+  "output": {
+    "items": [
+      {
+        "subject": "Locust Strain",
+        "kind": "internal",
+        "text": "Locust life leech from Basic Attacks (all Locust types, including Bombard Strain attacks) is no longer recorded as Self Healing in the post-game statistics. The amount healed is unchanged at 20% of damage dealt.",
+        "basis": "LeechScoreArray index 0 removed on AbathurLocustBombardWeaponCloseRangeDamage, AbathurLocustBombardWeaponDamage, AbathurLocustAssaultWeaponDamage and AbathurLocustWeaponDamage; LeechFraction Life stays 0.2 and no gameplay values change. Score tracking only.",
+        "entries": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Volatile Mutation",
+        "kind": "internal",
+        "text": "Healing the clone or Monstrosity from Volatile Mutation damage to enemy Heroes is now recorded as Self Healing in the post-game statistics. Damage and healing amounts are unchanged.",
+        "basis": "Added LeechScoreArray index 0 with Validator SourceIsHero, Value SelfHealing on AbathurVolatileMutationDamage; Amount 137 and LeechFraction 1 unchanged. Score tracking only.",
+        "entries": [
+          "E5"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6017,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 677,
+    "output_tokens_details": {
+      "thinking_tokens": 144
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6017,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 677,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 6017,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6017
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.031019,
+  "stopReason": "end_turn",
+  "requestId": "ccf17520-c2c0-4b89-81ed-769ce2c19dc7",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

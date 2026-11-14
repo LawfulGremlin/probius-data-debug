@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f47ef212997febcbc6bd7e2155ff0067fa3a885b1a3e0a970a253186f142acc8",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0af6d236a8c1676b2cebf957b31886d4be9395f5f44c1081bbdae83daf377c38",
+  "output": {
+    "items": [
+      {
+        "subject": "Desperate Plea",
+        "kind": "gameplay",
+        "text": "Mana cost increase per stack of Desperation changed from 40 to 45.",
+        "basis": "E55 CEffectModifyCatalogNumeric WhitemaneDesperatePleaUpdateCost: Set on Abil,WhitemaneDesperatePlea,Cost.Vital[Energy], Value 40 -> 45, scaled by WhitemaneDesperatePleaCostAccumulator (read as the per-stack Desperation cost increase; the accumulator itself is not shown).",
+        "entries": [
+          "E55"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "Tooltip says Desperation increases Desperate Plea's Mana cost by 40 (per stack); the data now uses 45."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4184,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 738,
+    "output_tokens_details": {
+      "thinking_tokens": 418
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4184,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 738,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 4184,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4184
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.024297,
+  "stopReason": "end_turn",
+  "requestId": "d15070cc-08a1-4d90-ac37-b901f8cdbae5",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

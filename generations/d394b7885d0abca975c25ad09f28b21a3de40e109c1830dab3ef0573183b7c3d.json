@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d394b7885d0abca975c25ad09f28b21a3de40e109c1830dab3ef0573183b7c3d",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1c3995bf0cd7a22b229a5b798ab1da236915e8cd9612228bd978b867b865f57f",
+  "output": {
+    "items": [
+      {
+        "subject": "Deep Breathing",
+        "kind": "gameplay",
+        "text": "Damage bonus per Hero hit by Dragon's Breath increased from 0.5% to 0.6%.",
+        "basis": "CAccumulatorToken ChromieDragonsBreathDeepBreathingAccumulator Scale 0.005 -> 0.006 (fraction per token; 0.5% -> 0.6%).",
+        "entries": [
+          "E13"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Timewalker's Pursuit",
+        "kind": "gameplay",
+        "text": "Spell Power bonus reduced from 15% to 12%.",
+        "basis": "CBehaviorBuff ChromieTimewalkersPursuitQuestCompleteAbilityPower DamageDealtFraction[Ability] 0.15 -> 0.12.",
+        "entries": [
+          "E14"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Once Again the First Time",
+        "kind": "gameplay",
+        "text": "Echo Basic Attack damage after completing the Quest increased from 50% to 55%.",
+        "basis": "CEffectDamage ChromieSandEchoWeaponDamage, OnceAgainTheFirstTime multiplicative modifier (validated on quest-complete behavior) -0.5 -> -0.45, i.e. 50% -> 55% of normal damage. This effect is the Echo weapon damage only; the Sand Blast Echo damage effect is not shown.",
+        "entries": [
+          "E15"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "Tooltip says the reward increases Echo damage to 50%; the data now gives the Echo's Basic Attack effect a -45% modifier (55% damage)."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4778,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 1080,
+    "output_tokens_details": {
+      "thinking_tokens": 437
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4778,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1080,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 4778,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4778
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.030093,
+  "stopReason": "end_turn",
+  "requestId": "91773b14-f4b0-4751-ba45-8feea2da44cc",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

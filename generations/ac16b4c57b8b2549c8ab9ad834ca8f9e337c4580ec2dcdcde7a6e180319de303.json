@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ac16b4c57b8b2549c8ab9ad834ca8f9e337c4580ec2dcdcde7a6e180319de303",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "c897a687f73504c6c59fe347f29e474ef224fe3ee8278d2684d37065dbd8e5ee",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Changed how Ice Wall's time-stop on trapped heroes is timed: the preparatory timer no longer runs on global time and the initial trap application no longer carries an explicit untimed duration, which can change when and for how long the time-stop applies.",
+        "basis": "E64 removes TimeScaleSource=Global from MeiOWIceWallTimeStopPrepPersistentHandler (so its 1.0625s ExpireDelay and periodic validator may now follow a unit time scale instead of global time). E65 removes Duration=-1 while keeping the UseDuration flag on MeiOWIceWallTimeStopDebuffApplyUntimedBehavior, so the override duration is no longer -1 (untimed). Both are behaviour-affecting fields, not cosmetic."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E57 only changes the constant $MeiOWIcicleSearchWidth from 1 to 1.25. No entry shown references it, so nothing in the shown data uses the value and the rules are unchanged."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1424,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 1931,
+    "output_tokens_details": {
+      "thinking_tokens": 1506
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1424,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1931,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 1424,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1424
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.025088,
+  "stopReason": "end_turn",
+  "requestId": "e8045a71-eb63-4338-9646-fd3b5a39c74c",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

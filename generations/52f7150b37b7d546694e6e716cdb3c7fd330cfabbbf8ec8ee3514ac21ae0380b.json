@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "genKey": "52f7150b37b7d546694e6e716cdb3c7fd330cfabbbf8ec8ee3514ac21ae0380b",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "41308574b78deda53934495a05a9374073f596a3974d9b690b8ab81031c75acb",
+  "output": {
+    "items": [
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "internal",
+        "text": "Harbinger's Consumption's three orbiting Void Orbs are now built into the reworked Void Eruption. The talent already existed and its tooltip already describes the three orbs. The data shows no change to its numbers or behaviour.",
+        "basis": "The talent's tooltip appender on button XalatathVoidEruption and the validator XalatathHasXalatathOrbitalEruptionTalent (talent XalatathOrbitalEruption) are existing, unchanged entries. The hero's Void Eruption ability is XalatathVoidEruptionV2. The added entries are the talent branch of that ability. A tracker (MaxTrackedUnits 3, ReplaceOldest) holds three orbit units created at offsets A, B and C, kept in orbit by follow and rotate kinetics. A switch on the talent validator picks the Harbinger's Consumption launch. At the end of the path each orbit unit runs the normal missile impact search, and the missile and orbits are then killed. No damage, radius or cooldown values are given for the talent here. The 10-second cooldown reduction in the tooltip is not in these entries.",
+        "entries": [
+          "E354",
+          "E366",
+          "E369",
+          "E390",
+          "E394",
+          "E405",
+          "E406",
+          "E407",
+          "E408",
+          "E410",
+          "E417",
+          "E418",
+          "E419",
+          "E420",
+          "E421",
+          "E424",
+          "E425",
+          "E426",
+          "E431",
+          "E432",
+          "E433",
+          "E434",
+          "E435",
+          "E436",
+          "E437",
+          "E438",
+          "E439",
+          "E440",
+          "E441",
+          "E442",
+          "E443",
+          "E444",
+          "E445",
+          "E446",
+          "E447",
+          "E448",
+          "E453",
+          "E454",
+          "E460",
+          "E461",
+          "E462"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 17744,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1129,
+    "output_tokens_details": {
+      "thinking_tokens": 528
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 17744,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1129,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 17744,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 17744
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.082457,
+  "stopReason": "end_turn",
+  "requestId": "d74693be-7925-4066-a8f1-4717c3aff0e2",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

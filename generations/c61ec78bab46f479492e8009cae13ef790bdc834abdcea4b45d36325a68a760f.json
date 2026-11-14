@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c61ec78bab46f479492e8009cae13ef790bdc834abdcea4b45d36325a68a760f",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "698e94b629496504489b4ca085db8ad43f9e76438c9d495b4d25bd43d778955c",
+  "output": {
+    "items": [
+      {
+        "subject": "Johanna",
+        "kind": "cosmetic",
+        "text": "Added a new no-helmet variant of the Overwatch League 2020 skin, with three new color variations (Var3, Var4 and Var5).",
+        "basis": "New CSkin CrusaderOWC20Var3/Var4/Var5 inherit CrusaderOWC20NoHelmetCommon, which swaps models, portrait, and death ragdoll to the NoHelmet versions; Var4 and Var5 select alternate textures (Var1_Diff; Var2_Diff/Spec/Emis) and portrait lighting. Only models, textures, portraits and skin data; no gameplay fields.",
+        "entries": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "E9",
+          "E10",
+          "E11",
+          "E13",
+          "E14",
+          "E15",
+          "E17"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Johanna",
+        "kind": "internal",
+        "text": "Added the store/reward license entries for the new skin variants.",
+        "basis": "New CRewardSkin CrusaderOWC20Var3/Var4/Var5 with License values 1063346, 1063866, 1063867; referenced by the skins' RequiredRewardArray. Entitlement data only.",
+        "entries": [
+          "E8",
+          "E12",
+          "E16"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8093,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 504,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 8093,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 504,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 8093,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8093
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.037593,
+  "stopReason": "end_turn",
+  "requestId": "a83d4fd8-7407-47bb-8454-300a282a1dd6",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

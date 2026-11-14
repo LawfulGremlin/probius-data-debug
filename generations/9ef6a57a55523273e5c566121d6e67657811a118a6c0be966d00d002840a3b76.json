@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "genKey": "9ef6a57a55523273e5c566121d6e67657811a118a6c0be966d00d002840a3b76",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1c2118bde51e67442fe0d102c0d35d48359a46d371bae586dff78c19ab4251fb",
+  "output": {
+    "items": [
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "Void Eruption's three orbiting Void Orbs are now defined on the reworked Void Eruption. The orbs circle at a distance of 4.5, spaced 120 degrees apart, and complete 1.25 rotations over the channel and flight time. The orbs' launch point and travel distance are shortened by 3.5, so the orbs travel 13 instead of 16.5.",
+        "basis": "XalatathOrbitalEruption Abil XalatathVoidEruption -> XalatathVoidEruptionV2; AbilityModificationArray: LaunchMissile ImpactLocation.ProjectionDistanceScale -3.5, guides XalatathVoidEruptionV2Guide and ActiveGuide Height -3.5. New consts: OrbitDistance 4.5; RotationalOffset 0.25 -> OffsetA 360*0.25 = 90, B = 90+120 = 210, C = 210+120 = 330 degrees; NumberOfRotations 1.25; RevPeriod = (MaxActualChannelTime + MissileTimeToReachDestination)/1.25; HarbingersConsumptionMissileTravelDistance = MissileTravelDistance - ChargeForwardOffset (16.5-3.5 = 13 per my earlier reading). Radius-half and sqrt3-half helper consts are geometry of the 4.5 distance (2.25 and 4.5*sqrt3/2).",
+        "entries": [
+          "E170",
+          "E249",
+          "E250",
+          "E251",
+          "E258",
+          "E259",
+          "E260",
+          "E261",
+          "E262",
+          "E263",
+          "E264"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "Each enemy Hero hit by the orbs' explosions reduces Void Eruption's cooldown by 10 seconds. This effect is new in the data, and the talent now modifies the reworked Void Eruption. The cooldown reduction still targets the old Void Eruption ability. The hero now uses the reworked version for the button. Whether the reduction reaches the reworked ability's cooldown depends on which cooldown it uses, which is not yet confirmed.",
+        "basis": "New CEffectModifyUnit XalatathOrbitalEruptionHeroHitCooldownReduction: validators XalatathHasXalatathOrbitalEruptionTalent and TargetIsHero, ImpactUnit Caster, Cost Abil=XalatathVoidEruption,Execute CooldownOperation Add CooldownTimeUse = -$...CooldownReductionPerHeroHit (10). The old ability XalatathVoidEruption (CAbilEffectTarget, Cost Cooldown TimeUse 75, no explicit cooldown Link) is no longer in the hero's AbilArray; CHero HeroAbilArray uses Abil XalatathVoidEruptionV2 with Button XalatathVoidEruption. Whether V2 shares the cooldown link of Abil/XalatathVoidEruption is not visible yet.",
+        "entries": [
+          "E210",
+          "E289"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12620,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1920,
+    "output_tokens_details": {
+      "thinking_tokens": 763
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 12620,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1920,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 12620,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 12620
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.069871,
+  "stopReason": "end_turn",
+  "requestId": "aa29c2e8-8c90-44f5-a968-15df04344fca",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

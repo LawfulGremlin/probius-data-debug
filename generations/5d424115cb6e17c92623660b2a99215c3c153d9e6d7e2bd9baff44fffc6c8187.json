@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "genKey": "5d424115cb6e17c92623660b2a99215c3c153d9e6d7e2bd9baff44fffc6c8187",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "6923431c30bfa999a1cda64bea6ec3d208382c2c7e432452135f63001d21d7a3",
+  "output": {
+    "items": [
+      {
+        "subject": "Icing",
+        "kind": "gameplay",
+        "text": "Cast delay increased from 0.125 to 0.5 seconds.",
+        "basis": "CAbilEffectTarget MeiOWIcing CastIntroTime 0.125 -> 0.5.",
+        "entries": [
+          "E58"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Icing",
+        "kind": "gameplay",
+        "text": "Slide duration reduced from 0.9375 to 0.875 seconds.",
+        "basis": "CBehaviorBuff MeiOWIcingDashBuff Duration 0.9375 -> 0.875 (acceleration unchanged at -975).",
+        "entries": [
+          "E60"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Avalanche",
+        "kind": "gameplay",
+        "text": "Cooldown reduced from 90 to 80 seconds.",
+        "basis": "CAbilEffectTarget MeiOWAvalanche Cost Cooldown TimeUse 90 -> 80.",
+        "entries": [
+          "E59"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Blizzard",
+        "kind": "gameplay",
+        "text": "Blizzard's duration reduced from 2 to 1.875 seconds (about 1.88).",
+        "basis": "MeiOWBlizzardSearchPersistent PeriodCount 32 -> 30 at period 0.0625 s: 2.0 s -> 1.875 s.",
+        "entries": [
+          "E61"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Blizzard",
+        "kind": "gameplay",
+        "text": "Final explosion damage increased from 75 to 80.",
+        "basis": "CEffectDamage MeiOWBlizzardFinalExplosionDamage Amount 75 -> 80.",
+        "entries": [
+          "E62"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Ice Wall",
+        "kind": "gameplay",
+        "text": "Delay before the wall is created reduced from 0.75 to 0.6875 seconds (about 0.69).",
+        "basis": "CEffectCreatePersistent MeiOWIceWallInitialCreatePersistent ExpireDelay 0.75 -> 0.6875; final effect creates the wall search.",
+        "entries": [
+          "E63"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Ice Wall",
+        "kind": "unclear",
+        "text": "Changes to how Ice Wall's time-stop handling applies its debuff (no longer uses global time scale; debuff duration no longer explicitly set to -1). Effect on gameplay is not shown.",
+        "basis": "MeiOWIceWallTimeStopPrepPersistentHandler: removed TimeScaleSource Global. MeiOWIceWallTimeStopDebuffApplyUntimedBehavior: removed Duration -1 (UseDuration flag stays).",
+        "entries": [
+          "E64",
+          "E65"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MeiOWIceWallTimeStopDebuff",
+            "mode": "entry"
+          },
+          {
+            "id": "MeiOWIceWallTimeStopDebuffApplyUntimedBehavior",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "",
+        "kind": "unclear",
+        "text": "The search width of an icicle-related search increased from 1 to 1.25. What it affects is not shown.",
+        "basis": "const $MeiOWIcicleSearchWidth 1 -> 1.25; users of the constant are not listed.",
+        "entries": [
+          "E57"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$MeiOWIcicleSearchWidth",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6953,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 1982,
+    "output_tokens_details": {
+      "thinking_tokens": 673
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6953,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1982,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 6953,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6953
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.047813,
+  "stopReason": "end_turn",
+  "requestId": "7f43e817-b115-4815-a1f8-1a30ea736252",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

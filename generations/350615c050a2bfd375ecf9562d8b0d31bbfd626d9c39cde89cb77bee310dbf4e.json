@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "genKey": "350615c050a2bfd375ecf9562d8b0d31bbfd626d9c39cde89cb77bee310dbf4e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "325fcd934dace096272046c24a165e349cc872676768c1b07c2c6155a2750c12",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "internal",
+        "text": "Added unused charge-count validators for Void Volley (fewer than 2, 4 and 8 charges, and combinations with the 60-stack quest reward). No entry in the game data uses them, so no change to Void Volley's behavior is visible.",
+        "basis": "Added XalatathHasLT2/LT4/LT8VoidVolleyCharges (token count of XalatathVoidVolleyChargeTokenCounter < 2/4/8) and the combines XalatathVoidVolleyBaseChargeSecondMilestoneValidatorCombine, XalatathVoidVolleyTwoChargesBeforeSecondMilestone, XalatathVoidVolleyTwoChargesSecondMilestoneValidatorCombine, XalatathVoidVolleySixChargesBeforeSecondMilestone. XalatathVoidVolleySixChargesSecondMilestoneValidatorCombine now also requires LT 8 charges and its array order changed. Reference lookups for XalatathVoidVolleySixChargesSecondMilestoneValidatorCombine and XalatathVoidVolleyTwoChargesBeforeSecondMilestone returned no referencing entries, so nothing in the catalog consumes these validators.",
+        "entries": [
+          "E106",
+          "E205",
+          "E208",
+          "E202",
+          "E210",
+          "E203",
+          "E206",
+          "E211"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7096,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 795,
+    "output_tokens_details": {
+      "thinking_tokens": 255
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7096,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 795,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 7096,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7096
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.036525,
+  "stopReason": "end_turn",
+  "requestId": "b53baa68-3a93-430f-9736-e1840b4ed623",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

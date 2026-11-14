@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "genKey": "9f2d8644610151587a297503dcf39a7bd1e9318b5dedb5d39931ff4413b2794c",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "d26031d890fc025c701fa3e75e1876904f494585f05b1427c7cd92ef6e18efba",
+  "output": {
+    "items": [
+      {
+        "subject": "Incendiary Elixir",
+        "kind": "gameplay",
+        "text": "Explosion damage gained per enemy Hero hit by Gilnean Cocktail's explosion increased from 25 to 30.",
+        "basis": "E28 CEffectModifyPlayer GreymaneGilneanCocktailIncendiaryElixirQuestIncrementModification: AmountArray of GreymaneGilneanCocktailSpreadDamage Value 25 -> 30. The current tooltip already says 30.",
+        "entries": [
+          "E28"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Cursed Bullet",
+        "kind": "unclear",
+        "text": "Cursed Bullet's damage calculation no longer has a separate branch for Gilnean Roulette. Damage now always uses the standard current-Health accumulator, with no talent check.",
+        "basis": "E27 GreymaneCursedBulletDamagePercentDamage: removed FlatModifierArray 'GilneanRoulette' (Validator GreymaneHasCursedBulletGilneanRouletteTalent, Accumulator GreymaneCursedBulletGilneanRouletteTalentCurrentHealthAccumulator) and the validator on 'GreymaneCursedBullet'. The 30% Roulette value may now be applied elsewhere, for example by modifying the shared accumulator, which can't be seen here.",
+        "entries": [
+          "E27"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GreymaneCursedBulletCurrentHealthAccumulator",
+            "mode": "entry"
+          },
+          {
+            "id": "GreymaneCursedBulletGilneanRouletteTalentCurrentHealthAccumulator",
+            "mode": "entry"
+          },
+          {
+            "id": "GreymaneCursedBulletGilneanRouletteTalentCurrentHealthAccumulator",
+            "mode": "references"
+          },
+          {
+            "id": "GreymaneCursedBulletCurrentHealthAccumulator",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": "The Gilnean Roulette tooltip says Cursed Bullet deals 30% of current health. The new data removes the Roulette-specific damage branch, so this may no longer hold unless it is handled elsewhere."
+      },
+      {
+        "subject": "Eyes in the Dark",
+        "kind": "unclear",
+        "text": "When Eyes in the Dark's Stealth ends, a 'Decloak Safety' behavior is now also removed in addition to the existing hold-fire removal. The effect on gameplay is not visible in these lines.",
+        "basis": "E26 GreymaneDisengageEyesInTheDark FinalEffect RemoveHoldFireBehavior -> new set GreymaneDisengageEyeInTheDarkRemoveSet (E29), which runs E30 (remove behavior GreymaneDisengageEyesInTheDarkDecloakSafety) and then RemoveHoldFireBehavior. The content of the DecloakSafety behavior is unknown.",
+        "entries": [
+          "E26",
+          "E29",
+          "E30"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GreymaneDisengageEyesInTheDarkDecloakSafety",
+            "mode": "entry"
+          },
+          {
+            "id": "GreymaneDisengageEyesInTheDarkDecloakSafety",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5402,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 1759,
+    "output_tokens_details": {
+      "thinking_tokens": 604
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5402,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1759,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 5402,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5402
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.039379,
+  "stopReason": "end_turn",
+  "requestId": "c5d331d0-c31a-49d2-a113-da082a694744",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

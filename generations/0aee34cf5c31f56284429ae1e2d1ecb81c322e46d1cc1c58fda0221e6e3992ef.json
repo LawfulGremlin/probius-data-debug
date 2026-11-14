@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0aee34cf5c31f56284429ae1e2d1ecb81c322e46d1cc1c58fda0221e6e3992ef",
+  "purpose": "compare",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "d29522ea08450acbeca1fcdc19f088aded36e83b8d4c39a2b96443f617daa701",
+  "output": {
+    "bullets": [
+      {
+        "id": "B1",
+        "relation": "related",
+        "items": [
+          "C9"
+        ],
+        "note": "Shorter flight time (0.7 to 0.65) implies faster orb speed, but speed itself is not stated."
+      },
+      {
+        "id": "B2",
+        "relation": "confirmed",
+        "items": [
+          "C12"
+        ],
+        "note": "Void Step range 5 to 2."
+      },
+      {
+        "id": "B3",
+        "relation": "related",
+        "items": [
+          "C34",
+          "C36"
+        ],
+        "note": "Teleport triangle was shrunk (5.5 to 4.5, 3.5 to 2.85), but the 7 to 6.5 distance values are not stated."
+      },
+      {
+        "id": "B4",
+        "relation": "confirmed",
+        "items": [
+          "C14",
+          "C37"
+        ],
+        "note": "Void Step is interrupted and prevented while Rooted (Immobilize)."
+      },
+      {
+        "id": "B5",
+        "relation": "confirmed",
+        "items": [
+          "C15"
+        ],
+        "note": "Void Volley damage 90 to 72."
+      },
+      {
+        "id": "B6",
+        "relation": "confirmed",
+        "items": [
+          "C18"
+        ],
+        "note": "Heroes give a charge per hit, non-Heroes every second hit."
+      },
+      {
+        "id": "B7",
+        "relation": "confirmed",
+        "items": [
+          "C44"
+        ],
+        "note": "Tier 1 (uncharged) flight damage reduced by 20%."
+      },
+      {
+        "id": "B8",
+        "relation": "confirmed",
+        "items": [
+          "C44"
+        ],
+        "note": "Tier 4 (fully charged) flight damage reduced by 5%."
+      },
+      {
+        "id": "B9",
+        "relation": "confirmed",
+        "items": [
+          "C11"
+        ],
+        "note": "Anchored Core radius bonus 50% to 25%."
+      },
+      {
+        "id": "B10",
+        "relation": "confirmed",
+        "items": [
+          "C41"
+        ],
+        "note": "Dark Barrier stacks now only gained when a Hero is damaged."
+      },
+      {
+        "id": "B11",
+        "relation": "confirmed",
+        "items": [
+          "C33"
+        ],
+        "note": "Silence duration 1 to 1.5."
+      },
+      {
+        "id": "B12",
+        "relation": "confirmed",
+        "items": [
+          "C38"
+        ],
+        "note": "Silence now applied on detonation instead of on summon."
+      },
+      {
+        "id": "B13",
+        "relation": "related",
+        "items": [
+          "C23"
+        ],
+        "note": "Non-lethal decay with a floor of about 5.7 (level-scaled) in data versus 4 Health in the notes; the floor value may differ."
+      },
+      {
+        "id": "B14",
+        "relation": "related",
+        "items": [
+          "C50",
+          "C47"
+        ],
+        "note": "Orbiting orb behavior is tied to time stop, but the direction of the change is not confirmed."
+      },
+      {
+        "id": "B15",
+        "relation": "related",
+        "items": [
+          "C50"
+        ],
+        "note": "The orbit rotation kinetic and spawn effects were reworked around time stop."
+      },
+      {
+        "id": "B16",
+        "relation": "not-found",
+        "items": [],
+        "note": "Only portrait lighting changes appear, not in-game brightness."
+      },
+      {
+        "id": "B17",
+        "relation": "related",
+        "items": [
+          "C53"
+        ],
+        "note": "The Void Volley impact visual was removed, which touches the same visuals."
+      },
+      {
+        "id": "B18",
+        "relation": "related",
+        "items": [
+          "C20"
+        ],
+        "note": "Added charge counter animations for the second milestone."
+      },
+      {
+        "id": "B19",
+        "relation": "confirmed",
+        "items": [
+          "C28"
+        ],
+        "note": "Casting or releasing during Time Stop is deferred and resumed."
+      },
+      {
+        "id": "B20",
+        "relation": "related",
+        "items": [
+          "C28"
+        ],
+        "note": "Time-stop targeting-enter deferral implements this, with details not stated."
+      },
+      {
+        "id": "B21",
+        "relation": "related",
+        "items": [
+          "C28"
+        ],
+        "note": "Queued release behavior is present; the greyed-out button is not stated."
+      },
+      {
+        "id": "B22",
+        "relation": "confirmed",
+        "items": [
+          "C28"
+        ],
+        "note": "The channel is cancelled when other orders are queued during Time Stop."
+      },
+      {
+        "id": "B23",
+        "relation": "related",
+        "items": [
+          "C28"
+        ],
+        "note": "Order-queue and cancel-order effects plausibly implement clearing earlier orders."
+      },
+      {
+        "id": "B24",
+        "relation": "confirmed",
+        "items": [
+          "C29"
+        ],
+        "note": "Targeting can no longer start while already targeting or during Void Step teleport."
+      },
+      {
+        "id": "B25",
+        "relation": "confirmed",
+        "items": [
+          "C47",
+          "C52"
+        ],
+        "note": "Charge timer, damage ticks and visual growth now follow the caster's time scale and pause."
+      },
+      {
+        "id": "B26",
+        "relation": "related",
+        "items": [
+          "C1",
+          "C3",
+          "C5",
+          "C6"
+        ],
+        "note": "New no-mask/no-helmet skin variants were added for several heroes."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 13591,
+    "cache_read_input_tokens": 856,
+    "output_tokens": 2613,
+    "output_tokens_details": {
+      "thinking_tokens": 1173
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 13591,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2613,
+        "cache_read_input_tokens": 856,
+        "cache_creation_input_tokens": 13591,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 13591
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.080584,
+  "stopReason": "end_turn",
+  "requestId": "ccb5fac8-b59a-4d74-ac5e-0b871e7b9b49",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

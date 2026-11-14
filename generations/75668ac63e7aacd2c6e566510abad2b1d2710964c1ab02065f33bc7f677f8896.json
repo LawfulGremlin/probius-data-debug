@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "genKey": "75668ac63e7aacd2c6e566510abad2b1d2710964c1ab02065f33bc7f677f8896",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "501a837129129cd8be8ab05c4fa50b767eec5efa522b59a7bcb47e714bff2c30",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "internal",
+        "text": "No visible change in play. The Dark Heart's unit trackers were swapped for the generic summoned-unit trackers, and its once-per-second pulse now also creates an empty bookkeeping effect. Unstable Core's pool of void flames is now created as a timed area effect instead of a unit, with the same 6 seconds of once-per-second damage that its tooltip describes.",
+        "basis": "E172: BehaviorArray XalatathShadowMarkUnitTracker/XalatathShadowMarkDummyUnitTracker -> StormSummonedUnitTargetTracker/StormSummonedUnitDamagedUnitTracker. E144/E217/E219/E235: the damage link periodic effect becomes a set that also creates a persistent of StormSummonedUnitSpellDamageDealtPersistent, validated by HasDamagedUnitsTracked. The only effect that persistent fires, StormSummonedUnitSpellDamageDealtDummy, is an empty CEffectModifyUnit. FinalEffect XalatathUnstableCoreCreateUnit -> XalatathUnstableCoreCreatePersistent, which has validator HasXalatathUnstableCoreTalent, PeriodCount 6 and PeriodicPeriod 1, and fires XalatathUnstableCoreSearchArea each period. That gives 6 s with a tick every 1 s, matching the tooltip (6 seconds, 75 damage per second, up to 450). XalatathDarkHeartIsNotChasingMarkedTarget is referenced by no entry. The old unit-based flame is not shown, so an unchanged flame is inferred from the matching tooltip numbers.",
+        "entries": [
+          "E144",
+          "E172",
+          "E217",
+          "E219",
+          "E235"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7677,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1063,
+    "output_tokens_details": {
+      "thinking_tokens": 381
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7677,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1063,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 7677,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7677
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.041529,
+  "stopReason": "end_turn",
+  "requestId": "9cfbc617-2c65-4cfe-8b0d-0cca16381abd",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "genKey": "155bc5f734862f3ed458155c97073a86420f1bcd49de04e339581017cca40eeb",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "da3124c14c432eb75f1503961f38ab05c7a7c15438b9ce33779ab66df0d1fc59",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only CActorTriangle/CActorModel scale, host site-op offsets, an actor-destroy event on CasterIsRooted and CActorSiteOpLocalOffset changed. These are visuals and no ability, effect or validator values changed."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "No data entries are listed. The change is interface animation only."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only actor fields changed: minimap icon and type, unit icon, minimap status frame, and actor Scale on the portal actor and its placement model. No unit stats, radius, behaviours or effects were touched."
+      },
+      {
+        "item": "V4",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The removed CEffectDamage had Chance=0, so it could never apply damage. Removing it does not change detonation damage."
+      },
+      {
+        "item": "V5",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only CActorQuad guide Width values changed, plus a new Tier3 guide quad. These are aiming-guide visuals. The ability's effects and radii were not touched."
+      },
+      {
+        "item": "V6",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Changes are CLight portrait lighting, CModel portrait flags (ForcePortraitModel, TeenSafe), and per-skin CModel ReplacementArray swaps of the shoulder orb model. All are cosmetic."
+      },
+      {
+        "item": "V7",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The removed const $XalatathAnchoredCoreLinkRangeIncrease is not referenced by any entry in this diff. Nothing else in these entries changes Anchored Core's link range."
+      },
+      {
+        "item": "V8",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The new CValidatorUnitCompareTokenCount and CValidatorCombine entries are not referenced by any ability, effect or behaviour in the diff. The modified SixChargesSecondMilestone combine looks like part of the Void Volley charge-counter interface animations (V2), so it is not a rule change."
+      },
+      {
+        "item": "V9",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The PauseScale actor events and per-tier impact splat models with new scales are visual. The new VisualGrow behaviours have no modifiers, flags or damage, and their periodic effect set only re-applies and removes those marker buffs. No damage, targeting or timing changes."
+      },
+      {
+        "item": "V10",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only the Model attribute was dropped from the CActorAction ImpactMap, leaving the Sound. The impact effect set and missiles are unchanged."
+      },
+      {
+        "item": "V11",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Changes are CLight portrait lighting, portrait CModel flags, and removal of a duplicate XalatathShoulderOrb CModel whose skin variants now have their own orb models. None of this is gameplay."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 34010,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 2787,
+    "output_tokens_details": {
+      "thinking_tokens": 1751
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 34010,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2787,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 34010,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 34010
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.163992,
+  "stopReason": "end_turn",
+  "requestId": "8a70f2b1-e838-442b-93aa-a39f58548048",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

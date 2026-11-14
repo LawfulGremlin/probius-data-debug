@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "genKey": "afe64a3d58e88cc4312b6933dbdd23a7af36f2aa7e4f077081edb59b70c90b40",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "e575b3bceb44da0dcc565cccc685da667d372be07eb831edf5e44131e99233b4",
+  "output": {
+    "verdict": "uncertain",
+    "explanation": "The data shows CastIntroTime going from 0.125 to 0.5, which does not match \"0.625 to 0.5\" on its own. The bullet's totals could still be consistent if the old total was 0.125 plus a separate 0.5 s delay and the new total is 0.5 plus a smaller delay. I need to check the effect sets and the parent entry for that second delay before deciding.",
+    "lookups": [
+      {
+        "id": "MeiOWIcingInitialSet",
+        "mode": "entry"
+      },
+      {
+        "id": "MeiOWIcingPrepSet",
+        "mode": "entry"
+      },
+      {
+        "id": "StormSkillshotDashParent",
+        "mode": "entry"
+      },
+      {
+        "id": "MeiOWIcing",
+        "mode": "references"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1891,
+    "cache_read_input_tokens": 847,
+    "output_tokens": 871,
+    "output_tokens_details": {
+      "thinking_tokens": 510
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1891,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 871,
+        "cache_read_input_tokens": 847,
+        "cache_creation_input_tokens": 1891,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1891
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.016363,
+  "stopReason": "end_turn",
+  "requestId": "0bfa16e8-d9f1-4b64-b37b-7cd98f9d096d",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "genKey": "99e3a69e7a906edf87d718e653e176793aa970df5def306017c91f47b8871baa",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "5a4c23688b9bf42c8847122bc14ee22e6068d247909306caf9982b11084f0b57",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Enemies hit by the Dark Heart's damage link are now also recorded in the Dark Heart's list of damaged units (a generic list kept by summoned units, holding up to 15 units, the oldest being replaced when full). The Dark Heart already carried this list, and it is also on Void Minions, Arthas' Ghouls and Anub'arak's Beetles. No change to damage, slow or other numbers is visible. What the game does with the list for the Dark Heart is not shown by the given data.",
+        "basis": "E156 adds XalatathDarkHeartRitualDamagedUnitTrackedAdd to XalatathDarkHeartRitualDamageLinkImpactSet. E218 (parent StormSummonedUnitDamagedUnitTrackerAdd, BehaviorLink StormSummonedUnitDamagedUnitTracker) adds Target as TrackedUnit with TrackerUnit = target of XalatathDarkHeartRitualApplyDamageLinkBuff. StormSummonedUnitDamagedUnitTracker is a permanent CBehaviorUnitTracker, MaxTrackedUnits 15, ReplaceOldest. XalatathDarkHeartRitual already has this behavior. It is read by StormSummonedUnitEnumDamagedUnitsPhysical (effect StormSummonedUnitDamageImpactSetPhysical), StormSummonedUnitEnumDamagedUnitsSpell (effect AbilityImpactRevealDummyDamage) and cleared by StormSummonedUnitClearDamagedUnit; the callers of these enum effects are not in the data seen.",
+        "entries": [
+          "E156",
+          "E218"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitEnumDamagedUnitsPhysical",
+            "mode": "references"
+          },
+          {
+            "id": "StormSummonedUnitEnumDamagedUnitsSpell",
+            "mode": "references"
+          },
+          {
+            "id": "StormSummonedUnitDamageImpactSetPhysical",
+            "mode": "entry"
+          },
+          {
+            "id": "AbilityImpactRevealDummyDamage",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 10128,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1253,
+    "output_tokens_details": {
+      "thinking_tokens": 452
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 10128,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1253,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 10128,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 10128
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.053233,
+  "stopReason": "end_turn",
+  "requestId": "36a79d39-9a57-4ac9-a8db-2cb2700d7e0c",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

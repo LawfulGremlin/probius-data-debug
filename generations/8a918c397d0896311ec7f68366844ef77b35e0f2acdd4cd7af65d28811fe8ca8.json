@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "8a918c397d0896311ec7f68366844ef77b35e0f2acdd4cd7af65d28811fe8ca8",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "4e5776a015ae08d592618542e3ab58129a928cfbc51cba265934603d6c70bce9",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "All entries are new skin data: models, ragdoll, portrait, lighting, texture-select macros, and CSkin replacement arrays that only swap models and portraits. Nothing touches abilities, stats, validators or effects."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The new CRewardSkin entries only carry store License IDs for the skin variants. They have no gameplay fields."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5184,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 283,
+    "output_tokens_details": {
+      "thinking_tokens": 69
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5184,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 283,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 5184,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5184
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.023648,
+  "stopReason": "end_turn",
+  "requestId": "c326e1c6-f4ef-40a4-abfd-754e1e155282",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

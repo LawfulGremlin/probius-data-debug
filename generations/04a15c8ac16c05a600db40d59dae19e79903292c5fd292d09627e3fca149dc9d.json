@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "04a15c8ac16c05a600db40d59dae19e79903292c5fd292d09627e3fca149dc9d",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "9238e4ba688d88d0903bb8e0024f583ee90490a67723c5952577b03f5fa5c4aa",
+  "output": {
+    "items": [
+      {
+        "subject": "Bone Prison",
+        "kind": "cosmetic",
+        "text": "No gameplay change to Bone Prison's damage: it remains 80 (+4% per level). The damage effect is now flagged as hidden, which affects how the effect is presented, not its damage or Root.",
+        "basis": "E72 CEffectDamage NecromancerBonePrisonDamage gains Visibility=Hidden; Amount stays 80. Visibility is a presentation flag; no change to damage, cooldown or Root fields.",
+        "entries": [
+          "E72"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3903,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 444,
+    "output_tokens_details": {
+      "thinking_tokens": 189
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 3903,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 444,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 3903,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3903
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.020233,
+  "stopReason": "end_turn",
+  "requestId": "9ba7fa8f-1a70-46ce-bb35-b09e8f707ad8",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "genKey": "82b5f7d16f66123e26b9171e03ce0a3cd4099dc6a7d4c56d2213fec5d9ab6a1a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "4256807a44b74271d51ee87d3c40651639770d57c3a7fbe4c663c05ea418ca26",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Fixed an overlap between the Orb's charge-size stages: the second and third stages no longer extend one game tick into the stage after them. The second stage now ends one tick earlier (tick 27 became tick 26), and so does the third (tick 37 became tick 36). The next stage begins at the same moment as before.",
+        "basis": "E144: Tier2Elapsed MaxLoopsElapsed $Tier3MinLoops -> $Tier2MaxLoops = 26. E145: Tier3Elapsed MaxLoopsElapsed $Tier4MinLoops -> $Tier3MaxLoops = 36. Tier3MinLoops = Tier2MaxLoops + 1 = 27 and Tier4MinLoops = Tier3MaxLoops + 1 = 37 (the Min constants are not in the diff, so I take them as unchanged). Old upper bounds were therefore 27 and 37, new ones are 26 and 36. The Min values of the next stages are unchanged, so the previous overlap of one loop at each boundary is gone. Reading of the validator's inclusive bounds rests on engine semantics.",
+        "entries": [
+          "E144",
+          "E145"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6400,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1069,
+    "output_tokens_details": {
+      "thinking_tokens": 581
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6400,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1069,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 6400,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6400
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.036481,
+  "stopReason": "end_turn",
+  "requestId": "40a5f51f-939c-4e0b-b06f-506991553b09",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

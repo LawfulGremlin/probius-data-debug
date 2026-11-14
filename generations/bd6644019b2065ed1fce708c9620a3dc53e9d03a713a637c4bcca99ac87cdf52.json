@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "genKey": "bd6644019b2065ed1fce708c9620a3dc53e9d03a713a637c4bcca99ac87cdf52",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "81c35dce956e7b9f8105bc7a03a797ff3892a382bee35ee556a1130f172335dc",
+  "output": {
+    "items": [
+      {
+        "subject": "Dust of Appearance",
+        "kind": "gameplay",
+        "text": "Portal's removal of Raven Form is now conditioned on Dust of Appearance instead of Portal Mastery. Medivh with Dust of Appearance now stays in Raven Form when using Portal. Medivh with Portal Mastery no longer has that exception and leaves Raven Form when using Portal.",
+        "basis": "E49: CEffectSet MedivhPortalRemoveRavenSet validator MedivhDoesNotHavePortalMasteryTalent (CValidatorPlayerTalent, Value MedivhPortalPortalMastery) replaced by MedivhNotHasTransformRavenDustOfAppearanceTalent2 (E55, CValidatorPlayerTalent, Value MedivhDustOfAppearance). Both validators have the same structure and neither shows a negation line, so the same engine default applies to both. The 'Not'/'DoesNot' naming and the Dust of Appearance tooltip ('Portal no longer forces Medivh to leave Raven form') agree with this reading.",
+        "entries": [
+          "E49",
+          "E55"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4735,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1025,
+    "output_tokens_details": {
+      "thinking_tokens": 571
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4735,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1025,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 4735,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4735
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.029381,
+  "stopReason": "end_turn",
+  "requestId": "18418237-630e-4bbc-885d-066f7545ac6c",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

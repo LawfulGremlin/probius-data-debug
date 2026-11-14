@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0fdcd8da9e0c01c272a620dac0345a63797146f9d75fe5eb073b2e66cbe5e7a7",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "5ad03103faa3271479a4482c243a200f94cfbce0ce291fc18e82eb878ab914cc",
+  "output": {
+    "items": [
+      {
+        "subject": "Adhesive Petroleum",
+        "kind": "unclear",
+        "text": "The 35% increased Basic Attack damage against enemies affected by Adhesive Petroleum now additionally checks that Blaze has the Adhesive Petroleum talent. The visible numbers are unchanged, and it is not shown whether this alters behaviour in practice.",
+        "basis": "E21: FirebatWeaponDamage MultiplicativeModifierArray[1] Validator changed from FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior to FirebatWeaponAdhesivePetroleumCombine; Modifier 0.35 unchanged. E22: new CValidatorCombine (And) of FirebatHasOilSpillAdhesivePetroleumTalent and the old target-behavior validator. Whether this changes anything depends on whether the target behavior can be applied without the talent.",
+        "entries": [
+          "E21",
+          "E22"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "FirebatHasOilSpillAdhesivePetroleumTalent",
+            "mode": "entry"
+          },
+          {
+            "id": "FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4742,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 801,
+    "output_tokens_details": {
+      "thinking_tokens": 320
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4742,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 801,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 4742,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4742
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.027159,
+  "stopReason": "end_turn",
+  "requestId": "77719718-cf74-42a1-a0dd-c17f2555aa8a",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "genKey": "554a41356fc0123631c49fc411d1d35f1ebe74f26e11c188b39ff2d7c31c3527",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "2125aaf68accd6fa98c8a624a48e0c6dfdc8a6e753d02d54e21ae9d9d00974c1",
+  "output": {
+    "verdict": "uncertain",
+    "explanation": "The data shows CastIntroTime going 0.125 -> 0.5, which is an increase. The bullet says the cast time was reduced 0.625 -> 0.5. The new value matches (0.5), so the old total of 0.625 may be 0.125 intro plus another 0.5 s component that was removed. No changed entry shows that component. The prep behavior and dash apply effects could hold a delay or duration that explains it, so I am requesting them before deciding.",
+    "lookups": [
+      {
+        "id": "MeiOWIcingPrepBuffApplyBehavior",
+        "mode": "entry"
+      },
+      {
+        "id": "MeiOWIcingDashBuffApplyBehavior",
+        "mode": "entry"
+      },
+      {
+        "id": "MeiOWIcingPrepBuff",
+        "mode": "references"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7059,
+    "cache_read_input_tokens": 847,
+    "output_tokens": 1172,
+    "output_tokens_details": {
+      "thinking_tokens": 825
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7059,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1172,
+        "cache_read_input_tokens": 847,
+        "cache_creation_input_tokens": 7059,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7059
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.040045,
+  "stopReason": "end_turn",
+  "requestId": "e2dc43cd-1d96-43bd-b9bc-92baf62fd49a",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

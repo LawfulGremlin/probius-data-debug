@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "genKey": "cf432d457542e9864beb1db66da07e22a0f4d563b88c8220b4df77291745e05e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "cd570b69576acce837b711e7b05508429509101f7e8fefa2863ae8c2ed9e13a6",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloud Serpent",
+        "kind": "gameplay",
+        "text": "The missile that carries Cloud Serpent to the targeted ally no longer performs a teleport check on its target. The serpent's attachment still applies on impact, so it should now land on an ally who teleports while it is in flight; the exact in-game behaviour in that case is not shown by the data.",
+        "basis": "Added SharedFlags index=ValidateTeleport value=0 to CEffectLaunchMissile LiLiCloudSerpentCastMissileLaunch (E33) and CloudSerpentCastMissileLaunchInvisibletoOtherTeam (E32), both chosen by CloudSerpentSwitchforLaunchMissile. Both missiles have ImpactEffect LiLiCloudSerpentCastMissileImpactSet, which only applies LiLiCloudSerpentApplyTurretSerpentBehavior, so the flag affects only whether that application still happens when the target teleports. Reading of the flag's engine semantics; the old value is the engine default, which is not shown.",
+        "entries": [
+          "E32",
+          "E33"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5121,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 946,
+    "output_tokens_details": {
+      "thinking_tokens": 502
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5121,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 946,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5121,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5121
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.030135,
+  "stopReason": "end_turn",
+  "requestId": "3dcf48ee-eb17-497d-8dad-d2ce48930a8b",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

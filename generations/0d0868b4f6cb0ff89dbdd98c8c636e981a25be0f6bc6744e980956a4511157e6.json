@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0d0868b4f6cb0ff89dbdd98c8c636e981a25be0f6bc6744e980956a4511157e6",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "d8629baef1b6592618c1c09d2c4849a0231461d4944d8a23e91265c15495fdde",
+  "output": {
+    "items": [
+      {
+        "subject": "Tyrande",
+        "kind": "unclear",
+        "text": "The talent definitions for Harsh Moonlight (Sentinel Shot) and Moonlit Arrows (Light of Elune) were removed from the shared talent data file. The Tyrande hero entry, the Sentinel and Light of Elune button tooltips and the talent-check validators in the new build still refer to both talents, so they were not cleaned up. Whether the talents were moved elsewhere (no change) or dropped from the game is not shown yet.",
+        "basis": "E84 and E85 are removed CTalent entries (Face plus Abil only) in talentdata.xml. In the new build CHero#Tyrande, CButton#TyrandeSentinel and CValidatorPlayerTalent#TyrandeHasHarshMoonlightTalent refer to TyrandeHarshMoonlight. CHero#Tyrande, CButton#TyrandeLightOfElune and CValidatorPlayerTalent#TyrandeHasMoonlitArrowsTalent refer to TyrandeMoonlitArrows. It is unknown whether a CTalent with these ids still exists elsewhere.",
+        "entries": [
+          "E84",
+          "E85"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "TyrandeHarshMoonlight",
+            "mode": "entry"
+          },
+          {
+            "id": "TyrandeMoonlitArrows",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5060,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1624,
+    "output_tokens_details": {
+      "thinking_tokens": 1094
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5060,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1624,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5060,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5060
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.036671,
+  "stopReason": "end_turn",
+  "requestId": "b8461605-5a13-42db-be34-487e06535e34",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "baed4e3ed7a0b9cff9bb95b1c7db4dbfa031c8c1556a6d0d41eefe8a9b41779c",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "60e1af8df8f12bdb03a73142c784a2f99e1929e7fbdde822e205fe3ca7afc019",
+  "output": {
+    "items": [
+      {
+        "subject": "Shadow Mark",
+        "kind": "gameplay",
+        "text": "Shadow Mark's impact now applies in two layers. Every enemy within the outer radius takes the outer-area damage, and enemies in the center now also take the center damage and receive the mark on top of it. Previously, an enemy in the center received only the center effects and not the outer-area damage. This matches the current tooltip: 60 damage to all enemies hit and an additional 120 in the center. The exact change in total center damage depends on the old center damage value, which is not in the given data.",
+        "basis": "Old: XalatathShadowMarkTargetSearch AreaArray -> XalatathShadowMarkImpactSwitch, which picks XalatathShadowMarkInnerImpactSet when the target is in the inner area (validator XalatathShadowMarkTargetIsInInnerArea), else XalatathShadowMarkOuterImpactSet. New: two AreaArrays, XalatathShadowMarkInnerImpactSet (radius $XalatathShadowMarkInnerImpactRange) and XalatathShadowMarkOuterImpactSet (radius $XalatathShadowMarkOuterImpactRange), so a target in the inner radius is also in the outer radius and gets both sets. The inner set holds XalatathShadowMarkInnerDamage and the mark parts (ApplyFirstPartSet and ApplySecondPartSet). The outer set holds XalatathShadowMarkOuterDamage. Old damage values were not given, so whether the center total changed is inferred from the tooltip, not read from data.",
+        "entries": [
+          "E157"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6188,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1912,
+    "output_tokens_details": {
+      "thinking_tokens": 1298
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6188,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1912,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 6188,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6188
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.044063,
+  "stopReason": "end_turn",
+  "requestId": "ff13afbd-3f3c-40a9-8202-0285fa45f69a",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "genKey": "6bb6fcf6066a578f850b4ecfc2b496b6600981a7678aa05405c488c7ffa04b54",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ed26914e5458bcdce1d155dd9d44c53b1f2ae5c24c55ac4aee709a9468ef2022",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay change.",
+        "basis": "The only change is adding <Visibility value=\"Hidden\" /> to the CEffectDamage NecromancerBonePrisonDamage. This field controls whether the effect's visual and actor messages are shown to players. The Amount stays at 80, and no validators, targets or behaviours changed, so Bone Prison's damage and Root are unaffected."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 872,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 490,
+    "output_tokens_details": {
+      "thinking_tokens": 288
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 872,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 490,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 872,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 872
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.00847,
+  "stopReason": "end_turn",
+  "requestId": "0f77e2f7-56cf-43d5-872a-46ca7dd5d8de",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

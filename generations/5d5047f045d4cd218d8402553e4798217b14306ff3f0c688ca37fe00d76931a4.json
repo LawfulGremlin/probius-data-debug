@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "genKey": "5d5047f045d4cd218d8402553e4798217b14306ff3f0c688ca37fe00d76931a4",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0516ccebe0cf6e424a9b493fc14f7e61af396d3dafb75e61479cf51e7047be01",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloak of Shadows",
+        "kind": "internal",
+        "text": "Cloak of Shadows' Spell Armor is now applied by modifying the Void Step caster effect, which uses a standard armor setup. The amount is 25 Spell Armor while teleporting, matching the tooltip. The data shows no change to the amount or duration.",
+        "basis": "XalatathVoidStepCasterBehavior gains parent=StormArmor. XalatathCloakOfShadows gains six FlatModification entries on ArmorModification.ArmorSet[Hero/Merc/Monster/Summon/Structure/Minion].ArmorMitigationTable[Ability] with $XalatathCloakOfShadowsSpellArmorBonus = 25. The constant is not among the changed entries, and 25 matches the tooltip's 25 Spell Armor. The old implementation is not shown, so 'same behaviour' is a reading.",
+        "entries": [
+          "E166",
+          "E143"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "internal",
+        "text": "Void Step's casting state now blocks Void Eruption under its updated ability name. This matches the hero's current Void Eruption ability, so no change to gameplay is visible.",
+        "basis": "In XalatathVoidStepCasterBehavior, AbilLinkDisableArray changed from XalatathVoidEruption to XalatathVoidEruptionV2. CHero Xalatath lists XalatathVoidEruptionV2 as the Heroic ability with the Void Eruption button, so this reads as a reference rename.",
+        "entries": [
+          "E143"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 9167,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1619,
+    "output_tokens_details": {
+      "thinking_tokens": 996
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 9167,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1619,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 9167,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 9167
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.053049,
+  "stopReason": "end_turn",
+  "requestId": "68be2fc0-f6e7-4d70-a05d-b6cd2a1d742a",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

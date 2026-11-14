@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "genKey": "dfac0c78a02c039d0d6cf76f0a4fdf7995dfd2e62d6310da818c6f17be1309ac",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "7f3700e2b0147c471f3e32dfeeaff9551c54850caef3958bf82da2d0defdb642",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloak of Shadows",
+        "kind": "gameplay",
+        "text": "The Spell Armor no longer lingers after Void Step. Spell Armor is now granted only while teleporting, and the 50% Movement Speed bonus after teleporting is unchanged. Previously the post-teleport effect also granted the Spell Armor bonus for the same 2 seconds as the Movement Speed.",
+        "basis": "The post-teleport buff XalatathCloakOfShadowsSpellArmorAndMoveSpeed (UnifiedMoveSpeedFactor $XalatathCloakOfShadowsSpeedBonus plus Ability armor $XalatathCloakOfShadowsSpellArmorBonus on all armor sets, Duration $XalatathCloakOfShadowsSpellArmorAndMoveSpeedDuration) is replaced by XalatathCloakOfShadowsMoveSpeed (same speed factor and duration, no armor). The apply and remove behaviors now point to the new buff. The unchanged talent XalatathCloakOfShadows adds $XalatathCloakOfShadowsSpellArmorBonus to the Spell Armor of XalatathVoidStepCasterBehavior, which is the 'while teleporting' armor. The 2 second length of the post-teleport effect comes from the tooltip; the constant's value is not shown.",
+        "entries": [
+          "E148",
+          "E149",
+          "E192",
+          "E216"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7590,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1109,
+    "output_tokens_details": {
+      "thinking_tokens": 555
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7590,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1109,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 7590,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7590
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.041641,
+  "stopReason": "end_turn",
+  "requestId": "852528e1-ef6e-4a63-b013-590828e650b4",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

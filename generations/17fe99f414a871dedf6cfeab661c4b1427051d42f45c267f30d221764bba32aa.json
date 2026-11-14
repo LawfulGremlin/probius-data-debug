@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "genKey": "17fe99f414a871dedf6cfeab661c4b1427051d42f45c267f30d221764bba32aa",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "4b5f3488f269d4c8e9c73e1ff0bf41003997e3faba0ab39c34cd583684fe8721",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "All four entries are CActorAction/CActorModel changes: actor message hooks (Create/Destroy) and a model's destroy trigger. None touch effects, behaviours, validators, or numbers, so only visuals change."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "Only the removal of two CTalent entries (Face and Abil: TyrandeSentinelShot / TyrandeLightofElune) from talentdata.xml is shown. The description says they were moved unchanged to Tyrande's own file, so the talent-to-ability mapping is unchanged."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "A rendering option (subpixel rendering) for a channel bar icon in the interface layout. It is purely presentational and no game data entries are shown."
+      },
+      {
+        "item": "V4",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "The change is in the party frame UI, where the ally ping's visual state check switched from slowed to a special death state. It only affects how the interface displays the ping and does not alter any game rule."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2627,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 668,
+    "output_tokens_details": {
+      "thinking_tokens": 211
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 2627,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 668,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 2627,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2627
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.01727,
+  "stopReason": "end_turn",
+  "requestId": "79131904-4db8-47d8-934d-cd081cecc4f3",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

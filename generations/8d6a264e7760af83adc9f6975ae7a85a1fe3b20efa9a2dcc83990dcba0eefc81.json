@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "8d6a264e7760af83adc9f6975ae7a85a1fe3b20efa9a2dcc83990dcba0eefc81",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "09898fee5f5f3012f7a68f434275bd9d3736f47b39f530f4ab781583c5a18f2b",
+  "output": {
+    "items": [
+      {
+        "subject": "Dust of Appearance",
+        "kind": "gameplay",
+        "text": "No longer passively grants Medivh a sight range bonus of 1.75 while he is not in Raven Form.",
+        "basis": "CBehaviorBuff MedivhDustOfAppearanceCarry (the talent's passive carry buff, disabled while MedivhCasterHasTransformRaven): Modification SightBonus 1.75 removed, leaving the buff with no modification. The talent still lists MedivhDustOfAppearanceCarry and MedivhDustOfAppearanceItem; the active's 5-second sight range increase is not part of this buff and is not shown changed.",
+        "entries": [
+          "E46"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4697,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 859,
+    "output_tokens_details": {
+      "thinking_tokens": 554
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4697,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 859,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 4697,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4697
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.027569,
+  "stopReason": "end_turn",
+  "requestId": "a5696917-d03f-4b9d-ba52-1726a54203ae",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

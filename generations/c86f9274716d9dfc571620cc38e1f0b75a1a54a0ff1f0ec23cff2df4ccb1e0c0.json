@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c86f9274716d9dfc571620cc38e1f0b75a1a54a0ff1f0ec23cff2df4ccb1e0c0",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "82f5663dc932d79ee19cbe7834951970fa022e33506565175eaf497bbea8ee43",
+  "output": {
+    "items": [
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "Harbinger's Consumption's cooldown reduction of 10 seconds per enemy Hero hit by the orbs' explosions is now implemented in the reworked Void Eruption data. The reduction is applied to the cooldown of the original Void Eruption ability. The reworked Void Eruption the hero now casts has its own 75-second cooldown, with no shared cooldown set. It is therefore not confirmed that the 10-second reduction shortens the cooldown the player actually sees.",
+        "basis": "E210: CEffectModifyUnit with Cost Abil=XalatathVoidEruption,Execute CooldownOperation=Add CooldownTimeUse=-10 (E289 const = 10), caster only, validators HasXalatathOrbitalEruptionTalent and TargetIsHero. The hero's button now uses CAbilEffectTarget XalatathVoidEruptionV2, with Cost Cooldown TimeUse=75 and no explicit Link, so it presumably uses its own default cooldown link rather than that of Abil XalatathVoidEruption. This rests on assumed engine defaults, not on a shared link in the data.",
+        "entries": [
+          "E210",
+          "E289"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruption",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6321,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1605,
+    "output_tokens_details": {
+      "thinking_tokens": 1087
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6321,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1605,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 6321,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6321
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.041525,
+  "stopReason": "end_turn",
+  "requestId": "49efe0a0-c03b-4940-8af2-f5a08d1623f5",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

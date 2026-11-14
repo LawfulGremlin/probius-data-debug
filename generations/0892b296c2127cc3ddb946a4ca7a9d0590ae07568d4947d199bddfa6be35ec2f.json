@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0892b296c2127cc3ddb946a4ca7a9d0590ae07568d4947d199bddfa6be35ec2f",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "aba54313b21a9caf001d888b6e5282ed0cd462857e9b1a510ca5fdf13550366e",
+  "output": {
+    "verdict": "confirmed",
+    "explanation": "The data matches the bullet. Non-Hero Basic Attacks go through XalatathVoidVolleyNonHeroChargeSwitch (E198, reached via E200). The switch has two branches. If the caster has XalatathVoidVolleyNonHeroChargeMarker (E194: count >= 1), it runs NonHeroChargeCompleteSet (E197). That set increments XalatathVoidVolleyChargeIncrementTokenCount, which is +1 charge. It also removes one marker (E196, Count 1) and refreshes the duration and primed behaviors. Otherwise the default branch only applies the hidden marker (E195, E193).\n\nNon-Hero hit 1: no marker, so the marker is applied and no charge is added.\nNon-Hero hit 2: marker present, so +1 charge and the marker is removed.\nNon-Hero hit 3: no marker again, so the cycle restarts.\nThat gives 1 charge per 2 Basic Attacks against non-Heroes.\n\nThe change description says Hero targets take a separate branch (TargetIsHero). That branch adds the token-count increment on every hit, with no marker involved, so it gives 1 charge per Basic Attack against Heroes. I took the Hero branch from that description and did not look up the switch or the Hero impact set itself. The non-Hero branch is the part the changed entries show directly.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 2573,
+    "cache_read_input_tokens": 847,
+    "output_tokens": 907,
+    "output_tokens_details": {
+      "thinking_tokens": 354
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 2573,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 907,
+        "cache_read_input_tokens": 847,
+        "cache_creation_input_tokens": 2573,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2573
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.019451,
+  "stopReason": "end_turn",
+  "requestId": "15771f7b-eca2-403d-b3e7-b8274ae7b2d3",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

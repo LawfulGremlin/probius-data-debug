@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "fc0331fca70502d51de8698acdf8b75f93d109cae2eda5cbad05f62863ed9a5c",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "60314a94f9d908eb8536ea339faa20a0d97c26c3ed6b8e811d473710ab9110a6",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "E6 changes only the parent of a CActorQuad (targeting guide visual) from the Fantasy to the Sci-Fi guide style; actors are visual-only, and the Height and Width values are unchanged."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "E7 changes only the parent of a CActorQuad (targeting guide visual) from the Fantasy to the Sci-Fi guide style; actors are visual-only, and the Height and Width values are unchanged."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 389,
+    "cache_read_input_tokens": 1607,
+    "output_tokens": 289,
+    "output_tokens_details": {
+      "thinking_tokens": 31
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 389,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 289,
+        "cache_read_input_tokens": 1607,
+        "cache_creation_input_tokens": 389,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 389
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.004611,
+  "stopReason": "end_turn",
+  "requestId": "a6363fbe-84ff-47f3-8bd1-f70f770315b6",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

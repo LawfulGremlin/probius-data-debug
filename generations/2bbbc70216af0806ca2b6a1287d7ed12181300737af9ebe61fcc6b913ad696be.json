@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "genKey": "2bbbc70216af0806ca2b6a1287d7ed12181300737af9ebe61fcc6b913ad696be",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "2e27ab4a2c5453f28484fef2c5057396f2b298a2bce937b383abefe276831c22",
+  "output": {
+    "items": [
+      {
+        "subject": "Xal'atath",
+        "kind": "gameplay",
+        "text": "Base Health regeneration increased from 2.65 to 2.77 per second. Health regeneration no longer increases by 4% per level.",
+        "basis": "CUnit HeroXalatath LifeRegenRate 2.6484 -> $XalatathLifeRegen = $XalatathLife/480 with $XalatathLife = 1330 (E212 and the looked-up constant), so 1330/480 = 2.7708. LifeMax still uses $XalatathLife, unchanged in the diff, so the Health value is the same. CHero LevelScalingArray: the HeroXalatath LifeRegenRate modification of 0.04 was removed. The same CHero entry also holds the Void Eruption V2 and Unstable Core renames, which are covered by other items.",
+        "entries": [
+          "E163",
+          "E171",
+          "E212"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 11124,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 919,
+    "output_tokens_details": {
+      "thinking_tokens": 551
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 11124,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 919,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 11124,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 11124
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.053877,
+  "stopReason": "end_turn",
+  "requestId": "2a77f014-4340-4398-8a17-0456dff071d5",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

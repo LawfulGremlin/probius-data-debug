@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "genKey": "28bc087be56fe75cde2bfcd1e4d0512c016f8cefb7294b8190eb9d286f5a38a6",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "393686317369aeba0dce2708aedf74b46d8f55ed7073ca99c509f5d69aa060e2",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "Dark Heart detonation damage increased from 245 to 260. The additional damage to the Marked target scales with it.",
+        "basis": "$XalatathDarkHeartRitualDetonationDamage 245 -> 260; used directly by CEffectDamage XalatathDarkHeartRitualDetonationDamage and by $XalatathDarkHeartRitualDetonationBonusDamage (= detonation damage * bonus modifier). The tooltip's 260 and 65 (= 25% of 260) already match the new value.",
+        "entries": [
+          "E124"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Relentless Whispers",
+        "kind": "gameplay",
+        "text": "No longer grants bonus Attack Speed (previously +150%) while the Void Step bonus is active.",
+        "basis": "$XalatathPummelingStepAttackSpeedModifer 1.5 -> 0, and the AdditiveAttackSpeedFactor modification was removed from XalatathPummelingStepCasterBehavior, which is now empty. Reading it as the talent's behavior is inferred from its name. 1.5 as an additive factor is read as +150%.",
+        "entries": [
+          "E125",
+          "E142"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "A new implementation of Void Eruption was added: a charged channel, a growing orb that is launched on recast or when the channel ends, contact damage and Blind for 1 second to enemies along its path, and an explosion at the end. The data given doesn't show whether it replaces the existing ability or what its numbers are.",
+        "basis": "New XalatathVoidEruptionV2* entries. The missile mover, the flight search area (period 0.0625s, FlightDamage and Blind), the explosion damage and the channel, cancel, early-fire and CC-interrupt behaviors, with token counters for the scale and the explosion. The Blind buffs have Duration 1. The constants for damage, radius, speed and channel times are not in this part.",
+        "entries": [
+          "E343",
+          "E344",
+          "E345",
+          "E346",
+          "E347",
+          "E348",
+          "E349",
+          "E350",
+          "E351",
+          "E352",
+          "E353",
+          "E355",
+          "E356",
+          "E357",
+          "E358",
+          "E359",
+          "E360",
+          "E361",
+          "E362",
+          "E363",
+          "E364",
+          "E365",
+          "E367",
+          "E368",
+          "E370",
+          "E371",
+          "E372",
+          "E373",
+          "E374",
+          "E375",
+          "E376",
+          "E377",
+          "E378",
+          "E379",
+          "E380",
+          "E381",
+          "E382",
+          "E383",
+          "E384",
+          "E385",
+          "E386",
+          "E387",
+          "E388",
+          "E389",
+          "E391",
+          "E392",
+          "E393",
+          "E395",
+          "E396",
+          "E397",
+          "E398",
+          "E399",
+          "E400",
+          "E401",
+          "E402",
+          "E403",
+          "E404",
+          "E409",
+          "E411",
+          "E412",
+          "E413",
+          "E414",
+          "E415",
+          "E416",
+          "E422",
+          "E423",
+          "E427",
+          "E428",
+          "E429",
+          "E430",
+          "E451",
+          "E452",
+          "E455",
+          "E456",
+          "E457",
+          "E458",
+          "E459",
+          "E463",
+          "E464",
+          "E465",
+          "E466",
+          "E467",
+          "E468",
+          "E469"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruptionV2",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "The new Void Eruption implementation includes a Harbinger's Consumption variant: three Void Orbs orbit the caster and are launched together, and each explodes at the end of its path. Each explosion runs the talent's hero-hit cooldown reduction. The data given doesn't show whether this is a change from the current talent.",
+        "basis": "New unit XalatathVoidEruptionV2HarbingersConsumptionMissile, with a tracker (MaxTrackedUnits 3, ReplaceOldest) for three orbit units created at three rotational offsets and kept in orbit by kinetics. The effect switches on XalatathHasXalatathOrbitalEruptionTalent. The explosion set includes XalatathOrbitalEruptionHeroHitCooldownReduction. The 10-second reduction in the tooltip is not in the data given.",
+        "entries": [
+          "E354",
+          "E366",
+          "E369",
+          "E390",
+          "E394",
+          "E405",
+          "E406",
+          "E407",
+          "E408",
+          "E410",
+          "E417",
+          "E418",
+          "E419",
+          "E420",
+          "E421",
+          "E424",
+          "E425",
+          "E426",
+          "E431",
+          "E432",
+          "E433",
+          "E434",
+          "E435",
+          "E436",
+          "E437",
+          "E438",
+          "E439",
+          "E440",
+          "E441",
+          "E442",
+          "E443",
+          "E444",
+          "E445",
+          "E446",
+          "E447",
+          "E448",
+          "E453",
+          "E454",
+          "E460",
+          "E461",
+          "E462"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathOrbitalEruption",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "cosmetic",
+        "text": "Added visuals for the new Void Eruption implementation: the orb models, the impact and flight-area indicators for allies and enemies, and the orbiting-orb indicators for Harbinger's Consumption.",
+        "basis": "New CActorModel, CActorUnit and CModel entries (cursor splat and missile model) in xalatathvoideruptionv2data.xml. Only actors, scales, visibility and models.",
+        "entries": [
+          "E317",
+          "E318",
+          "E319",
+          "E320",
+          "E321",
+          "E322",
+          "E323",
+          "E324",
+          "E325",
+          "E327",
+          "E328",
+          "E329",
+          "E330",
+          "E331",
+          "E332",
+          "E333",
+          "E334",
+          "E335",
+          "E336",
+          "E449",
+          "E450"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Cold Feet",
+        "kind": "cosmetic",
+        "text": "Removed the simple display text from the button.",
+        "basis": "SimpleDisplayText removed from CButton XalatathFrozenMark.",
+        "entries": [
+          "E109"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Relentless Whispers",
+        "kind": "cosmetic",
+        "text": "Removed the simple display text from the button.",
+        "basis": "SimpleDisplayText removed from CButton XalatathPummelingStep.",
+        "entries": [
+          "E116"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "cosmetic",
+        "text": "Removed the simple display text from the button.",
+        "basis": "SimpleDisplayText removed from CButton XalatathOrbitalEruption.",
+        "entries": [
+          "E120"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 48053,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 5561,
+    "output_tokens_details": {
+      "thinking_tokens": 3408
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 48053,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 5561,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 48053,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 48053
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.248003,
+  "stopReason": "end_turn",
+  "requestId": "6f436423-3427-442d-b6c3-622d84f73a9a",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

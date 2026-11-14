@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7e8da0bdafdb417ba599784d74332c78508e32975839ef39eee91a0033cd3211",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "5390513ab34ccc7fa64c0516d17d8c7a7bbc688226ff4b3083156746b89a6e1b",
+  "output": {
+    "items": [
+      {
+        "subject": "Gilnean Roulette",
+        "kind": "gameplay",
+        "text": "Gilnean Roulette no longer reduces Cursed Bullet's damage. Cursed Bullet now always deals 35% of the target's current Health (maximum 1277.85) instead of 30% (maximum 1095.3) when the talent is taken. The 24 second cooldown reduction is unchanged.",
+        "basis": "E27 GreymaneCursedBulletDamagePercentDamage: removed FlatModifierArray 'GilneanRoulette' (validator GreymaneHasCursedBulletGilneanRoulette, accumulator Ratio 0.3 / MaxAccumulation 1095.3) and the validator GreymaneDoesNotHaveCursedBulletGilneanRoulette on the standard modifier (accumulator Ratio 0.35 / MaxAccumulation 1277.85), so the 35% accumulator applies always. The talent CTalent#GreymaneCursedBulletGilneanRoulette only holds a FlatModification of Cost[0].Cooldown.TimeUse -24 on GreymaneCursedBullet, with no damage modification; its other references are the hero talent tree and the two validators, which the damage effect no longer uses.",
+        "entries": [
+          "E27"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "The Gilnean Roulette tooltip says Cursed Bullet's damage is reduced to 30% of current health. The data now applies the 35% calculation regardless of the talent; only the 24 second cooldown reduction remains."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7429,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1047,
+    "output_tokens_details": {
+      "thinking_tokens": 467
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7429,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1047,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 7429,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7429
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.040377,
+  "stopReason": "end_turn",
+  "requestId": "0e2712bd-77ac-466e-802a-1020f80e9ef5",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

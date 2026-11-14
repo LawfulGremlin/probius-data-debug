@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ef0b156c138fd14466873fc318ffb328fdab460a7fa7e22f55a217dfd11c6309",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "e05492c548cecd256aa4995f4d848adee031a9c6d52c95e57b39364e72759720",
+  "output": {
+    "items": [
+      {
+        "subject": "Adhesive Petroleum",
+        "kind": "gameplay",
+        "text": "The 35% increased Basic Attack damage against enemies hit by Adhesive Petroleum now also requires the attacking Blaze to have taken Adhesive Petroleum. In a normal match, where only the Blaze who took the talent applies the effect, nothing changes. The only difference is that a second, allied Blaze without the talent no longer benefits from the bonus. The numbers are unchanged.",
+        "basis": "E21: FirebatWeaponDamage MultiplicativeModifierArray[1] Validator changed from FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior to FirebatWeaponAdhesivePetroleumCombine; Modifier 0.35 unchanged. E22: CValidatorCombine (And) of FirebatHasOilSpillAdhesivePetroleumTalent and the old target-behavior check (target has FirebatOilSpillAdhesivePetroleumAttackDamageBehavior, count >= 1). The talent validator is a CValidatorPlayerTalent with WhichPlayer=Caster, Value=FirebatOilSpillAdhesivePetroleum, so the attacker must have the talent. The ally-Blaze case is a reading of engine semantics. I did not check who applies the behavior.",
+        "entries": [
+          "E21",
+          "E22"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5567,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 900,
+    "output_tokens_details": {
+      "thinking_tokens": 355
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5567,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 900,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5567,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5567
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.031459,
+  "stopReason": "end_turn",
+  "requestId": "843c4747-95a2-4c69-840a-0634cdd96d87",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

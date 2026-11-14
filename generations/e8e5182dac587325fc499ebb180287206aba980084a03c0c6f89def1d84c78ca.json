@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e8e5182dac587325fc499ebb180287206aba980084a03c0c6f89def1d84c78ca",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "f88615d625f9eeb7e8aa9c17147ea590021d3cec616aa73b34512231410f90ed",
+  "output": {
+    "items": [
+      {
+        "subject": "Pathfinder",
+        "kind": "unclear",
+        "text": "When the stealth granted by Pathfinder's Cyber Agility jump expires, a second behavior (a 'Cloak Safety' behavior) is now also removed along with the Hold Fire effect. The data shown does not say what that behavior does, so the player-visible effect is not known.",
+        "basis": "E23: CBehaviorBuff GenjiCyberAgilityPathfinderCloak FinalEffect changed from RemoveHoldFireBehavior to the effect set GenjiCyberAgilityPathfinderCloakRemoveSet. E24: that set applies GenjiCyberAgilityPathfinderCloakRemoveSafetyBehavior, then RemoveHoldFireBehavior. E25: that effect removes behavior GenjiCyberAgilityPathfinderCloakSafety. The Safety behavior's content and where it is applied are not in the given lines. The Hold Fire removal is unchanged.",
+        "entries": [
+          "E23",
+          "E24",
+          "E25"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GenjiCyberAgilityPathfinderCloakSafety",
+            "mode": "entry"
+          },
+          {
+            "id": "GenjiCyberAgilityPathfinderCloakSafety",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4357,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 734,
+    "output_tokens_details": {
+      "thinking_tokens": 240
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4357,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 734,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 4357,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4357
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.024949,
+  "stopReason": "end_turn",
+  "requestId": "6037e055-1a95-454b-9d38-bfb6aec56e1b",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

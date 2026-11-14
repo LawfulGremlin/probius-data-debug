@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "11b5d017e4abb84d363691c04af6b780909c3b3439d6a9530ab57761fa1ad88b",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "42b15671004eb2cb0c9b024fefadcdf1006a045059d4296934d65b84bb97bb3e",
+  "output": {
+    "verdict": "confirmed",
+    "explanation": "All four Void Eruption missile speed constants (Tier1–4) change from 7 to 6.3. 7 × 0.9 = 6.3, so this is exactly a 10% reduction in orb flight speed at every charge level, which matches the bullet \"Speed reduced by 10%\".",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1389,
+    "cache_read_input_tokens": 847,
+    "output_tokens": 387,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1389,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 387,
+        "cache_read_input_tokens": 847,
+        "cache_creation_input_tokens": 1389,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1389
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.009515,
+  "stopReason": "end_turn",
+  "requestId": "9ad67856-f780-471a-b3ba-a6c6e29ae071",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

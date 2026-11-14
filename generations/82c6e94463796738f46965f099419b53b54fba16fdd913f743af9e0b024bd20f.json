@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "82c6e94463796738f46965f099419b53b54fba16fdd913f743af9e0b024bd20f",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "653fc5d85b0e80585a4dc13ab92ea906be47927d0b683d13f2267acfc4d8aa0c",
+  "output": {
+    "verdict": "confirmed",
+    "explanation": "The four per-second contact damage constants each fall by about 10%. Tier 1: 1440 × 0.9 = 1296, which rounds to 1300. Tier 2: 1700 × 0.9 = 1530, exact. Tier 3: 2160 × 0.9 = 1944, which rounds to 1940. Tier 4: 2660 × 0.9 = 2394, which rounds to 2390. The new values match a 10% reduction rounded to the nearest 10, so the bullet \"Damage per second reduced by 10%\" agrees with the data.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1500,
+    "cache_read_input_tokens": 847,
+    "output_tokens": 695,
+    "output_tokens_details": {
+      "thinking_tokens": 169
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 1500,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 695,
+        "cache_read_input_tokens": 847,
+        "cache_creation_input_tokens": 1500,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1500
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.013039,
+  "stopReason": "end_turn",
+  "requestId": "7479c8a8-59a0-4f20-b81f-17bc2fcd4070",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

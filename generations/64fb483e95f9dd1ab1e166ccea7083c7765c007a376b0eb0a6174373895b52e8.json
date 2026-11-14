@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "genKey": "64fb483e95f9dd1ab1e166ccea7083c7765c007a376b0eb0a6174373895b52e8",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0bc494d35fb1546e52c2edce10a372e7317d007eab6143c67bdd9396b1f738eb",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloud Serpent",
+        "kind": "unclear",
+        "text": "The missiles that carry Cloud Serpent to the targeted ally no longer perform a teleport validation check. The data does not show whether this changes anything players would notice, such as the serpent still landing on an ally who teleports mid-flight.",
+        "basis": "Added SharedFlags index=ValidateTeleport value=0 to CEffectLaunchMissile LiLiCloudSerpentCastMissileLaunch (E33) and CloudSerpentCastMissileLaunchInvisibletoOtherTeam (E32). The previous value is the engine default, which is not shown.",
+        "entries": [
+          "E32",
+          "E33"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "LiLiCloudSerpentCastMissileImpactSet",
+            "mode": "entry"
+          },
+          {
+            "id": "LiLiCloudSerpentCastMissileLaunch",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4194,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 769,
+    "output_tokens_details": {
+      "thinking_tokens": 398
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4194,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 769,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 4194,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4194
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.024647,
+  "stopReason": "end_turn",
+  "requestId": "001f6dd9-5546-47dd-95ea-7541844f5174",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

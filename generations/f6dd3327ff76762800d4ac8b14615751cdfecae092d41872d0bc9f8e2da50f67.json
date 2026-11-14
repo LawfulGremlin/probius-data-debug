@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f6dd3327ff76762800d4ac8b14615751cdfecae092d41872d0bc9f8e2da50f67",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "a9a1284e71d17dc8705c93b0c7ffad0381c7b417b59c475b662fc0e06bc16123",
+  "output": {
+    "items": [
+      {
+        "subject": "Cursed Bullet",
+        "kind": "unclear",
+        "text": "Cursed Bullet's damage effect no longer switches to a separate 30% current-Health calculation when Gilnean Roulette is taken. It now always uses the standard 35% of the target's current Health (capped at 1277.85). The 30% calculation for Gilnean Roulette (capped at 1095.3) still exists in the data but is no longer used by this damage effect, and the only other entry that refers to it is the hero entry, whose relevant part is not visible. Whether Gilnean Roulette still lowers the damage to 30% through some other mechanism cannot be confirmed from the data seen so far.",
+        "basis": "E27 GreymaneCursedBulletDamagePercentDamage: removed FlatModifierArray 'GilneanRoulette' (validator GreymaneHasCursedBulletGilneanRoulette, accumulator GreymaneCursedBulletGilneanRouletteTalentCurrentHealthAccumulator) and the validator on 'GreymaneCursedBullet' (was GreymaneDoesNotHaveCursedBulletGilneanRoulette). Standard accumulator GreymaneCursedBulletCurrentHealthAccumulator: Ratio 0.35, MaxAccumulation 1277.85, Life of Target. Roulette accumulator: Ratio 0.3, MaxAccumulation 1095.3. The Roulette accumulator is referenced only by CHero#Greymane (truncated), and the damage effect no longer references it.",
+        "entries": [
+          "E27"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GreymaneCursedBulletGilneanRoulette",
+            "mode": "entry"
+          },
+          {
+            "id": "GreymaneCursedBulletGilneanRoulette",
+            "mode": "references"
+          },
+          {
+            "id": "GreymaneCursedBulletDamagePercentDamage",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": "The Gilnean Roulette tooltip says Cursed Bullet's damage is reduced to 30% of current health. If nothing else applies the 30% accumulator, the damage effect now always uses 35%, which would contradict the tooltip. This is not confirmed."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8366,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1550,
+    "output_tokens_details": {
+      "thinking_tokens": 763
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 8366,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1550,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 8366,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8366
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.049155,
+  "stopReason": "end_turn",
+  "requestId": "32f4ef7e-f2fe-464f-b3fb-fabf8d9b1fdf",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

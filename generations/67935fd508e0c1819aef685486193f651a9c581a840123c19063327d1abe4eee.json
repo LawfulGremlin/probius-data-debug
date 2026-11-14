@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "genKey": "67935fd508e0c1819aef685486193f651a9c581a840123c19063327d1abe4eee",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "b9074ae88173cce089a1cb4554dd0566b92c0cd0df82195f70ff96432c6bd876",
+  "output": {
+    "items": [
+      {
+        "subject": "Ice Wall",
+        "kind": "unclear",
+        "text": "Internal handling of the time-stop effect Ice Wall places on trapped heroes was changed. The preparatory timer that later applies the trap no longer runs on global game time, and the initial trap application no longer sets an explicit duration of -1. The trap debuff itself still has a duration of 2.5 seconds (Ice Wall's duration), which matches the tooltip. It is not yet clear whether the trap's length or timing changes in play.",
+        "basis": "E64: removed TimeScaleSource=Global on MeiOWIceWallTimeStopPrepPersistentHandler (ExpireDelay 1.0625, final effect MeiOWIceWallTimeStopDebuffApplyBehavior). E65: removed Duration=-1 on MeiOWIceWallTimeStopDebuffApplyUntimedBehavior (UseDuration flag kept). Debuff MeiOWIceWallTimeStopDebuff has Duration=$MeiOWIceWallDuration and parent StormTimeStopParent. Both effects are in MeiOWIceWallImpactSet.",
+        "entries": [
+          "E64",
+          "E65"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MeiOWIceWallTimeStopDebuffApplyBehavior",
+            "mode": "entry"
+          },
+          {
+            "id": "StormTimeStopParent",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5167,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1392,
+    "output_tokens_details": {
+      "thinking_tokens": 859
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5167,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1392,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5167,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5167
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.034779,
+  "stopReason": "end_turn",
+  "requestId": "f7bf8b71-d03a-4d75-bb86-557c453e8108",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "1ffb4e0a9c94a7e217b98305ea897b33985fd55efbfae1ab940ad0a61aa1e719",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "6c1a12ca90adbf9fa9b64586f63b29e91f9dac3cccb453b4ffc7aa1d23a434a9",
+  "output": {
+    "items": [
+      {
+        "subject": "Anchored Core",
+        "kind": "internal",
+        "text": "Removed an unused data constant for an Anchored Core link range increase (1.5). No change to Anchored Core's behaviour is visible in the data.",
+        "basis": "Removed const $XalatathAnchoredCoreLinkRangeIncrease = 1.5. No entry in the new build references it, and no changed entry in this set used it, so it was an orphaned value. The current Anchored Core tooltip (bounces 2 times, 25 damage) does not mention a link range.",
+        "entries": [
+          "E177"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5113,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 412,
+    "output_tokens_details": {
+      "thinking_tokens": 149
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5113,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 412,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5113,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5113
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.024763,
+  "stopReason": "end_turn",
+  "requestId": "74102fa4-b5d0-4570-81cb-1789d12ae695",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

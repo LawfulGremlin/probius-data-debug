@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "genKey": "6040cf3b06dd6bdc5d5e2049442e04de92b03edd4817a87bc2f4939cacb0d7c9",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "5150a3ef5b180cd4f3d42b23352c7e4fe58b4fa0c4bb607e277c18a8407a85b6",
+  "output": {
+    "items": [
+      {
+        "subject": "Pathfinder",
+        "kind": "gameplay",
+        "text": "When the Stealth from Pathfinder ends, it now also ends the short (up to 1 second) unrevealable cloak Genji receives with it, instead of leaving that cloak to run out on its own. It only makes a difference if the Stealth ends within that 1 second, for example when Genji takes damage right after the jump.",
+        "basis": "E23: GenjiCyberAgilityPathfinderCloak (Duration 4) FinalEffect changed from RemoveHoldFireBehavior to GenjiCyberAgilityPathfinderCloakRemoveSet. E24: that set runs GenjiCyberAgilityPathfinderCloakRemoveSafetyBehavior, then RemoveHoldFireBehavior. E25: that effect removes GenjiCyberAgilityPathfinderCloakSafety. Looked-up GenjiCyberAgilityPathfinderCloakSafety: CBehaviorBuff with parent StormUnrevealableCloak, Duration 1, RemoveValidatorArray GenjiCasterHasCyberAgility. It is applied to the Caster by GenjiCyberAgilityPathfinderApplyCloakSafetyBehavior, which is unchanged. Hold Fire removal is unchanged. The Safety buff already expires after 1 s, so the new removal only matters when the 4 s cloak ends early, e.g. through its DamageResponse. This rests on reading how final effects work and on the parent behavior's name. I could not see how the cloak is applied or what the parent does.",
+        "entries": [
+          "E23",
+          "E24",
+          "E25"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5330,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1459,
+    "output_tokens_details": {
+      "thinking_tokens": 834
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5330,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1459,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5330,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5330
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.036101,
+  "stopReason": "end_turn",
+  "requestId": "3d303893-c3b8-4342-8122-c709f51c98ad",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

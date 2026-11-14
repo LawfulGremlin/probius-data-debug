@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "cbd92adebda8e1b676ae7205f574c09fc8f60a0a85cae036ca0337482b623f67",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "fb53880bdddb506546dd80075e99a00b5e54a78eaec38a85773648cc3bfecacf",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "While channeling Void Eruption, Xal'atath's facing toward the cursor is now updated every 0.0625 seconds instead of every 0.0125 seconds, so it follows the mouse less often.",
+        "basis": "XalatathVoidEruptionTargeting Period 0.0125 -> $XalatathVoidEruptionLoopPeriod, which is 0.0625 (const value). The periodic effect is XalatathVoidEruptionFacePeriodicPersistent, which I read as the facing/mouse-point update from its name. The period is 5 times longer (12.5 ms to 62.5 ms). Its contents were not inspected.",
+        "entries": [
+          "E151"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5730,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 628,
+    "output_tokens_details": {
+      "thinking_tokens": 305
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5730,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 628,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 5730,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5730
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.029391,
+  "stopReason": "end_turn",
+  "requestId": "ca5124bd-7c3f-429d-ac40-a7768c208b91",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

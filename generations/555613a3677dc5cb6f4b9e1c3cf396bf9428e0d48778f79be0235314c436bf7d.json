@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "genKey": "555613a3677dc5cb6f4b9e1c3cf396bf9428e0d48778f79be0235314c436bf7d",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "c74012d6f8be6abcc5f0b8668ae17e2aa0ff1bba2f6a41c5d76a7dbd9e29d9bb",
+  "output": {
+    "items": [
+      {
+        "subject": "Raynor",
+        "kind": "cosmetic",
+        "text": "Added a new Overwatch Cup 2020 Raynor skin variant without the mask, with new in-game model, portrait and death ragdoll.",
+        "basis": "New CSkin RaynorOWC20NoMaskCommon (default=1, parent RaynorOWC20Common) replaces HeroRaynor model with HeroRaynorSkinOWC20NoMask, portrait and ragdoll models; supporting CActorPortrait, CActorModel and CModel entries added.",
+        "entries": [
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Raynor",
+        "kind": "cosmetic",
+        "text": "Added Overwatch Cup 2020 skin variants 3, 4 and 5 for Raynor, with alternate textures and portrait lighting for variants 4 and 5.",
+        "basis": "New CSkin RaynorOWC20Var3/Var4/Var5 (parent RaynorOWC20NoMaskCommon, attribute ids ROW3/ROW4/ROW5, product ids), texture macros RaynorOWC20Var4Macro/Var5Macro, portrait models with Var1/Var2 lighting, and CRewardSkin licenses.",
+        "entries": [
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46",
+          "E47",
+          "E48",
+          "E49",
+          "E50",
+          "E51"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 8406,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 557,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 8406,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 557,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 8406,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 8406
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.039375,
+  "stopReason": "end_turn",
+  "requestId": "3d00904a-feea-40e1-a747-b7ced83ba5f7",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

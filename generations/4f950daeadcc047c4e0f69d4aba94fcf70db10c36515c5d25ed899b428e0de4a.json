@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "genKey": "4f950daeadcc047c4e0f69d4aba94fcf70db10c36515c5d25ed899b428e0de4a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "8e3f208f239de937e4df8606683fa8a073fb3dc5a7ec6a735a6849ffae545d73",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart's Protection",
+        "kind": "gameplay",
+        "text": "The Silence is now applied when the Dark Heart detonates, to the Marked target and to enemy Heroes caught in the detonation's area. It is no longer applied by a search that ran when the Dark Heart was summoned. Only enemy Heroes are Silenced by the detonation.",
+        "basis": "E89: removed XalatathDarkHeartsProtectionApplySilenceSearchDebuff from XalatathDarkHeartRitualSpawnSet. E90: removed the AreaArray (Effect XalatathDarkHeartsProtectionApplySilenceBehavior, Radius $XalatathDarkHeartRitualLinkRadius) from XalatathDarkHeartsProtectionSilenceSearch, so that search no longer applies anything. E94/E95: added XalatathDarkHeartsProtectionApplySilenceBehavior to XalatathDarkHeartRitualDetonateOnMarkedSet (marked target) and XalatathDarkHeartRitualDetonationImpactSet. The impact set is used by XalatathDarkHeartRitualDetonateSearchArea (radius $XalatathDarkHeartRitualDetonationRange, excluding the primary target). The behavior has validators XalatathHasXalatathDarkHeartsProtectionTalent and TargetIsHero and applies XalatathDarkHeartsProtectionSilenceSilenceEnemy. The old behavior's validators are not shown, so whether the old version also affected only Heroes is not confirmed. The Silence duration is not changed in these entries.",
+        "entries": [
+          "E89",
+          "E90",
+          "E94",
+          "E95"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 7111,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 1348,
+    "output_tokens_details": {
+      "thinking_tokens": 705
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 7111,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1348,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 7111,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7111
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.042115,
+  "stopReason": "end_turn",
+  "requestId": "f0dacab0-5b62-43a9-a569-c1352e0f54c0",
+  "createdAt": "2026-11-14T20:25:55Z"
+}

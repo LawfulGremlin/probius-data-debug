@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "genKey": "255afb5dc28cd35fbb8393c9ffe5170d3ff3c96a88c1afe320d375b1318d4b8e",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "5781d30c3b6dbf5a422f66b6a80d8cce1423534815c8bbb71e4dddcf0351d15a",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Medivh bots now pick different talents in several AI builds, for example Stable Portal at level 4 and Temporal Flux at level 16 in place of Raven Form: Winds of Celerity and the old level 16 picks.",
+        "basis": "In CHero#Medivh, the TalentsArray entries in four of the six TalentAIBuildsArray blocks were swapped (TransformRavenWindsOfCelerity/RavensIntellect, PortalStablePortal, TemporalFlux, ArcaneRiftArcaneCharge). This changes which talents AI-controlled Medivh takes and so how bots play. Human players' talents are unaffected."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The change adds a CActorSplat and a CModel that draw a guide circle for MedivhForceOfWill. Both are purely visual actor and model data, and no abilities, effects, or validators on the game rules side change. The validator in the actor's On message only decides whether the indicator is shown."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3010,
+    "cache_read_input_tokens": 777,
+    "output_tokens": 1018,
+    "output_tokens_details": {
+      "thinking_tokens": 609
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 3010,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1018,
+        "cache_read_input_tokens": 777,
+        "cache_creation_input_tokens": 3010,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3010
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.022302,
+  "stopReason": "end_turn",
+  "requestId": "658ef4d7-1766-4c97-a595-6d518740280b",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

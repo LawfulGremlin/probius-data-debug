@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ec5e9261583f7c6f53e40890059bd759a7043373902e80086d3e529fb4ce6412",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "fa333b3e2521768cd782ae843ab8eec36086407f5b35cc28bb01ec78ab913d08",
+  "output": {
+    "items": [
+      {
+        "subject": "Malicious Intent",
+        "kind": "gameplay",
+        "text": "Spell Power granted by Shade of Mephisto increased from 25% to 30%. This applies while Shade is active, after it ends, and for the extended post-Shade bonus.",
+        "basis": "DamageDealtFraction[Ability] and HealDealtAdditiveMultiplier[Life/Shields] changed 0.25 -> 0.3 in the Shade-active buff (E67), the post-teleport buff (E68) and the improved post-teleport buff (E66).",
+        "entries": [
+          "E66",
+          "E67",
+          "E68"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Malicious Intent",
+        "kind": "gameplay",
+        "text": "Duration of the Spell Power bonus after Shade of Mephisto ends increased from 2.5 to 3 seconds.",
+        "basis": "MephistoShadeOfMephistoMaliciousIntentPostTeleportSpellPowerBuff Duration 2.5 -> 3. The improved buff stays at 10 seconds.",
+        "entries": [
+          "E68"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Hateful Mending",
+        "kind": "gameplay",
+        "text": "Mana restored per Skull Missile hit increased from 10 to 15.",
+        "basis": "MephistoSkullMissileHatefulMendingManaRestoration RechargeVitalRate 10 -> 15.",
+        "entries": [
+          "E69"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Hateful Mending",
+        "kind": "gameplay",
+        "text": "Healing from Skull Missile damage dealt to Heroes increased from 70% to 85%.",
+        "basis": "MephistoSkullMissileDamage LeechFraction[Life] 0.7 -> 0.85, gated by the Hateful Mending validator.",
+        "entries": [
+          "E71"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Static Barrier",
+        "kind": "gameplay",
+        "text": "Shield amount increased from 40% to 50% of the damage Lightning Nova dealt to Heroes.",
+        "basis": "MephistoLightningNovaStaticBarrierShieldFractionDummy XP 0.4 -> 0.5. This dummy value appears to be the shield fraction; the new value matches the 50% in the tooltip.",
+        "entries": [
+          "E70"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6453,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 1138,
+    "output_tokens_details": {
+      "thinking_tokens": 249
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 6453,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1138,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 6453,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 6453
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.037373,
+  "stopReason": "end_turn",
+  "requestId": "74c7f5c6-829f-4481-b424-5e0de2d327db",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

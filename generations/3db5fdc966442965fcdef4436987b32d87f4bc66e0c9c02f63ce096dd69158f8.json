@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "genKey": "3db5fdc966442965fcdef4436987b32d87f4bc66e0c9c02f63ce096dd69158f8",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "eb6c89456e14f295b0ac323852b659ff35413f83e94a81830c4c1b38aea6f5c4",
+  "output": {
+    "items": [
+      {
+        "subject": "Force of Will",
+        "kind": "gameplay",
+        "text": "Cooldown reduced from 9 to 8 seconds.",
+        "basis": "CAbilEffectTarget MedivhForceOfWill Cost Cooldown TimeUse 9 -> 8.",
+        "entries": [
+          "E42"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Portal",
+        "kind": "gameplay",
+        "text": "Cooldown increased from 16 to 20 seconds.",
+        "basis": "Cooldown TimeUse 16 -> 20 on MedivhPortal2 and MedivhPortalInstant.",
+        "entries": [
+          "E43",
+          "E44"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": "The tooltip lists a cooldown of 16 seconds, but the data now has 20 seconds."
+      },
+      {
+        "subject": "Dust of Appearance",
+        "kind": "gameplay",
+        "text": "Cooldown reduced from 45 to 40 seconds.",
+        "basis": "CAbilEffectInstant MedivhDustOfAppearance Cooldown TimeUse 45 -> 40.",
+        "entries": [
+          "E45"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dust of Appearance",
+        "kind": "unclear",
+        "text": "The sight range bonus (1.75) on the Dust of Appearance carry buff was removed. Whether the sight range increase is now granted elsewhere is not shown.",
+        "basis": "CBehaviorBuff MedivhDustOfAppearanceCarry: Modification SightBonus 1.75 removed. The buff is disabled while Medivh is in Raven Form. Other sources of the sight bonus are not visible here.",
+        "entries": [
+          "E46"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MedivhDustOfAppearanceCarry",
+            "mode": "references"
+          },
+          {
+            "id": "MedivhDustOfAppearanceCreatePersistent",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": "The tooltip says the talent greatly increases sight range for 5 seconds. If the removed bonus was the only source, the data no longer supports this."
+      },
+      {
+        "subject": "Portal Mastery",
+        "kind": "gameplay",
+        "text": "Portal now removes Raven Form unless Dust of Appearance is taken, where before the exception was Portal Mastery. Portal Mastery no longer keeps Medivh in Raven Form when he uses Portal, and Dust of Appearance does.",
+        "basis": "CEffectSet MedivhPortalRemoveRavenSet validator MedivhDoesNotHavePortalMasteryTalent replaced by new CValidatorPlayerTalent MedivhNotHasTransformRavenDustOfAppearanceTalent2 (Value MedivhDustOfAppearance). The validator's negation is not shown; this reading follows its name and the Dust of Appearance tooltip.",
+        "entries": [
+          "E49",
+          "E55"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MedivhDoesNotHavePortalMasteryTalent",
+            "mode": "entry"
+          },
+          {
+            "id": "MedivhNotHasTransformRavenDustOfAppearanceTalent",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Arcane Rift",
+        "kind": "gameplay",
+        "text": "Base damage increased from 170 to 185.",
+        "basis": "CEffectDamage MedivhArcaneRiftDamage Amount 170 -> 185.",
+        "entries": [
+          "E50"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Raven's Intellect",
+        "kind": "gameplay",
+        "text": "Raven Form's Mana and Health Regeneration bonus increased from 200% to 400%.",
+        "basis": "MedivhTransformRaven VitalRegenMultiplier[Energy] and [Life] modifications 2.0 -> 4.0. The old percentage is read as the old multiplier value 2.0 and the new tooltip's 400%.",
+        "entries": [
+          "E52"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Winds of Celerity",
+        "kind": "gameplay",
+        "text": "Now also reduces Raven Form's cast time by 0.25 seconds.",
+        "basis": "Added FlatModification on MedivhTransformRaven field CastIntroTime value -0.25.",
+        "entries": [
+          "E53"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dust of Disappearance",
+        "kind": "gameplay",
+        "text": "The hold-fire effect from Stealth now applies at the start of the 0.5-second Unrevealable period instead of when the Stealth proper begins.",
+        "basis": "MedivhDustofDisappearanceHoldFireApply moved from InitialEffect of MedivhDustofDisappearanceCloak to InitialEffect of MedivhDustOfDisappearanceUnrevealableCloak (Duration 0.5, FinalEffect applies the Cloak). The cloak's InitialEffect is now empty. The removal on the cloak's FinalEffect is unchanged.",
+        "entries": [
+          "E47",
+          "E48"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Medivh",
+        "kind": "internal",
+        "text": "Changed the talent choices in Medivh's AI talent builds.",
+        "basis": "TalentAIBuildsArray entries changed in CHero Medivh. Builds swap in Stable Portal, Temporal Flux and Arcane Charge in place of Winds of Celerity, Raven's Intellect and others.",
+        "entries": [
+          "E51"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Circle of Protection",
+        "kind": "cosmetic",
+        "text": "Added a targeting circle indicator for Force of Will when Circle of Protection is taken.",
+        "basis": "New CActorSplat MedivhForceOfWillCircleOfProtectionSplat shown while the Force of Will guide is active and the talent is held, plus its CModel (AOE cursor scaled 3x).",
+        "entries": [
+          "E54",
+          "E56"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 10278,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 3756,
+    "output_tokens_details": {
+      "thinking_tokens": 1640
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 10278,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 3756,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 10278,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 10278
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.078853,
+  "stopReason": "end_turn",
+  "requestId": "1bf54bca-e54d-4a5b-9037-d0ce1193ecb8",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

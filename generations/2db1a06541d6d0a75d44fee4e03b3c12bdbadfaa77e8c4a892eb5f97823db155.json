@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "genKey": "2db1a06541d6d0a75d44fee4e03b3c12bdbadfaa77e8c4a892eb5f97823db155",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "272b10533c58cc8a4f822075bab7dcd2e02939b2c74ac546f4f985c62e0ab21a",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "The Dark Heart no longer carries the Shadow Mark-specific unit trackers and instead uses the generic summoned-unit trackers that the Void Minions already use. Its once-per-second damage-link pulse now also creates a persistent effect (the generic summoned-unit spell-damage-dealt dummy) when it has damaged units tracked. When the damage link ends, the Unstable Core talent now creates a persistent effect where it used to create a unit. The data seen so far does not show whether Dark Heart behavior, such as pursuing Shadow Marked targets, or the Unstable Core flames change in play.",
+        "basis": "E172: XalatathDarkHeartRitual BehaviorArray XalatathShadowMarkUnitTracker/XalatathShadowMarkDummyUnitTracker -> StormSummonedUnitTargetTracker/StormSummonedUnitDamagedUnitTracker. E144: XalatathDarkHeartRitualDamageLinkBuff Initial/Periodic effect DamageLinkPeriodicSearch -> XalatathDarkHeartRitualTargetSearchSet (E217: damage link search + E219 CreatePersistentRevealDummy, validated by E235 HasDamagedUnitsTracked); FinalEffect XalatathUnstableCoreCreateUnit -> XalatathUnstableCoreCreatePersistent. StormSummonedUnitSpellDamageDealtPersistent only fires the StormSummonedUnitSpellDamageDealtDummy initial effect. XalatathShadowMarkUnitTracker remains used by the hero, Void Minion, enum XalatathShadowMarkUnitTrackerEnum (-> XalatathDarkHeartMoveToMarkedTarget) and validator XalatathDarkHeartIsNotChasingMarkedTarget (behavior count GT on that tracker), so how the Dark Heart now finds marked targets is not visible.",
+        "entries": [
+          "E144",
+          "E172",
+          "E217",
+          "E219",
+          "E235"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreatePersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartIsNotChasingMarkedTarget",
+            "mode": "references"
+          },
+          {
+            "id": "StormSummonedUnitSpellDamageDealtDummy",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 10718,
+    "cache_read_input_tokens": 1872,
+    "output_tokens": 2634,
+    "output_tokens_details": {
+      "thinking_tokens": 1750
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 10718,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 2634,
+        "cache_read_input_tokens": 1872,
+        "cache_creation_input_tokens": 10718,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 10718
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.069403,
+  "stopReason": "end_turn",
+  "requestId": "08a59251-16b9-41e9-a792-ec9d38b7621a",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

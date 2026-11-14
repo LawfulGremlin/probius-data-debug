@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "genKey": "de3966abd617e462f5df371e23cb45266d52e6a12494dcd7a2df7fac793a1c49",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "89d0fd2db0e445557ed6c8554c136e5cee52778980e2dfa2b2c9d9104c4a57d6",
+  "output": {
+    "items": [
+      {
+        "subject": "Harsh Moonlight",
+        "kind": "internal",
+        "text": "No gameplay change. The talent entry now names its icon and is linked to Sentinel's shot ability, which is data used for the talent's display. The stated Slow and damage reduction values are unchanged.",
+        "basis": "CTalent TyrandeHarshMoonlight went from an empty entry to having Face=TyrandeHarshMoonlight and Abil=TyrandeSentinelShot. No effect or value fields changed.",
+        "entries": [
+          "E102"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Moonlit Arrows",
+        "kind": "internal",
+        "text": "No gameplay change. The talent entry now names its icon and is linked to Light of Elune, which is data used for the talent's display. The extra 0.5-second cooldown reduction is unchanged.",
+        "basis": "CTalent TyrandeMoonlitArrows went from an empty entry to having Face=TyrandeMoonlitArrows and Abil=TyrandeLightofElune. No effect or value fields changed.",
+        "entries": [
+          "E103"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 4091,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 627,
+    "output_tokens_details": {
+      "thinking_tokens": 180
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 4091,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 627,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 4091,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4091
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.022815,
+  "stopReason": "end_turn",
+  "requestId": "4f173cdd-1ffa-46fa-96c8-d95cc7032858",
+  "createdAt": "2026-11-14T20:18:35Z"
+}

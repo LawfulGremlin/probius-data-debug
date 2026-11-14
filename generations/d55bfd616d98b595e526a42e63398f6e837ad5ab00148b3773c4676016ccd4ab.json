@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d55bfd616d98b595e526a42e63398f6e837ad5ab00148b3773c4676016ccd4ab",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "66727a9b7a8e074029bdcb5cb7ebe04b6e0536ff1c609eaeeba161f0839b8013",
+  "output": {
+    "items": [
+      {
+        "subject": "Gazlowe",
+        "kind": "gameplay",
+        "text": "Basic Attack damage increased from 100 to 105.",
+        "basis": "$GazloweHeroWeaponDamage 100 -> 105, used as Amount of CEffectDamage TinkerWeaponDamage.",
+        "entries": [
+          "E97"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Gazlowe",
+        "kind": "gameplay",
+        "text": "Health increased from 2275 to 2375.",
+        "basis": "$GazloweHeroHealth 2275 -> 2375, used as LifeStart and LifeMax of CUnit HeroTinker.",
+        "entries": [
+          "E98"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Gazlowe",
+        "kind": "gameplay",
+        "text": "Health Regeneration increased from 4.74 to 4.94 per second.",
+        "basis": "$GazloweHeroHealthRegen 4.74 -> 4.94, used as LifeRegenRate of CUnit HeroTinker.",
+        "entries": [
+          "E99"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Deth Lazor",
+        "kind": "gameplay",
+        "text": "Healing from damage dealt increased from 25% to 30%. Healing against enemy Heroes remains 75%.",
+        "basis": "$GazloweDethLazorLeechAmount 0.25 -> 0.3 (LeechFraction of DethLazorCharged1Damage). Hero modifier const = -(0.75/leech - 1) rescales so the hero total stays 0.75 (0.3 * (1 + (-(0.75/0.3 - 1)) ... evaluated as total 75% target); the hero figure rests on that expression's intent.",
+        "entries": [
+          "E100"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Bomb Toss",
+        "kind": "unclear",
+        "text": "Removed the talent's modification that raised Xplodium Charge's maximum charge count by 1 (and its charge display count). The talent no longer changes the ability's charge count through this data; whether the extra bombs are implemented elsewhere is not shown.",
+        "basis": "CTalent GazloweXplodiumChargeBombToss lost AbilityModificationArray: FlatModification on TinkerXplodiumBomb Cost.Charge.CountMax +1 and Cost.Charge.HideCount -1.",
+        "entries": [
+          "E101"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GazloweXplodiumChargeBombToss",
+            "mode": "references"
+          },
+          {
+            "id": "TinkerXplodiumBomb",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 5219,
+    "cache_read_input_tokens": 1768,
+    "output_tokens": 1525,
+    "output_tokens_details": {
+      "thinking_tokens": 561
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 5219,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 1525,
+        "cache_read_input_tokens": 1768,
+        "cache_creation_input_tokens": 5219,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5219
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "usd": 0.036307,
+  "stopReason": "end_turn",
+  "requestId": "0607da80-b116-44a3-81f5-2c64923ec223",
+  "createdAt": "2026-11-14T20:18:35Z"
+}
