@@ -1714,9 +1714,9 @@
     <DamageResponse ModifyLimit="38" SuppressFloatersCausedByBehavior="1" />
   </CBehaviorBuff>
   <CBehaviorBuff id="LucioSoundBarrierBossaNovaShield" parent="StormShield">
-    <MaxStackCount value="32" />
-    <Duration value="4" />
-    <DamageResponse ModifyLimit="43.5" SuppressFloatersCausedByBehavior="1">
+    <MaxStackCount value="$LucioSoundBarrierStackCountBossaNova" />
+    <Duration value="$LucioSoundBarrierDecayDurationBossaNova" />
+    <DamageResponse ModifyLimit="$LucioSoundBarrierShieldPerStackBossaNova" SuppressFloatersCausedByBehavior="1">
       <ModifyScoreArray index="0" Value="Healing" />
     </DamageResponse>
     <BehaviorCategories index="BuffTempMaxHealth" value="0" />
