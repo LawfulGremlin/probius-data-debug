@@ -109,7 +109,7 @@
     <Flags index="VisionTestCenterOnly" value="1" />
     <Inherits index="TeamColor" value="1" />
     <On Terms="Effect.MercLanerGoblinSapperRangedWarningCreatePersistent.Start" Send="Create" />
-    <On Terms="Effect.MercLanerGoblinSapperDamage.Start" Send="Destroy" />
+    <On Terms="Effect.MercLanerGoblinSapperRangedWarningCreatePersistent.Stop; FromEffectTreeDescendant" Send="Destroy" />
     <Filter index="All" value="1" />
     <VisibleTo index="Enemy" value="1" />
     <Model value="MercGoblinSapperAttackImpactWarning" />
