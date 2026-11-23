@@ -276,6 +276,23 @@
     <ApplicationRule value="Add" />
     <TokenId value="XalatathVoidAdeptTalentTokenCounter" />
   </CAccumulatorToken>
+  <CActorUnit default="1" id="XalatathVoidConvergencePortalBaseActor" parent="StormMinionStandard">
+    <On Terms="ActorCreation" Send="AnimPlay Stand Stand PlayForever -1.000000 -1.000000 1.000000 AsDuration" />
+    <On Terms="Signal.*.XalatathVoidConvergencePortalBirth" Send="AnimClear Spell 0.000000" />
+    <On Terms="Signal.*.XalatathVoidConvergencePortalBirth" Send="AnimPlay Birth Birth" />
+    <On Terms="Effect.XalatathVoidConvergenceRevealPersistent.Stop" Send="AnimBracketStart BSD Birth Stand Death ContentPlayOnce" />
+    <DeathArray index="Normal" SoundLink="Xalatath_VoidConvergencePortal_Death" />
+    <PlacementModel value="XalatathVoidConvergencePortalPlacement" />
+    <PlacementActorModel value="XalatathVoidConvergencePortalPlacement" />
+    <PlaceholderActorModel value="XalatathVoidConvergencePortalPlacement" />
+    <HeroIcon value="Assets\Textures\storm_temp_btn-building-.dds" />
+    <UnitFlags index="ShowBlobShadow" value="0" />
+    <UnitIcon value="Assets\Textures\storm_temp_btn-research-zerg-psidisruptor.dds" />
+    <GroupIcon>
+      <Image value="Assets\Textures\Storm_UI_InGame_TargetInfoPanel_Unit_Xalatath_VoidConvergencePortal.dds" />
+    </GroupIcon>
+    <MinimapIcon value="Assets\Textures\storm_ui_minimapicon_teleporter.dds" />
+  </CActorUnit>
   <CActorModel id="ConfirmationSyncGroundXalatath" parent="Confirmation">
     <On Terms="Confirmation.*.Start; Game Sync; !AbilCmd XalatathTargetingAttackClick; ValidateUnit XalatathIsCaster" Send="Create" />
     <On Terms="ActorCreation" Send="SetTintColor 0,255,0" />
