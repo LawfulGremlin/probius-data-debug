@@ -1168,7 +1168,7 @@
   </CBehaviorBuff>
   <CBehaviorBuff id="GreymaneDisengageEyesInTheDark" parent="StormTempCloak">
     <Duration value="3" />
-    <FinalEffect value="RemoveHoldFireBehavior" />
+    <FinalEffect value="GreymaneDisengageEyeInTheDarkRemoveSet" />
     <DamageResponse Chance="1" Handled="GreymaneDisengageEyesInTheDarkRemoveBehavior" Priority="97">
       <ValidatorArray value="SourceNotUnrevealable" />
     </DamageResponse>
