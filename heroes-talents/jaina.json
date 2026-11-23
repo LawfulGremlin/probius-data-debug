@@ -111,25 +111,47 @@
         "type": "trait"
       },
       {
-        "uid": "e89c84",
+        "uid": "fbd5a2",
         "name": "Improved Ice Block",
         "description": "Activate to place Jaina in Stasis and gain Invulnerability for 2.5 seconds. When this effect expires, nearby enemies are Chilled.",
         "hotkey": "1",
         "abilityId": "Jaina|11",
         "tooltipId": "JainaImprovedIceBlockHotbar",
-        "cooldown": 40,
         "icon": "storm_ui_icon_talent_iceblock.png",
+        "type": "activable"
+      }
+    ],
+    "JainaTraitFrostbite": [
+      {
+        "uid": "9d5c50",
+        "name": "Cancel Improved Ice Block",
+        "description": "Cancel Improved Ice Block, removing the Stasis and Invulnerability and Chilling nearby enemies.",
+        "hotkey": "2",
+        "abilityId": "Jaina|21",
+        "tooltipId": "JainaImprovedIceBlockCancel",
+        "icon": "hud_btn_bg_ability_cancel.png",
         "type": "activable"
       },
       {
-        "uid": "047fb4",
-        "name": "Ice Cold",
-        "description": "Activate to grant Jaina Protected and Unstoppable for 2.5 seconds. When this effect expires, nearby enemies are Chilled.",
-        "hotkey": "2",
-        "abilityId": "Jaina|21",
-        "tooltipId": "JainaIceColdHotbar",
-        "cooldown": 40,
-        "icon": "storm_ui_icon_talent_iceblock.png",
+        "uid": "592303",
+        "name": "Icy Veins",
+        "description": "Activate to make Jaina's Basic Abilities' cooldowns recharge 200% faster and reduce their Mana cost by 50% for 5 seconds.",
+        "hotkey": "3",
+        "abilityId": "Jaina|31",
+        "tooltipId": "JainaIcyVeinsHotbar",
+        "cooldown": 60,
+        "icon": "storm_ui_icon_jaina_icyveins.png",
+        "type": "activable"
+      },
+      {
+        "uid": "8e9ecd",
+        "name": "Ice Blink",
+        "description": "Activate to teleport a short distance and Chill all nearby enemies.",
+        "hotkey": "4",
+        "abilityId": "Jaina|41",
+        "tooltipId": "JainaFrigidTransmission",
+        "cooldown": 60,
+        "icon": "storm_ui_icon_talent_boltofthestorm.png",
         "type": "activable"
       }
     ]
