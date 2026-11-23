@@ -4495,6 +4495,15 @@
   <CTalent id="XalatathPummelingStep">
     <Face value="XalatathPummelingStep" />
     <Abil value="XalatathVoidStep" />
+    <AbilityModificationArray>
+      <Modifications>
+        <Type value="FlatModification" />
+        <Catalog value="Behavior" />
+        <Entry value="XalatathVoidStepChargeWeaponBehaviorBuff" />
+        <Field value="Modification.DamageDealtFraction[Basic]" />
+        <Value value="0.750000" />
+      </Modifications>
+    </AbilityModificationArray>
   </CTalent>
   <CTalent id="XalatathMarkedResilience">
     <Face value="XalatathMarkedResilience" />
