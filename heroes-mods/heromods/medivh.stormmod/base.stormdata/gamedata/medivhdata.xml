@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="us-ascii"?>
 <Catalog>
+  <const id="$MedivhPortalCooldown" value="20" />
+  <const id="$MedivhPortalManaCost" value="65" />
+  <const id="$MedivhRavenSightRadius" value="7" />
+  <const id="$MedivhDustOfAppearanceSightBonus" value="*($MedivhRavenSightRadius 0.25)" evaluateAsExpression="1" />
+  <const id="$MedivhPortalMasteryManaCostMultipler" value="1" />
+  <const id="$MedivhPortalMasteryManaCostIncrease" value="*($MedivhPortalManaCost $MedivhPortalMasteryManaCostMultipler)" evaluateAsExpression="1" />
+  <const id="$MedivhPortalMasteryTotalManaCost" value="+($MedivhPortalManaCost $MedivhPortalMasteryManaCostIncrease)" evaluateAsExpression="1" />
+  <const id="$MedivhStablePortalCooldownReductionValue" value="*($MedivhPortalCooldown 0.25)" evaluateAsExpression="1" />
   <CAbilEffectTarget id="MedivhPortalMastery">
     <Effect value="MedivhPortalMasterySwitch" />
     <Flags index="RequireTargetVision" value="0" />
