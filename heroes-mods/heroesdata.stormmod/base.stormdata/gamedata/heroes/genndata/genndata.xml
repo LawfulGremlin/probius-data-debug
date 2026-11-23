@@ -1744,7 +1744,9 @@
   </CEffectApplyBehavior>
   <CEffectModifyUnit id="GreymaneDarkflightMountModifyCooldown">
     <ValidatorArray value="Mounted" />
-    <Cost Abil="GreymaneDarkflight,Execute" CooldownOperation="Set" CooldownTimeUse="5" />
+    <Cost Abil="GreymaneDarkflight,Execute" CooldownOperation="Set">
+      <Fraction Cooldown="1" />
+    </Cost>
   </CEffectModifyUnit>
   <CEffectSet id="GreymaneGoForTheThroatKillSet">
     <EffectArray value="GreymaneGoForTheThroatModifyPersistent" />
