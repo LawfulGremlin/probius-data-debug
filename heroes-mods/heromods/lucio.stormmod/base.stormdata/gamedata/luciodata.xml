@@ -1700,9 +1700,9 @@
     </Modification>
   </CBehaviorBuff>
   <CBehaviorBuff id="LucioSoundBarrierShield" parent="StormShield">
-    <MaxStackCount value="48" />
-    <Duration value="6" />
-    <DamageResponse ModifyLimit="27" SuppressFloatersCausedByBehavior="1">
+    <MaxStackCount value="$LucioSoundBarrierStackCountBase" />
+    <Duration value="$LucioSoundBarrierDecayDuration" />
+    <DamageResponse ModifyLimit="$LucioSoundBarrierShieldPerStack" SuppressFloatersCausedByBehavior="1">
       <ModifyScoreArray index="0" Value="Healing" />
     </DamageResponse>
     <BehaviorCategories index="BuffTempMaxHealth" value="0" />
