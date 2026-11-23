@@ -1,6 +1,6 @@
 {
   "meta": {
-    "heroesVersion": "2.57.1.98674_ptr",
+    "heroesVersion": "2.57.1.98746",
     "hdpVersion": "5.0.4",
     "itemsType": "Data",
     "dataType": "HeroData",
@@ -21756,7 +21756,7 @@
             "buttonId": "GreymaneCursedBulletGilneanRouletteTalent",
             "abilityId": "GreymaneCursedBullet",
             "name": "Gilnean Roulette",
-            "shortText": "Cursed Bullet deals less damage, lower cooldown",
+            "shortText": "Reduces Cursed Bullet cooldown",
             "fullText": "Cursed Bullet's cooldown is reduced by <c val=\"bfd4fd\">24</c> seconds.",
             "abilityType": "Heroic",
             "isQuest": false,
@@ -31551,7 +31551,7 @@
             "energyText": "<s val=\"bfd4fd\">Mana: 100</s>",
             "cooldownText": "Cooldown: 80 seconds",
             "shortText": "Shield nearby allies",
-            "fullText": "After <c val=\"bfd4fd\">1</c> second, Lúcio and nearby allied Heroes gain a <c val=\"bfd4fd\">1488</c><c val=\"a7a7a7\">~~0.04~~</c> point Shield that rapidly decays over <c val=\"bfd4fd\">6</c> seconds.",
+            "fullText": "After <c val=\"bfd4fd\">1</c> second, Lúcio and nearby allied Heroes gain a <c val=\"bfd4fd\">0</c><c val=\"#ColorGray\">~~NaN~~</c> point Shield that rapidly decays over <c val=\"bfd4fd\">6</c> seconds.",
             "abilityType": "Heroic"
           },
           {
@@ -31815,7 +31815,7 @@
             "energyText": "<s val=\"bfd4fd\">Mana: 100</s>",
             "cooldownText": "Cooldown: 80 seconds",
             "shortText": "Shield nearby allies",
-            "fullText": "After <c val=\"bfd4fd\">1</c> second, Lúcio and nearby allied Heroes gain a <c val=\"bfd4fd\">1488</c><c val=\"a7a7a7\">~~0.04~~</c> point Shield that rapidly decays over <c val=\"bfd4fd\">6</c> seconds.",
+            "fullText": "After <c val=\"bfd4fd\">1</c> second, Lúcio and nearby allied Heroes gain a <c val=\"bfd4fd\">0</c><c val=\"#ColorGray\">~~NaN~~</c> point Shield that rapidly decays over <c val=\"bfd4fd\">6</c> seconds.",
             "abilityType": "Heroic",
             "isQuest": false,
             "upgradesAbilityType": false,
@@ -35514,7 +35514,7 @@
             "buttonId": "MedivhPortal",
             "name": "Portal",
             "energyText": "<s val=\"bfd4fd\">Mana: 65</s>",
-            "cooldownText": "Cooldown: 16 seconds",
+            "cooldownText": "Cooldown: 20 seconds",
             "shortText": "Create a portal that allies can pass through",
             "fullText": "Create a set of portals between Medivh and the target location, allowing allies to teleport between both. The portals last <c val=\"bfd4fd\">6</c> seconds.",
             "abilityType": "E"
@@ -35615,7 +35615,7 @@
               "buttonId": "MedivhPortal",
               "name": "Portal",
               "energyText": "<s val=\"bfd4fd\">Mana: 65</s>",
-              "cooldownText": "Cooldown: 16 seconds",
+              "cooldownText": "Cooldown: 20 seconds",
               "shortText": "Create a portal that allies can pass through",
               "fullText": "Create a set of portals between Medivh and the target location, allowing allies to teleport between both. The portals last <c val=\"bfd4fd\">6</c> seconds.",
               "abilityType": "E"
@@ -35638,8 +35638,8 @@
               "buttonId": "MedivhPortalPortalMastery",
               "name": "Portal",
               "toggleCooldown": 0.125,
-              "energyText": "<s val=\"bfd4fd\">Mana: 65</s>",
-              "cooldownText": "Cooldown: 16 seconds",
+              "energyText": "<s val=\"bfd4fd\">Mana: 130</s>",
+              "cooldownText": "Cooldown: 20 seconds",
               "shortText": "Create a portal that allies can pass through",
               "fullText": "Create a Portal entrance or exit at the targeted location. <n/><n/><c val=\"ffff80\">Activate Medivh's Trait to cancel an unlinked Portal</c>.",
               "abilityType": "Active"
@@ -35655,7 +35655,7 @@
               "name": "Dust of Appearance",
               "cooldownText": "Cooldown: 40 seconds",
               "shortText": "Activate to reveal nearby Heroes",
-              "fullText": "Activate to greatly increase sight range for <c val=\"bfd4fd\">5</c> seconds and reveal enemy Heroes in the area for <c val=\"bfd4fd\">8</c> seconds. Does not cancel Raven Form.<n/><n/><c val=\"00ff90\">Passive:</c> Portal no longer forces Medivh to leave Raven form.",
+              "fullText": "Activate to greatly increase sight range for <c val=\"bfd4fd\">5</c> seconds and reveal enemy Heroes in the area for <c val=\"bfd4fd\">8</c> seconds. Does not cancel Raven Form.<n/><n/><c val=\"00ff90\">Passive:</c> Increase Medivh's sight range while in Raven Form by <c val=\"bfd4fd\">25%</c>.",
               "abilityType": "Active"
             }
           ]
@@ -35751,10 +35751,10 @@
             "abilityId": "MedivhPortalMastery",
             "name": "Portal Mastery",
             "toggleCooldown": 0.125,
-            "energyText": "<s val=\"bfd4fd\">Mana: 65</s>",
+            "energyText": "<s val=\"bfd4fd\">Mana: 130</s>",
             "cooldownText": "Cooldown: 20 seconds",
             "shortText": "Place both Portal locations",
-            "fullText": "Medivh can manually place both Portal locations. <n/><n/><c val=\"ffff80\">Activate Medivh's Trait to cancel an unlinked Portal</c>.",
+            "fullText": "<c val=\"ff1100\">+100%</c> Portal Mana Cost<n/>Medivh can manually place both Portal locations.<n/><n/><c val=\"ffff80\">Activate Medivh's Trait to cancel an unlinked Portal</c>.",
             "abilityType": "Active",
             "isQuest": false,
             "upgradesAbilityType": false,
@@ -35792,7 +35792,7 @@
             "abilityId": "MedivhPortalInstant",
             "name": "Raven Familiar",
             "shortText": "Using a Portal grants a Raven Familiar",
-            "fullText": "A Raven Familiar joins allies each time they use a Portal. The Raven will dive at the ally's next Basic Attack against a Hero within <c val=\"bfd4fd\">5</c> seconds, dealing <c val=\"bfd4fd\">114</c><c val=\"a7a7a7\">~~0.04~~</c> damage and Slowing them by <c val=\"bfd4fd\">20%</c> for <c val=\"bfd4fd\">2.5</c> seconds.",
+            "fullText": "A Raven Familiar joins allies each time they use a Portal. The Raven will dive at the ally's next Basic Attack against a Hero within <c val=\"bfd4fd\">5</c> seconds, dealing <c val=\"bfd4fd\">98</c><c val=\"a7a7a7\">~~0.04~~</c> damage and Slowing them by <c val=\"bfd4fd\">15%</c> for <c val=\"bfd4fd\">2.5</c> seconds.",
             "abilityType": "E",
             "isQuest": false,
             "upgradesAbilityType": true,
@@ -35811,7 +35811,7 @@
             "name": "Dust of Appearance",
             "cooldownText": "Cooldown: 40 seconds",
             "shortText": "Activate to reveal nearby Heroes",
-            "fullText": "Activate to greatly increase sight range for <c val=\"bfd4fd\">5</c> seconds and reveal enemy Heroes in the area for <c val=\"bfd4fd\">8</c> seconds. Does not cancel Raven Form.<n/><n/><c val=\"00ff90\">Passive:</c> Portal no longer forces Medivh to leave Raven form.",
+            "fullText": "Activate to greatly increase sight range for <c val=\"bfd4fd\">5</c> seconds and reveal enemy Heroes in the area for <c val=\"bfd4fd\">8</c> seconds. Does not cancel Raven Form.<n/><n/><c val=\"00ff90\">Passive:</c> Increase Medivh's sight range while in Raven Form by <c val=\"bfd4fd\">25%</c>.",
             "abilityType": "Active",
             "isQuest": false,
             "upgradesAbilityType": false,
@@ -36175,7 +36175,7 @@
                 "buttonId": "MedivhPortal",
                 "name": "Portal",
                 "energyText": "<s val=\"bfd4fd\">Mana: 65</s>",
-                "cooldownText": "Cooldown: 16 seconds",
+                "cooldownText": "Cooldown: 20 seconds",
                 "shortText": "Create a portal that allies can pass through",
                 "fullText": "Create a set of portals between Medivh and the target location, allowing allies to teleport between both. The portals last <c val=\"bfd4fd\">6</c> seconds.",
                 "abilityType": "E"
@@ -36436,7 +36436,7 @@
             "energyText": "<s val=\"bfd4fd\">Mana: 50</s>",
             "cooldownText": "Cooldown: 60 seconds",
             "shortText": "Trap enemies inside of a path blocking wall",
-            "fullText": "<c val=\"bfd4fd\">Vector Targeting</c><n/>After a <c val=\"bfd4fd\">0.69</c> second delay, create an impassable wall that traps enemy Heroes hit for <c val=\"bfd4fd\">2.5</c> seconds. When the wall expires, trapped Heroes are Slowed by <c val=\"bfd4fd\">75%</c>, decaying over <c val=\"bfd4fd\">3</c> seconds.",
+            "fullText": "<c val=\"bfd4fd\">Vector Targeting</c><n/>After a <c val=\"bfd4fd\">0.6875</c> second delay, create an impassable wall that traps enemy Heroes hit for <c val=\"bfd4fd\">2.5</c> seconds. When the wall expires, trapped Heroes are Slowed by <c val=\"bfd4fd\">75%</c>, decaying over <c val=\"bfd4fd\">3</c> seconds.",
             "abilityType": "Heroic"
           }
         ],
@@ -36741,7 +36741,7 @@
             "energyText": "<s val=\"bfd4fd\">Mana: 50</s>",
             "cooldownText": "Cooldown: 60 seconds",
             "shortText": "Trap enemies inside of a path blocking wall",
-            "fullText": "<c val=\"bfd4fd\">Vector Targeting</c><n/>After a <c val=\"bfd4fd\">0.69</c> second delay, create an impassable wall that traps enemy Heroes hit for <c val=\"bfd4fd\">2.5</c> seconds. When the wall expires, trapped Heroes are Slowed by <c val=\"bfd4fd\">75%</c>, decaying over <c val=\"bfd4fd\">3</c> seconds.",
+            "fullText": "<c val=\"bfd4fd\">Vector Targeting</c><n/>After a <c val=\"bfd4fd\">0.6875</c> second delay, create an impassable wall that traps enemy Heroes hit for <c val=\"bfd4fd\">2.5</c> seconds. When the wall expires, trapped Heroes are Slowed by <c val=\"bfd4fd\">75%</c>, decaying over <c val=\"bfd4fd\">3</c> seconds.",
             "abilityType": "Heroic",
             "isQuest": false,
             "upgradesAbilityType": false,
@@ -37008,6 +37008,7 @@
         }
       ],
       "skinIds": [
+        "MephistoMoophisto",
         "MephistoStarWraith",
         "MephistoToys19"
       ],
@@ -49741,7 +49742,7 @@
             "abilityId": "ThrallChainLightning",
             "name": "Echo of the Elements",
             "shortText": "<c val=\"e4b800\">Quest:</c> Killing enemies grant chain lightning charges, forks",
-            "fullText": "<img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Quest:</c> Kill Minions or Heroes within <c val=\"bfd4fd\">2</c> seconds of hitting them with Chain Lightning. Upon dying, lose <c val=\"bfd4fd\">8</c> stacks. Gained rewards cannot be lost.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Reward:</c> After killing <c val=\"bfd4fd\">20</c> enemies, reduce the Mana cost of Chain Lightning from <c val=\"bfd4fd\">40</c> to <c val=\"bfd4fd\">20</c>.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Reward:</c> After killing <c val=\"bfd4fd\">50</c> enemies, Chain Lightning gains an extra charge.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Mythic Reward:</c> After killing <c val=\"bfd4fd\">125</c> enemies, Chain Lightning can now strike the same target multiple times, and also strikes <c val=\"bfd4fd\">1</c> additional target per bounce.",
+            "fullText": "<img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Quest:</c> Kill Minions or Heroes within <c val=\"bfd4fd\">2</c> seconds of hitting them with Chain Lightning. Upon dying, lose <c val=\"bfd4fd\">5</c> stacks. Gained rewards cannot be lost.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Reward:</c> After killing <c val=\"bfd4fd\">20</c> enemies, reduce the Mana cost of Chain Lightning from <c val=\"bfd4fd\">40</c> to <c val=\"bfd4fd\">20</c>.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Reward:</c> After killing <c val=\"bfd4fd\">50</c> enemies, Chain Lightning gains an extra charge.<n/><n/><img path=\"@UI/StormTalentInTextQuestIcon\" alignment=\"uppermiddle\" color=\"B48E4C\" width=\"20\" height=\"22\"/><c val=\"e4b800\">Mythic Reward:</c> After killing <c val=\"bfd4fd\">125</c> enemies, Chain Lightning can now strike the same target multiple times, and also strikes <c val=\"bfd4fd\">1</c> additional target per bounce.",
             "abilityType": "Q",
             "isQuest": true,
             "upgradesAbilityType": false,
@@ -58064,7 +58065,7 @@
             "buttonId": "XalatathPummelingStep",
             "abilityId": "XalatathVoidStep",
             "name": "Relentless Whispers",
-            "shortText": "While Void Step is active, increase Void Orb rate of fire",
+            "shortText": "While Void Step is active, increase Basic Attack damage",
             "fullText": "Increases the Basic Attack damage bonus per teleport by <c val=\"bfd4fd\">75%</c>.",
             "abilityType": "E",
             "isQuest": false,
