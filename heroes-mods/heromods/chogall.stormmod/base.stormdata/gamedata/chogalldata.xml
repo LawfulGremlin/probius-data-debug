@@ -33,13 +33,19 @@
     <ShowProgressArray index="Cast" value="1" />
     <CmdButtonArray index="Execute" DefaultButtonFace="ChoSurgingFist" />
   </CAbilEffectInstant>
-  <CAbilEffectInstant id="ChoSurgingFistTrigger">
+  <CAbilEffectTarget id="ChoSurgingFistTrigger">
     <Effect value="ChoSurgingFistTriggerDummyEffect" />
     <UninterruptibleArray index="Cast" value="1" />
-    <CmdButtonArray index="Execute" DefaultButtonFace="ChoSurgingFistTriggerButton" Requirements="ChoSurgingFistFakeCastBehaviorActive" />
+    <CmdButtonArray index="Execute" DefaultButtonFace="ChoSurgingFistTriggerButton" Requirements="ChoSurgingFistFakeCastBehaviorActive">
+      <Flags index="Continuous" value="1" />
+    </CmdButtonArray>
     <Flags index="RequireTargetVision" value="0" />
+    <Flags index="TransientPreferred" value="1" />
+    <Range value="500" />
+    <SharedFlags index="ForceQuickCast" value="1" />
+    <Arc value="360" />
     <ParentAbil value="ChoSurgingFistCast" />
-  </CAbilEffectInstant>
+  </CAbilEffectTarget>
   <CAbilEffectTarget id="ChoSurgingFistExecute">
     <Activity value="Abil/ChoSurgingFist/Activity" />
     <PrepEffect value="DismountDecloakCasterSet" />
