@@ -86,6 +86,7 @@
     <Model value="Invisible" />
   </CActorMissile>
   <CActorAction id="MercLanerGoblinSapperAttack" parent="RangedHeroAttackPoint" effectImpact="MercLanerGoblinSapperDamage" effectLaunch="MercLanerGoblinSapperWeaponLaunchMissile">
+    <On Terms="Effect.MercLanerGoblinSapperWeaponLaunchMissileOffset.Start; At Caster" Send="Create" />
     <LaunchAssets Model="" Sound="Merc_Sapper_Attack_Ranged_Launch" />
     <ImpactMap index="None" Model="MercGoblinSapperAttackImpact" Sound="Merc_Sapper_Attack_Ranged_Impact" />
   </CActorAction>
