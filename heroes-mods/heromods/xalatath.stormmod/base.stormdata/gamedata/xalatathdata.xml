@@ -4521,7 +4521,30 @@
   </CTalent>
   <CTalent id="XalatathOrbitalEruption">
     <Face value="XalatathOrbitalEruption" />
-    <Abil value="XalatathVoidEruption" />
+    <Abil value="XalatathVoidEruptionV2" />
+    <AbilityModificationArray>
+      <Modifications>
+        <Type value="FlatModification" />
+        <Catalog value="Effect" />
+        <Entry value="XalatathVoidEruptionV2LaunchMissile" />
+        <Field value="ImpactLocation.ProjectionDistanceScale" />
+        <Value value="-3.500000" />
+      </Modifications>
+      <Modifications>
+        <Type value="FlatModification" />
+        <Catalog value="Actor" />
+        <Entry value="XalatathVoidEruptionV2Guide" />
+        <Field value="Height" />
+        <Value value="-3.500000" />
+      </Modifications>
+      <Modifications>
+        <Type value="FlatModification" />
+        <Catalog value="Actor" />
+        <Entry value="XalatathVoidEruptionV2ActiveGuide" />
+        <Field value="Height" />
+        <Value value="-3.500000" />
+      </Modifications>
+    </AbilityModificationArray>
   </CTalent>
   <CTalent id="XalatathRiftInvasion">
     <Face value="XalatathRiftInvasion" />
