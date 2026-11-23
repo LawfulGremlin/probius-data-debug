@@ -3548,35 +3548,37 @@
   <CEffectSet id="XalatathVoidVolleyNonHeroChargeCompleteSet">
     <EffectArray value="XalatathVoidVolleyChargeIncrementTokenCount" />
     <EffectArray value="XalatathVoidVolleyRemoveNonHeroChargeMarker" />
+  </CEffectSet>
+  <CEffectSet id="XalatathVoidVolleyChargeApplyStackSet">
+    <ValidatorArray value="CasterNotBlindedAndTargetNotEvading" />
     <EffectArray value="XalatathVoidVolleyChargeDurationControllerApplyBehavior" />
+    <EffectArray value="XalatathVoidVolleyChargeIncrementGainSwitch" />
     <EffectArray value="XalatathVoidVolleyChargePrimedApplyBehavior" />
   </CEffectSet>
+  <CEffectSwitch id="XalatathVoidVolleyChargeIncrementGainSwitch">
+    <CaseArray Validator="TargetIsHero" Effect="XalatathVoidVolleyChargeIncrementTokenCount" />
+    <CaseDefault value="XalatathVoidVolleyNonHeroChargeSwitch" />
+  </CEffectSwitch>
   <CEffectSwitch id="XalatathVoidVolleyNonHeroChargeSwitch">
     <CaseArray Validator="XalatathHasVoidVolleyNonHeroChargeMarker" Effect="XalatathVoidVolleyNonHeroChargeCompleteSet" />
     <CaseDefault value="XalatathVoidVolleyApplyNonHeroChargeMarker" />
   </CEffectSwitch>
-  <CEffectSet id="XalatathWeaponMissilesHeroImpactSet">
-    <EffectArray value="XalatathWeaponMissilesImpactSet" />
-    <EffectArray value="XalatathVoidVolleyChargeIncrementTokenCount" />
-    <EffectArray value="XalatathVoidVolleyChargeDurationControllerApplyBehavior" />
-    <EffectArray value="XalatathVoidVolleyChargePrimedApplyBehavior" />
-  </CEffectSet>
-  <CEffectSet id="XalatathWeaponMissilesNonHeroImpactSet">
-    <EffectArray value="XalatathWeaponMissilesImpactSet" />
-    <EffectArray value="XalatathVoidVolleyNonHeroChargeSwitch" />
-  </CEffectSet>
-  <CEffectSwitch id="XalatathWeaponMissilesImpactSwitch">
-    <CaseArray Validator="TargetIsHero" Effect="XalatathWeaponMissilesHeroImpactSet" />
-    <CaseDefault value="XalatathWeaponMissilesNonHeroImpactSet" />
-  </CEffectSwitch>
+  <CEffectModifyUnit id="XalatathWeaponImpactDummy" />
   <CEffectSet id="XalatathWeaponMissilesImpactSet">
-    <EffectArray value="XalatathMarkedResilienceImpactSet" />
+    <EffectArray value="XalatathWeaponImpactDummy" />
     <EffectArray value="UniversalWeaponImpact" />
+    <EffectArray value="XalatathWeaponPreImpactSet" />
     <EffectArray value="XalatathHeroWeaponDamage" />
+    <EffectArray value="XalatathWeaponPostImpactSet" />
     <EffectArray value="XalatathWeaponMissileSuicide" />
     <EffectArray value="XalatathHeroWeaponApplyShootingTargetBehavior" />
     <EffectArray value="UniversalWeaponPostImpactSet" />
   </CEffectSet>
+  <CEffectSet id="XalatathWeaponPreImpactSet">
+    <EffectArray value="XalatathMarkedResilienceImpactSet" />
+    <EffectArray value="XalatathVoidVolleyChargeApplyStackSet" />
+  </CEffectSet>
+  <CEffectSet id="XalatathWeaponPostImpactSet" />
   <CEffectSet id="XalatathMarkedResilienceImpactSet">
     <ValidatorArray value="TargetIsHero" />
     <ValidatorArray value="ValidatorTargetHasShadowMark" />
