@@ -3097,46 +3097,47 @@
     <ValidatorArray value="XalatathHasXalatathPullOfTheDarkHeartTalent" />
     <Behavior value="XalatathDarkHeartTargetLinkedSlow" />
   </CEffectApplyBehavior>
-  <CEffectSet id="XalatathDarkHeartRitualTimedLifeInitialSet">
-    <EffectArray value="XalatathDarkHeartRitualSelfRevealDelayPersistent" />
-  </CEffectSet>
+  <CEffectAddTrackedUnit id="XalatathDarkHeartRitualDamagedUnitTrackedAdd" parent="StormSummonedUnitDamagedUnitTrackerAdd">
+    <TrackerUnit Effect="XalatathDarkHeartRitualApplyDamageLinkBuff" Value="Target" />
+  </CEffectAddTrackedUnit>
+  <CEffectCreatePersistent id="XalatathDarkHeartRitualCreatePersistentRevealDummy" parent="StormSummonedUnitSpellDamageDealtPersistent">
+    <ValidatorArray value="XalatathDarkHeartRitualHasDamagedUnitsTracked" />
+    <WhichLocation Effect="XalatathDarkHeartRitualApplyDamageLinkBuff" Value="TargetUnit" />
+  </CEffectCreatePersistent>
   <CEffectSet id="XalatathDarkHeartRitualDetonateSet">
-    <EffectArray value="XalatathUnstableCoreCreateUnit" />
+    <ValidatorArray value="TargetNotDead" />
+    <ValidatorArray value="XalatathDarkHeartRitualTargetDoesNotHaveSuicideDelay" />
     <EffectArray value="XalatathDarkHeartRitualDetonateSearchArea" />
-    <TargetLocationType value="UnitOrPoint" />
+    <EffectArray value="XalatathVoidAdeptTalentModifyToken" />
+    <EffectArray value="XalatathDarkHeartApplySuicideDelay" />
   </CEffectSet>
-  <CEffectCreateUnit id="XalatathUnstableCoreCreateUnit">
+  <CEffectApplyBehavior id="XalatathDarkHeartApplySuicideDelay">
+    <Behavior value="XalatathDarkHeartDetonateMissileSuicideDelay" />
+  </CEffectApplyBehavior>
+  <CEffectCreatePersistent id="XalatathUnstableCoreCreatePersistent">
     <ValidatorArray value="XalatathHasXalatathUnstableCoreTalent" />
     <WhichLocation Value="SourcePoint" />
-    <SpawnUnit value="XalatathUnstableCoreFireUnit" />
-    <SpawnRange value="0" />
-    <SpawnEffect value="XalatathUnstableCoreApplyTimedLife" />
-  </CEffectCreateUnit>
-  <CEffectApplyBehavior id="XalatathUnstableCoreApplyTimedLife">
-    <Behavior value="XalatathUnstableCoreFireTimedLife" />
-  </CEffectApplyBehavior>
-  <CEffectEnumArea id="XalatathUnstableCoreFireSearchArea">
+    <PeriodCount value="6" />
+    <PeriodicEffectArray value="XalatathUnstableCoreSearchArea" />
+    <PeriodicPeriodArray value="1" />
+    <ExpireDelay value="0.25" />
+  </CEffectCreatePersistent>
+  <CEffectEnumArea id="XalatathUnstableCoreSearchArea">
     <SearchFilters value="-;Player,Ally,Neutral,ImmuneToAOE,Missile,Item,Stasis,Dead,Hidden,Invulnerable" />
-    <AreaArray Effect="XalatathUnstableCoreFireSearchSet">
+    <AreaArray Effect="XalatathUnstableCoreImpactSet">
       <Radius value="$XalatathDarkHeartRitualDetonationRange" />
     </AreaArray>
-    <RevealerParams Duration="0.75" ShapeExpansion="0.5">
+    <RevealerParams Duration="1" ShapeExpansion="0.5">
       <RevealFlags index="Unfog" value="1" />
     </RevealerParams>
-    <SearchFlags index="DoActorSearch" value="1" />
   </CEffectEnumArea>
-  <CEffectSet id="XalatathUnstableCoreFireSearchSet">
-    <EffectArray value="XalatathUnstableCoreFireDamage" />
-    <EffectArray value="XalatathUnstableCoreApplyDOTDamageBehavior" />
+  <CEffectSet id="XalatathUnstableCoreImpactSet">
+    <EffectArray value="XalatathUnstableCoreDamage" />
   </CEffectSet>
-  <CEffectDamage id="XalatathUnstableCoreFireDamage" parent="StormSpell">
-    <Amount value="$XalatathUnstableCoreFireDOTDamage" />
-    <CollationId value="VoidFireDamage" />
+  <CEffectDamage id="XalatathUnstableCoreDamage" parent="StormSpell">
+    <Amount value="$XalatathUnstableCoreDamage" />
     <Visibility value="Hidden" />
   </CEffectDamage>
-  <CEffectApplyBehavior id="XalatathUnstableCoreApplyDOTDamageBehavior">
-    <Behavior value="XalatathUnstableCoreDOTDamage" />
-  </CEffectApplyBehavior>
   <CEffectSet id="XalatathDarkHeartRitualDetonateOnMarkedSet">
     <ValidatorArray value="XalatathShadowMarkTargetHasDebuff" />
     <EffectArray value="XalatathDarkHeartRitualDetonationDamage" />
