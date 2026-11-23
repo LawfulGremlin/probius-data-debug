@@ -1198,7 +1198,7 @@
   </CBehaviorBuff>
   <CBehaviorBuff id="GenjiCyberAgilityPathfinderCloak" parent="StormTempCloak">
     <Duration value="4" />
-    <FinalEffect value="RemoveHoldFireBehavior" />
+    <FinalEffect value="GenjiCyberAgilityPathfinderCloakRemoveSet" />
     <DamageResponse Chance="1" Handled="GenjiCyberAgilityPathfinderRemoveCloakBehavior" Priority="97">
       <ValidatorArray value="SourceNotUnrevealable" />
     </DamageResponse>
