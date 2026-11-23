@@ -2205,6 +2205,7 @@
   </CEffectApplyBehavior>
   <CEffectDamage id="AnubarakBurrowChargeDamage" parent="StormSpell">
     <Amount value="91" />
+    <MultiplicativeModifierArray index="Underking" Validator="AnubarakHasAnubarakMasteryUnderkingBurrowCharge" Modifier="1" />
   </CEffectDamage>
   <CEffectApplyBehavior id="AnubarakBurrowChargeApplyBehavior">
     <WhichUnit Value="Caster" />
