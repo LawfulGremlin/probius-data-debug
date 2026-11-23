@@ -1006,18 +1006,35 @@
     <AttributeFactor index="Merc" value="1" />
     <AttributeFactor index="Summoned" value="1" />
   </CEffectDamage>
+  <CEffectSwitch id="MercLanerGoblinSapperWeaponLaunchMissileSwitch">
+    <CaseArray Validator="MercSapperWeaponMinimumDistanceCast" Effect="MercLanerGoblinSapperWeaponLaunchMissileOffset" />
+    <CaseDefault value="MercLanerGoblinSapperWeaponLaunchMissile" />
+  </CEffectSwitch>
   <CEffectLaunchMissile id="MercLanerGoblinSapperWeaponLaunchMissile">
     <ImpactLocation Value="TargetPoint" />
+    <LaunchEffect value="MercLanerGoblinSapperRangedWarningCreatePersistent" />
     <ImpactEffect value="MercLanerGoblinSapperDamage" />
     <AmmoUnit value="MercLanerGoblinSapperAttackMissile" />
     <SharedFlags index="ValidateWeapon" value="0" />
     <Movers Link="MercGoblinSapperMissileClose" IfRangeLTE="3" />
     <Movers Link="MercGoblinSapperMissile" IfRangeLTE="500" />
   </CEffectLaunchMissile>
+  <CEffectLaunchMissile id="MercLanerGoblinSapperWeaponLaunchMissileOffset" parent="MercLanerGoblinSapperWeaponLaunchMissile">
+    <LaunchOffset Y="0.5" />
+  </CEffectLaunchMissile>
   <CEffectCreatePersistent id="MercLanerGoblinSapperRangedWarningCreatePersistent">
-    <ExpireDelay value="1.25" />
+    <WhichLocation Effect="MercLanerGoblinSapperWeaponLaunchSet" />
+    <Flags index="PersistUntilDestroyed" value="1" />
+    <PeriodicPeriodArray value="0.0625" />
+    <PeriodicValidator value="SourceNotDead" />
+    <ExpireDelay value="1.125" />
   </CEffectCreatePersistent>
+  <CEffectSwitch id="MercDefenderGoblinSapperWeaponLaunchMissileSwitch">
+    <CaseArray Validator="MercSapperWeaponMinimumDistanceCast" Effect="MercDefenderGoblinSapperWeaponLaunchMissileOffset" />
+    <CaseDefault value="MercDefenderGoblinSapperWeaponLaunchMissile" />
+  </CEffectSwitch>
   <CEffectLaunchMissile id="MercDefenderGoblinSapperWeaponLaunchMissile">
+    <LaunchEffect value="MercDefenderGoblinSapperRangedWarningCreatePersistent" />
     <ImpactEffect value="MercDefenderGoblinSapperDamage" />
     <AmmoUnit value="MercDefenderGoblinSapperAttackMissile" />
     <ImpactLocation Value="TargetPoint" />
