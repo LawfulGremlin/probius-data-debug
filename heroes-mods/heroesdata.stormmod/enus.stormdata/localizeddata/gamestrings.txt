@@ -1679,7 +1679,6 @@ Bundle/Name/MobsterOrpheaSkinPack=Baby-Face Orphea Bundle
 Bundle/Name/MobsterRaccoonBundle=Raccoon Bundle
 Bundle/Name/MobsterSgtHammerSkinPack=Big Shot Sgt. Hammer Bundle
 Bundle/Name/MobsterWhitemaneSkinPack=Showstopper Whitemane Bundle
-Bundle/Name/MoophistoLaunchBundle=Our Sacred Cow Moophisto Bundle
 Bundle/Name/MultiverseBundle=Multiverse Bundle
 Bundle/Name/MurkyGruntyBundle=Grunty Murky Bundle
 Bundle/Name/MysticKingdomsArthasBundle=Mystic Kingdoms Arthas Bundle
@@ -4269,7 +4268,7 @@ Button/SimpleDisplayText/GraveGolemBindingRoots=Damage and root enemies in an ar
 Button/SimpleDisplayText/GraveGolemMegaStun=Damage and stun enemies in a large area
 Button/SimpleDisplayText/GreymaneAlphaKillerTalent=Increases Worgen Basic Attacks against Heroes
 Button/SimpleDisplayText/GreymaneCursedBullet=Remove a portion of enemy's current Health
-Button/SimpleDisplayText/GreymaneCursedBulletGilneanRouletteTalent=Reduces Cursed Bullet cooldown
+Button/SimpleDisplayText/GreymaneCursedBulletGilneanRouletteTalent=Cursed Bullet deals less damage, lower cooldown
 Button/SimpleDisplayText/GreymaneDarkflight=Leap at an enemy and shapeshift into a Worgen
 Button/SimpleDisplayText/GreymaneDarkflightCyclicalNatureTalent=Hitting a Hero with Gilnean Cocktail reduces Darkflight's cooldown
 Button/SimpleDisplayText/GreymaneDarkflightRunningWildTalent=Improve Darkflight and Disengage range, cooldown
@@ -6461,7 +6460,7 @@ Button/Tooltip/MuradinSecondWindStoneformTalent=Activate to heal Muradin for <c 
 Button/Tooltip/MuradinSecondWindThirdWindTalent=Increases Health Restoration rate to <c val="#TooltipNumbers"><d ref="Effect,MuradinSecondWindImprovedCreateHealer,RechargeVitalRate"/></c> per second, and raises Health threshold to <c val="#TooltipNumbers"><d ref="100*Validator,MuradinSecondWindImprovedLifeValidator,Value"/>%</c> Health for improved <c val="#TooltipNumbers"><d ref="Effect,MuradinSecondWindImprovedCriticalCreateHealer,RechargeVitalRate"/></c> per second Restoration.
 Button/Tooltip/MuradinStormBoltIt'sHammerTime=
 Button/Tooltip/MuradinStormBoltItsHammerTimeToken=<c val="#TooltipQuest">Quest: <c val="#TooltipNumbers" validator="MuradinHasLT25ItsHammerTimeTokens"><d ref="$BehaviorStackCount:MuradinItsHammerTimeTokenCounter$"/>/<d ref="Behavior,MuradinItsHammerTimeTokenCounter,Max"/></c></c> Heroes hit with Storm Bolt
-Button/Tooltip/MuradinStormbolt=Throw a hammer, dealing <c val="#TooltipNumbers"><d ref="Effect,StormBoltDamage,Amount"/></c> damage to the first enemy hit and Stunning them for <c val="#TooltipNumbers"><d ref="Behavior,MuradinStormboltStun,Duration" player="0" precision="2"/></c> seconds<n/><n/><img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/><c val="#TooltipQuest">Quest:</c> Basic Attack Heroes affected by Stuns, Slows, or Roots. Slowed or Rooted enemies grant <c val="#TooltipNumbers"><d ref="Effect,MuradinStormBoltPerfectStormModifyQuestToken,Value"/></c> stack. Stunned enemies provide <c val="#TooltipNumbers"><d ref="Effect,MuradinStormBoltPerfectStormModifyQuestTokenStunned,Value"/></c> stacks.  If the Hero dies within <c val="#TooltipNumbers"><d ref="Behavior,MuradinStormBoltPerfectStormKillBonusBehavior,Duration"/></c> seconds, gain <c val="#TooltipNumbers"><d ref="Effect,StormBoltPerfectStormModifyQuestTokenHeroDeath,Value"/></c> stacks.<n/><n/><img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/><c val="#TooltipQuest">Reward:</c> Upon hitting <c val="#TooltipNumbers"><d ref="Behavior,MuradinStormboltPerfectStormQuestToken,ConditionalEvents[0].CompareValue"/></c> targets, Storm Bolt pierces to hit an additional target, and Muradin's Basic Attacks reduce the cooldown of Storm Bolt by <c val="#TooltipNumbers"><d ref="-Effect,MuradinHeroWeaponItsHammerTimeStormBoltModifyCooldown,Cost[0].CooldownTimeUse" precision="2"/></c> seconds and restore <c val="#TooltipNumbers"><d ref="Effect,MuradinStormBoltQuestCompleteCreateManaHealer,RechargeVitalRate"/></c> Mana.<n/></n><img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/><c val="#TooltipQuest">Mythic Reward:</c> Upon hitting <c val="#TooltipNumbers"><d ref="Behavior,MuradinStormboltPerfectStormQuestToken,Max"/></c> targets, Storm Bolt's range is increased by <c val="#TooltipNumbers"><d ref="(Effect,MuradinStormBoltPiercingQuestComplete,CatalogModifications[3].Value-1)*100" player="0"/>%</c>, width increased by <c val="#TooltipNumbers"><d ref="100*(Effect,StormBoltMissileScan,AreaArray[0].RectangleWidth/Effect,MuradinStormBoltPiercingQuestComplete,CatalogModifications[2].Value)" player="0"/>%</c>, and now pierces all targets.
+Button/Tooltip/MuradinStormbolt=Throw a hammer, dealing <c val="#TooltipNumbers"><d ref="Effect,StormBoltDamage,Amount"/></c> damage to the first enemy hit and Stunning them for <c val="#TooltipNumbers"><d ref="Behavior,MuradinStormboltStun,Duration" player="0" precision="2"/></c> seconds<n/><n/><img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/><c val="#TooltipQuest">Quest:</c> Basic Attack Heroes affected by Stuns, Slows, or Roots. Slowed or Rooted enemies grant <c val="#TooltipNumbers"><d ref="Effect,MuradinStormBoltPerfectStormModifyQuestToken,Value"/></c> stack. Stunned enemies provide <c val="#TooltipNumbers"><d ref="Effect,MuradinStormBoltPerfectStormModifyQuestTokenStunned,Value"/></c> stacks.  If the Hero dies within <c val="#TooltipNumbers"><d ref="Behavior,MuradinStormBoltPerfectStormKillBonusBehavior,Duration"/></c> seconds, gain <c val="#TooltipNumbers"><d ref="Effect,StormBoltPerfectStormModifyQuestTokenHeroDeath,Value"/></c> stacks.<n/><n/><img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/><c val="#TooltipQuest">Reward:</c> Upon hitting <c val="#TooltipNumbers"><d ref="Behavior,MuradinStormboltPerfectStormQuestToken,ConditionalEvents[0].CompareValue"/></c> targets, Storm Bolt pierces to hit an additional target, and Muradin's Basic Attacks reduce the cooldown of Storm Bolt by <c val="#TooltipNumbers"><d ref="-Effect,MuradinHeroWeaponItsHammerTimeStormBoltModifyCooldown,Cost[0].CooldownTimeUse" precision="2"/></c> seconds and restore <c val="#TooltipNumbers"><d ref="Effect,MuradinStormBoltQuestCompleteCreateManaHealer,RechargeVitalRate"/></c> Mana.<n/></n><<img path="@UI/StormTalentInTextQuestIcon" alignment="uppermiddle" color="B48E4C" width="20" height="22"/><c val="#TooltipQuest">Mythic Reward:</c> Upon hitting <c val="#TooltipNumbers"><d ref="Behavior,MuradinStormboltPerfectStormQuestToken,Max"/></c> targets, Storm Bolt's range is increased by <c val="#TooltipNumbers"><d ref="(Effect,MuradinStormBoltPiercingQuestComplete,CatalogModifications[3].Value-1)*100" player="0"/>%</c>, width increased by <c val="#TooltipNumbers"><d ref="100*(Effect,StormBoltMissileScan,AreaArray[0].RectangleWidth/Effect,MuradinStormBoltPiercingQuestComplete,CatalogModifications[2].Value)" player="0"/>%</c>, and now pierces all targets.
 Button/Tooltip/MuradinStormboltPerfectStormQuestToken=<c val="#TooltipQuest">Stacks:</c> <c val="#TooltipNumbers"><d ref="$BehaviorStackCount:MuradinStormboltPerfectStormQuestToken$"/>/<d ref="Behavior,MuradinStormboltPerfectStormQuestToken,Max"/></c>
 Button/Tooltip/MuradinStormboltPerfectStormTalent=Storm Bolt's cooldown is reset and <c val="#TooltipNumbers">25</c> Mana is refunded if an enemy dies within <c val="#TooltipNumbers"><d ref="Behavior,MuradinStormBoltPerfectStormKillBonusBehavior,Duration"/></c> seconds of being hit by it. This effect has an <c val="#TooltipNumbers"><d ref="Behavior,PerfectStormResetCooldown,Duration" precision="1"/></c> second cooldown.
 Button/Tooltip/MuradinStormboltPiercingBoltTalent=Penetrates through the first target hit, hitting <c val="#TooltipNumbers">1</c> additional target.
@@ -18620,7 +18619,6 @@ Reward/Description/TeamLeagueGoldSilver=Congratulations! By reaching Silver in T
 Reward/Description/TerranFrontlineCollectorsPortrait=Congratulations on reaching Hero level 15 with Nova, Sgt. Hammer and Lt. Morales.
 Reward/Description/Tespa2015Portrait=Awarded for participating in the 2015 Heroes of the Dorm Fantasy Bracket or attending the event.
 Reward/Description/TespaMembershipPortrait=Awarded to official Tespa members.
-Reward/Description/TheGoldSink=Where does this mysterious sink lead to?
 Reward/Description/ThrallBasic=You have unlocked Thrall's hero portrait for use in your profile.
 Reward/Description/ThrallEpic=You have unlocked the Thrall master portrait.
 Reward/Description/ThrallToon20Var4=Enjoy your Fix It Gear Head Thrall Skin!
@@ -18874,7 +18872,6 @@ Reward/DescriptionUnearned/TassadarBasic=Unlock Tassadar's hero portrait for use
 Reward/DescriptionUnearned/TassadarEpic=Unlock the Tassadar master portrait.
 Reward/DescriptionUnearned/TempleArenaPortrait=Thank you for participating in the Temple Arena Weekly Brawl
 Reward/DescriptionUnearned/TespaMembershipPortrait=Awarded to official Tespa members.
-Reward/DescriptionUnearned/TheGoldSink=Where does this mysterious sink lead to?
 Reward/DescriptionUnearned/ThrallBasic=Unlock Thrall's hero portrait for use in your profile.
 Reward/DescriptionUnearned/ThrallEpic=Unlock the Thrall master portrait.
 Reward/DescriptionUnearned/TracerUnlocked=Thank you for your purchase of Overwatch™: Origins Edition. The hero, Tracer, has been unlocked and is ready for active deployment!
@@ -20429,7 +20426,6 @@ Reward/Name/TerranFrontlineCollectorsPortrait=Terran Front-line Collector's Port
 Reward/Name/TerranStockingWinterVeilPortrait=Marine Stocking Portrait
 Reward/Name/Tespa2015Portrait=Heroes of the Dorm 2015 Portrait
 Reward/Name/ThaddiusPortrait=Thaddius Portrait
-Reward/Name/TheGoldSink=The Gold Sink
 Reward/Name/TheOnePortrait=TheOne 2017 Portrait
 Reward/Name/Thrall=Thrall
 Reward/Name/ThrallBasic=Thrall Portrait

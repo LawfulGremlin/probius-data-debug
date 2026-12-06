@@ -17,17 +17,6 @@
   <const id="$LucioWallrideSlipBonusMovespeedModifier" value="0.2" />
   <const id="$LucioWallrideSlipBonusMovespeed" value="*($HeroBaseMovementSpeed $LucioWallrideSlipBonusMovespeedModifier)" evaluateAsExpression="1" />
   <const id="$LucioPartyMixSecondsForCompletion" value="480" />
-  <const id="$LucioSoundBarrierCooldown" value="80" />
-  <const id="$LucioSoundBarrierManaCost" value="100" />
-  <const id="$LucioSoundBarrierTotalShields" value="1488" />
-  <const id="$LucioSoundBarrierDecayDuration" value="6" />
-  <const id="$LucioSoundBarrierDecayDurationBossaNova" value="4" />
-  <const id="$LucioSoundBarrierDecayPeriod" value="0.125" />
-  <const id="$LucioSoundBarrierStackCountBase" value="floor(/($LucioSoundBarrierDecayDuration $LucioSoundBarrierDecayPeriod))" evaluateAsExpression="1" />
-  <const id="$LucioSoundBarrierStackCountBossaNova" value="floor(/($LucioSoundBarrierDecayDurationBossaNova $LucioSoundBarrierDecayPeriod))" evaluateAsExpression="1" />
-  <const id="$LucioSoundBarrierStackCountBossaNovaDifference" value="-($LucioSoundBarrierStackCountBase $LucioSoundBarrierStackCountBossaNova)" evaluateAsExpression="1" />
-  <const id="$LucioSoundBarrierShieldPerStack" value="/($LucioSoundBarrierTotalShields $LucioSoundBarrierStackCountBase)" evaluateAsExpression="1" />
-  <const id="$LucioSoundBarrierShieldPerStackBossaNova" value="/($LucioSoundBarrierTotalShields $LucioSoundBarrierStackCountBossaNova)" evaluateAsExpression="1" />
   <CAbilEffectInstant id="LucioBackInTheMix">
     <Effect value="LucioBackInTheMixDummyCastSet" />
     <Flags index="ValidateButtonState" value="0" />
@@ -117,7 +106,7 @@
     <PrepEffect value="DismountDecloakCasterSet" />
     <Effect value="LucioSoundBarrierDelayApplyBehavior" />
     <Cost>
-      <Vital index="Energy" value="$LucioSoundBarrierManaCost" />
+      <Vital index="Energy" value="100" />
       <Cooldown TimeUse="0.0625" />
     </Cost>
     <UninterruptibleArray index="Cast" value="1" />
@@ -1711,9 +1700,9 @@
     </Modification>
   </CBehaviorBuff>
   <CBehaviorBuff id="LucioSoundBarrierShield" parent="StormShield">
-    <MaxStackCount value="$LucioSoundBarrierStackCountBase" />
-    <Duration value="$LucioSoundBarrierDecayDuration" />
-    <DamageResponse ModifyLimit="$LucioSoundBarrierShieldPerStack" SuppressFloatersCausedByBehavior="1">
+    <MaxStackCount value="48" />
+    <Duration value="6" />
+    <DamageResponse ModifyLimit="31" SuppressFloatersCausedByBehavior="1">
       <ModifyScoreArray index="0" Value="Healing" />
     </DamageResponse>
     <BehaviorCategories index="BuffTempMaxHealth" value="0" />
@@ -1725,9 +1714,9 @@
     <DamageResponse ModifyLimit="38" SuppressFloatersCausedByBehavior="1" />
   </CBehaviorBuff>
   <CBehaviorBuff id="LucioSoundBarrierBossaNovaShield" parent="StormShield">
-    <MaxStackCount value="$LucioSoundBarrierStackCountBossaNova" />
-    <Duration value="$LucioSoundBarrierDecayDurationBossaNova" />
-    <DamageResponse ModifyLimit="$LucioSoundBarrierShieldPerStackBossaNova" SuppressFloatersCausedByBehavior="1">
+    <MaxStackCount value="32" />
+    <Duration value="4" />
+    <DamageResponse ModifyLimit="43.5" SuppressFloatersCausedByBehavior="1">
       <ModifyScoreArray index="0" Value="Healing" />
     </DamageResponse>
     <BehaviorCategories index="BuffTempMaxHealth" value="0" />
@@ -2985,10 +2974,10 @@
   <CEffectCreatePersistent id="LucioSoundBarrierShieldStackPersistent">
     <WhichLocation Value="TargetUnit" />
     <InitialEffect value="LucioSoundBarrierShieldApplySwitch" />
-    <PeriodCount value="$LucioSoundBarrierStackCountBase" />
+    <PeriodCount value="48" />
     <PeriodicValidator value="LucioTargetHasSoundBarrierShieldOrBossaNovaShieldCombine" />
     <PeriodicEffectArray value="LucioSoundBarrierShieldRemoveSwitch" />
-    <PeriodicPeriodArray value="$LucioSoundBarrierDecayPeriod" />
+    <PeriodicPeriodArray value="0.125" />
     <TimeScaleSource Value="Target" />
   </CEffectCreatePersistent>
   <CEffectDestroyPersistent id="LucioSoundBarrierShieldPersistentDestroy">
@@ -3006,11 +2995,11 @@
   </CEffectSwitch>
   <CEffectApplyBehavior id="LucioSoundBarrierShieldApply">
     <Behavior value="LucioSoundBarrierShield" />
-    <Count value="$LucioSoundBarrierStackCountBase" />
+    <Count value="48" />
   </CEffectApplyBehavior>
   <CEffectApplyBehavior id="LucioSoundBarrierBossaNovaShieldApply">
     <Behavior value="LucioSoundBarrierBossaNovaShield" />
-    <Count value="$LucioSoundBarrierStackCountBossaNova" />
+    <Count value="32" />
   </CEffectApplyBehavior>
   <CEffectSwitch id="LucioSoundBarrierShieldRemoveSwitch">
     <CaseArray Validator="LucioTargetHasSoundBarrierBossaNovaShield" Effect="LucioSoundBarrierBossaNovaShieldRemove" />
@@ -3036,7 +3025,7 @@
   </CEffectSet>
   <CEffectModifyUnit id="LucioSoundBarrierCastCompleteModifyUnit">
     <ImpactUnit Value="Caster" />
-    <Cost Abil="LucioSoundBarrier,Execute" CooldownOperation="Add" CooldownTimeUse="$LucioSoundBarrierCooldown">
+    <Cost Abil="LucioSoundBarrier,Execute" CooldownOperation="Add" CooldownTimeUse="80">
       <Player Value="Caster" />
     </Cost>
   </CEffectModifyUnit>
@@ -3044,7 +3033,7 @@
     <ImpactUnit Value="Caster" />
     <Cost Abil="LucioSoundBarrier,Execute" CooldownOperation="Add" CooldownTimeUse="10" />
     <VitalArray index="Energy">
-      <Change value="$LucioSoundBarrierManaCost" />
+      <Change value="100" />
     </VitalArray>
   </CEffectModifyUnit>
   <CEffectApplyBehavior id="LucioSoundBarrierDelayApplyBehavior">
@@ -4198,7 +4187,7 @@
         <Entry value="LucioSoundBarrierShieldStackPersistent" />
         <Field value="PeriodCount" />
         <FieldIsInteger value="1" />
-        <Value value="-$LucioSoundBarrierStackCountBossaNovaDifference" />
+        <Value value="-16.000000" />
       </Modifications>
       <Modifications>
         <Type value="FlatModification" />
