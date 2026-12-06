@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "genKey": "72d625bf7eb879c0b1435fe1bd5536a9c626e9942ccf6bbdaca7d0efc2518b2e",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "eb6b028f1c2600cffeb9552f5857e552b5432ff4b59a44b7f01047446a95eb24",
+  "output": {
+    "verdict": "conflict",
+    "explanation": "The changed entry MedivhPortalRavenFamiliarImpactDamage goes from Amount 114 to 98. The bullet says 121 to 98. The new value matches, but the old value does not. The only referrers are the impact effect set and the default CHero level-scaling block. Any per-level scaling would multiply the old and new values by the same factor. It could not turn 114 into 121 while leaving 98 unchanged, since 121/114 is about 1.061. Nothing in the data supplies 121 as the old value, so the data says 114 and the bullet's old value is wrong.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 1656,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 641,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 675,
+    "output_tokens_details": {
+      "thinking_tokens": 462
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.010126,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chkt6muXmkzssSj84MBVa",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

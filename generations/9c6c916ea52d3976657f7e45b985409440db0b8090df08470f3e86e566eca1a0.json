@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "genKey": "9c6c916ea52d3976657f7e45b985409440db0b8090df08470f3e86e566eca1a0",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "f33efb0f5c743d27371e4685dc65975cf3bf09760897b1618493bcd49694b2f8",
+  "output": {
+    "items": [
+      {
+        "subject": "Surging Fist",
+        "kind": "gameplay",
+        "text": "The second activation of Surging Fist that launches the dash now targets a point, and the dash is aimed at the location of the click or command instead of at a continuously tracked mouse position. The command can be held (continuous) and quick-cast.",
+        "basis": "E18: ChoSurgingFistTrigger changed from CAbilEffectInstant to CAbilEffectTarget, adding Range 500, Arc 360, Continuous on the Execute button, TransientPreferred and ForceQuickCast. Galaxy: the SurgingFistMouseTracker mouse-moved trigger is removed. SurgingFistExecuteChargetomouse now uses EventMouseClickedPos, or EventPlayerEffectUsedPoint when the trigger was not a left click, instead of the stored mouse position.",
+        "entries": [
+          "E18"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Surging Fist",
+        "kind": "gameplay",
+        "text": "After Surging Fist, Cho's inner collision radius is now reset to 0.9375 instead of 1.",
+        "basis": "E16: ChoSurgingFistResetUnitRadius sets Unit,HeroCho,InnerRadius to $ChoUnitInnerRadius (0.9375), previously a literal 1. Radius is unchanged at 1.1875 ($ChoUnitRadius). 0.9375 equals the HeroCho base InnerRadius.",
+        "entries": [
+          "E16",
+          "E20"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Cho",
+        "kind": "internal",
+        "text": "Cho's collision radius values are now stored as shared constants, with no change in values.",
+        "basis": "E17: HeroCho Radius and InnerRadius changed from literals 1.1875 and 0.9375 to $ChoUnitRadius (1.1875) and $ChoUnitInnerRadius (0.9375), the same values. E19 and E20 add the constants.",
+        "entries": [
+          "E17",
+          "E19",
+          "E20"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7860,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1309,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 584
+    }
+  },
+  "usd": 0.028974,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksTg3H82RjeJPk1VxUC",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "036730acf2b0d405f3f5e7e6a075c3cf8174dc7bd1993db0f4bdef80c24772c7",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "4b56d01dc3c3238225b3713c31bdb0c83fe60a6ca065ae788346b92357e8a7b4",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloud Serpent",
+        "kind": "unclear",
+        "text": "The cast missiles that carry Cloud Serpent to the targeted ally (the version visible to the caster's team and the one hidden from the other team) now have the teleport validation flag turned off. The data does not show the effect on gameplay.",
+        "basis": "E51 CloudSerpentCastMissileLaunchInvisibletoOtherTeam and E52 LiLiCloudSerpentCastMissileLaunch each gain SharedFlags[ValidateTeleport]=0. The meaning of this flag for the missile and its impact set is not visible in the given lines.",
+        "entries": [
+          "E51",
+          "E52"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "LiLiCloudSerpentCastMissileImpactSet",
+            "mode": "entry"
+          },
+          {
+            "id": "LiLiCloudSerpentCastMissileLaunch",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3559,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 593,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 270
+    }
+  },
+  "usd": 0.013212,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksUoq7cGpK13tkzEhhi",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

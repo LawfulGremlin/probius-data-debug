@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "genKey": "933de880c707d9950ebbc44e8030c30c262fdbc784790fe0722586c43c8b54fa",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "923aa3a43e560e8c8858331bf0d54e19fdbd1318811541e99bba77b0ea342293",
+  "output": {
+    "items": [
+      {
+        "subject": "Dust of Disappearance",
+        "kind": "gameplay",
+        "text": "The stealthed ally's automatic-attack suppression (hold fire, which stops the unit from auto-attacking) now starts as soon as the 0.5-second Unrevealable phase begins, instead of 0.5 seconds later when the stealth itself begins.",
+        "basis": "InitialEffect MedivhDustofDisappearanceHoldFireApply moved from MedivhDustofDisappearanceCloak (now empty) to MedivhDustOfDisappearanceUnrevealableCloak (Duration 0.5). The effect applies the behavior MedivhDustofDisappearanceHoldFire, which sets StateFlags Passive=1 and has RemoveValidatorArray NotInCombatCombine. The removal effect MedivhDustofDisappearanceHoldFireRemove is still the FinalEffect of the 40s cloak. I read the Passive flag as suppressing auto-attacks; that rests on engine semantics, and the exact effect of NotInCombatCombine is not shown.",
+        "entries": [
+          "E89",
+          "E90"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4458,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 930,
+    "output_tokens_details": {
+      "thinking_tokens": 524
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.018391,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkshFW3E6TnL2hAPKrva",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

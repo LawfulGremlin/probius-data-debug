@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "genKey": "88f9d0dd613bfa72ac42ca8da96665539455a7be5aadaf2556861376c42be357",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "182d2dcffe893a747648493776310c1788035f4bc998f8d33e52a7c5e5493679",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "Void Eruption has been rebuilt as a new version of the ability, and Xal'atath's hero data, the Heroic talent, Harbinger's Consumption and the Cancel button now use it. The old version of the ability is still in the data and still has 80 Mana, a 75 second cooldown and 500 range, matching the current tooltip. The new version checks for enemies in the orb's path every 0.0625 seconds, and each target is then marked so it is not hit again for a set time. That time is a constant that is not shown here, while the tooltip says contact damage is dealt every 0.25 seconds. Enemies hit are Blinded for 1 second. The explosion damages enemies when the orb reaches the end of its path. Contact and explosion damage can crit only at maximum charge. No changed damage, Blind duration, range, speed or cooldown can be confirmed from the given data.",
+        "basis": "Hero HeroAbilArray, CUnit AbilArray, CTalent XalatathHeroicAbilityVoidEruption and the Cancel ability now reference XalatathVoidEruptionV2. The old CAbilEffectTarget XalatathVoidEruption is unchanged: Energy 80, Cooldown TimeUse 75, Range 500, interrupt cooldown 10, Cancel cooldown 1.5. The old button still holds the Harbinger's Consumption tooltip appender. The V2 hit marker is Marker Duration=$XalatathVoidEruptionV2FlightDamageCooldown, value not shown. FlightDamageController Period=0.0625. BlindDebuff and NonHeroesBuff Duration=1. Crit validators require token count >= $XalatathVoidEruptionV2TokenMaxCount and $XalatathVoidEruptionV2ExplosionTokenMaxCount. The V2 ability entry itself and the old effect values are not shown, so a changed number cannot be confirmed.",
+        "entries": [
+          "E520",
+          "E521",
+          "E529",
+          "E532",
+          "E533",
+          "E543",
+          "E544",
+          "E545",
+          "E546",
+          "E548",
+          "E566",
+          "E567",
+          "E568",
+          "E569",
+          "E570",
+          "E572",
+          "E573",
+          "E574",
+          "E575",
+          "E576",
+          "E577",
+          "E578",
+          "E579",
+          "E580",
+          "E581",
+          "E585",
+          "E586",
+          "E588",
+          "E589",
+          "E590",
+          "E591",
+          "E592",
+          "E593",
+          "E599",
+          "E600",
+          "E601",
+          "E604",
+          "E605",
+          "E606",
+          "E607",
+          "E628",
+          "E629",
+          "E640",
+          "E642",
+          "E643",
+          "E644",
+          "E645",
+          "E646"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionFlightDamageController",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruptionFlightSearchArea",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 22304,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1907,
+    "output_tokens_details": {
+      "thinking_tokens": 997
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.063853,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksnqzqyPmjzZDWpRiKi",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e437fc93a6a6f74cf9e8de8e73a7033059ab5eb090327e1e13b0716c17dd9831",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "c5e72f92ff78448dd2ac05a575e7602d48a11e6e3f1d28a81be738ea78aecd5c",
+  "output": {
+    "items": [
+      {
+        "subject": "Spirit Shield",
+        "kind": "gameplay",
+        "text": "Spell Armor granted by Spirit Shield reduced from 70 to 50.",
+        "basis": "ArmorMitigationTable[Ability] 70 -> 50 in all six armor sets (Hero, Merc, Monster, Summon, Structure, Minion) on ThrallSpiritShieldPrimed and ThrallSpiritShieldActive.",
+        "entries": [
+          "E218",
+          "E219"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "gameplay",
+        "text": "Dying now removes 5 Quest stacks, but progress never drops below a milestone already reached (20 or 50 kills). Nothing is lost at 0 stacks, exactly at a milestone, or after the Mythic Reward is complete.",
+        "basis": "ThrallHeroDeathSet now runs ThrallEchooftheElementsDeathReductionSwitch. It requires the talent and a stack count that is not 0, exactly 20, exactly 50, or >=125. Case 1: stacks >20 and <=25 (20+5) set the count to 20. Case 2: stacks >50 and <=55 (50+5) set it to 50. Default: count -5 (StackLossOnDeath=5).",
+        "entries": [
+          "E221",
+          "E227",
+          "E228",
+          "E229",
+          "E230",
+          "E231",
+          "E232",
+          "E233",
+          "E234",
+          "E235",
+          "E236",
+          "E237",
+          "E238",
+          "E239",
+          "E240",
+          "E241",
+          "E242",
+          "E243"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "cosmetic",
+        "text": "The Quest's displayed target count changed from 100 to 125 kills, matching the Mythic Reward threshold.",
+        "basis": "CTalent QuestData TargetCount 100 -> $ThrallEchooftheElementsMilestoneMaxStacks (125). The token counter Max was already 125, so completion is unchanged. The target count appears to affect only quest progress display.",
+        "entries": [
+          "E222"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "internal",
+        "text": "Quest milestone values (20, 50, 125) moved into named constants with no change in value.",
+        "basis": "The token counter conditional events (GE 20, GE 50), Max 125 and the HasEchooftheElementsFinalComplete validator (125) now reference the new constants Milestone1Stacks=20, Milestone2Stacks=50 and MilestoneMaxStacks=125.",
+        "entries": [
+          "E220",
+          "E223",
+          "E224",
+          "E225",
+          "E226"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 12986,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1870,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 955
+    }
+  },
+  "usd": 0.044836,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksX9PevJ5Wao6Ernywx",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

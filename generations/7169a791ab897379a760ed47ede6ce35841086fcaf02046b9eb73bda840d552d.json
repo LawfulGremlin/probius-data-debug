@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7169a791ab897379a760ed47ede6ce35841086fcaf02046b9eb73bda840d552d",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "f712d608aabf2c689f340298c66d3abc733b5aa2a4fdaa3bc414583ae2be7b7d",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Adept",
+        "kind": "gameplay",
+        "text": "Reworked how Void Adept's quest progress is credited. A Dark Heart detonation that hits an enemy Hero afflicted by Shadow Mark now flags the Dark Heart, and quest progress is granted when the Dark Heart carries that flag. Before, the progress effect checked the damaged target directly. The quest requirement (detonating the Dark Heart on a Shadow Marked Hero) is unchanged. How progress counts when several marked Heroes are hit by one detonation may differ.",
+        "basis": "E2 adds XalatathVoidAdeptApplyMarkerToDarkHeartSource as the first effect of XalatathDarkHeartRitualDetonationImpactSet. E5 applies behavior XalatathVoidAdeptMarkedHeroHitMarker (E4) to the Dark Heart (WhichUnit = effect XalatathDarkHeartRitualDetonateSet) when the target has the Shadow Mark debuff and is a Hero. E3: XalatathVoidAdeptTalentModifyToken drops validators XalatathShadowMarkTargetHasDebuff and TargetIsHero and now requires XalatathDarkHeartRitualHasMarkedHeroHitMarker (E6, marker count >= 1).",
+        "entries": [
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5320,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1024,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 524
+    }
+  },
+  "usd": 0.021044,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkswegCzY6KTyw6aTjqS",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

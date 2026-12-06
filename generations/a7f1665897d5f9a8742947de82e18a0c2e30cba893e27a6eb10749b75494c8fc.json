@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a7f1665897d5f9a8742947de82e18a0c2e30cba893e27a6eb10749b75494c8fc",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "c9a7ce39b3be930e6a5a2b1c83bd342b9fe084bd25ec6a62613da1ce26d44bfa",
+  "output": {
+    "items": [
+      {
+        "subject": "Sound Barrier",
+        "kind": "gameplay",
+        "text": "The Shield granted by Sound Barrier is increased from 1296 to 1488. With Bossa Nova, the Shield is increased from 1392 to 1488, so both versions now provide the same amount.",
+        "basis": "The total is the stack count times the per-stack ModifyLimit. Base: 48 stacks, old ModifyLimit 27 (48*27=1296); new $LucioSoundBarrierShieldPerStack = 1488/48 = 31 (48*31=1488). Bossa Nova: 32 stacks, old ModifyLimit 43.5 (32*43.5=1392); new $LucioSoundBarrierShieldPerStackBossaNova = 1488/32 = 46.5. $LucioSoundBarrierTotalShields = 1488. This assumes each stack absorbs up to its ModifyLimit.",
+        "entries": [
+          "E57",
+          "E58",
+          "E71",
+          "E78",
+          "E79"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Sound Barrier",
+        "kind": "internal",
+        "text": "Sound Barrier's mana cost, cooldown, decay duration and stack counts are now driven by shared constants. The values are unchanged: 100 mana, 80 second cooldown, 6 second decay (4 seconds with Bossa Nova), 48 stacks (32 with Bossa Nova).",
+        "basis": "Literals replaced by constants with the same values: $LucioSoundBarrierManaCost=100, $LucioSoundBarrierCooldown=80, DecayDuration=6, DecayDurationBossaNova=4, DecayPeriod=0.125, StackCountBase=floor(6/0.125)=48, StackCountBossaNova=floor(4/0.125)=32, difference 48-32=16, which matches the old -16 on the Bossa Nova PeriodCount modification.",
+        "entries": [
+          "E53",
+          "E63",
+          "E64",
+          "E65",
+          "E66",
+          "E67",
+          "E68",
+          "E69",
+          "E70",
+          "E72",
+          "E73",
+          "E74",
+          "E75",
+          "E76",
+          "E77"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Soundwave",
+        "kind": "gameplay",
+        "text": "Soundwave's knockback speed is very slightly reduced, from 10.7 to 10.6992. The Subwoofer knockback speed goes from 16.55 to 16.5468.",
+        "basis": "LucioSoundwaveKnockback MoveSpeedMinimum/Maximum 10.7 -> 10.6992; LucioSoundwaveKnockbackSubwoofer 16.55 -> 16.5468. The differences are tiny, so the effect is likely a rounding adjustment.",
+        "entries": [
+          "E54",
+          "E55"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Summer Anthem",
+        "kind": "gameplay",
+        "text": "The Unkillable duration is increased from 1.5 to 2.5 seconds.",
+        "basis": "LucioSummerAnthemUnkillableBehavior Duration 1.5 -> 2.5.",
+        "entries": [
+          "E56"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Slip",
+        "kind": "gameplay",
+        "text": "The Movement Speed and Armor bonus now lasts 2 seconds, up from 1 second.",
+        "basis": "LucioWallRideSlip Duration 1 -> 2.",
+        "entries": [
+          "E59"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Heavy Casters",
+        "kind": "unclear",
+        "text": "The effect that removes Push Off's scan persistent no longer specifies the caster's position as its location. What this does in play is not shown by the given lines.",
+        "basis": "CEffectDestroyPersistent LucioPushOffHeavyCastersDestroySearchPersistent: removed <WhichLocation Value=\"CasterUnit\" />. Radius 1.25 and Count 1 are unchanged. The default location is not known.",
+        "entries": [
+          "E60"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "LucioPushOffHeavyCastersDestroySearchPersistent",
+            "mode": "references"
+          },
+          {
+            "id": "LucioPushOffScanPersistent",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Crossfade",
+        "kind": "internal",
+        "text": "The order of the entries in Crossfade's area search filter was rearranged (Hidden moved to the end). The filters themselves are unchanged.",
+        "basis": "LucioCrossfadeSearchArea SearchFilters: same flags, 'Hidden' moved from after Missile to the end of the exclusion list.",
+        "entries": [
+          "E61"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Party Mix",
+        "kind": "gameplay",
+        "text": "The quest reward now increases Crossfade's radius by 30% instead of 20%.",
+        "basis": "On quest completion, the radius additions on LucioCrossfadeSearchArea and the range actors go from 1.4 to 2.1, and the armor search radius from 1.4 to 2.1. With the base radius of 7 that is +20% (1.4) -> +30% (2.1). The actor scales go 0.2 -> 0.3 and the boombox team color scale multiplier 1.2 -> 1.3, consistent with this.",
+        "entries": [
+          "E62"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 12882,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3431,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1592
+    }
+  },
+  "usd": 0.060238,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksUp1Y28zzqMLE2cH7U",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

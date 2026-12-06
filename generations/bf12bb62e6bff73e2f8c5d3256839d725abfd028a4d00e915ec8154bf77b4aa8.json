@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "genKey": "bf12bb62e6bff73e2f8c5d3256839d725abfd028a4d00e915ec8154bf77b4aa8",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "88044d0fe7cb439d61b04f6adf3c3ddb4fc4521aa774b883017ba09cd80a0c11",
+  "output": {
+    "items": [
+      {
+        "subject": "Engulfing Flame",
+        "kind": "internal",
+        "text": "Engulfing Flame's +50% Blast Wave damage is now applied by the damage effect checking whether the caster has the talent, instead of the talent modifying the effect. The bonus is still 50%.",
+        "basis": "E216 removes seven FlatModifications adding AttributeFactor 0.5 for Creep, Tower, Minion, Merc, Structure, Heroic and Summoned on RagnarosBlastWaveDamage. E215 adds MultiplicativeModifierArray[EngulfingFlame] Modifier 0.5 (+50%) validated by E217, a CValidatorPlayerTalent checking that the caster has RagnarosBlastWaveEngulfingFlame. The old and new value are both +50%.",
+        "entries": [
+          "E215",
+          "E216",
+          "E217"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Molten Power",
+        "kind": "cosmetic",
+        "text": "The Molten Power stack counter in the interface now shows the Molten Power talent tooltip.",
+        "basis": "thefirelords.stormlayout: Tooltip changed from @Button/Tooltip/RagnarosLivingMeteorMoltenPowerTalentTokenCounter to @Button/Tooltip/RagnarosLivingMeteorMoltenPower. This is a UI reference only.",
+        "entries": [],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6499,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1948,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1444
+    }
+  },
+  "usd": 0.032642,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksX3ctqGwoRpodgLu9J",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

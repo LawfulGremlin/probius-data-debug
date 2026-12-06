@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "genKey": "245d30c1338713c60bc97156755372c136531c7d1360c975f401b9079fe16d07",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "8f2560b818c2fbde5ee49f00f16610a726ee19f23d1c36c465629819643ac4a4",
+  "output": {
+    "items": [
+      {
+        "subject": "Eyes in the Dark",
+        "kind": "internal",
+        "text": "Cleanup of Eyes in the Dark: when the Stealth from Disengage ends, Greymane's brief safety cloak is now also explicitly removed. The safety cloak is applied together with the Stealth and lasts only 0.625 seconds, while the Stealth lasts 3 seconds, so it has normally expired by then. No change to the Stealth duration or its behavior is visible in the data.",
+        "basis": "E37: GreymaneDisengageEyesInTheDark FinalEffect changed from RemoveHoldFireBehavior to GreymaneDisengageEyeInTheDarkRemoveSet (E47), which runs GreymaneDisengageEyesInTheDarkRemoveSafetyBehavior (E48, removes GreymaneDisengageEyesInTheDarkDecloakSafety, a StormUnrevealableCloak buff with Duration 0.625) and then RemoveHoldFireBehavior. The looked-up GreymaneDisengageEyesInTheDarkInitialSet applies the Stealth behavior and the DecloakSafety behavior together at the start. The 0.625 s buff therefore normally expires long before the 3 s Stealth ends, so the extra removal is almost always a no-op. This reading is not certain: an unseen effect could reapply the safety buff, and the lookup for the validator's references found nothing.",
+        "entries": [
+          "E37",
+          "E47",
+          "E48"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4827,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1215,
+    "output_tokens_details": {
+      "thinking_tokens": 689
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.021979,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksgsMXy4SRd1siqbxrY",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "genKey": "53350f9acfeef1fdd0f48a8a79bf273775492ce30203890afd76b27950a8a725",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1ef34236805ac0b65ed081c2a73e8c84caa83630b1469bb45c3ff42aaef1eb09",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Needlespine's 20% Stab damage bonus now applies as a flat multiplier to all targets, instead of only to targets with the Creep, Merc, Structure, Minion, Summoned or Heroic attributes, so it no longer stacks across multiple attributes and now covers targets with none of them.",
+        "basis": "E3 removes the six AttributeFactor[...]=0.2 modifications on AbathurSymbioteStabDamage and AbathurSymbioteStabDamageHivemind. E1 and E2 add an unconditional MultiplicativeModifierArray Modifier=0.2, gated only by HasAbathurMasteryNeedlespine. That changes which targets get the bonus and how it combines on multi-attribute targets such as Merc+Creep, so it is not a pure refactor."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2220,
+    "cache_creation_input_tokens": 560,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 560
+    },
+    "output_tokens": 1455,
+    "output_tokens_details": {
+      "thinking_tokens": 1158
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.02123,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksNmTKzLgSBLeSrhQ1A",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

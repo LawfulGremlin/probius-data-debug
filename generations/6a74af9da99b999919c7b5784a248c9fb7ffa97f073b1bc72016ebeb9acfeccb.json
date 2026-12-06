@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "genKey": "6a74af9da99b999919c7b5784a248c9fb7ffa97f073b1bc72016ebeb9acfeccb",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ba2a69e41c265614c86a1089950e99596fb1344c7d92235b64953fc557eca3f8",
+  "output": {
+    "items": [
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "Void Eruption has been rebuilt, and the 3 orbiting Void Orbs from Harbinger's Consumption are now part of the new version. The orbs spawn around the main orb at 3 fixed angles and orbit it at a distance of 4.5. They detonate with the main orb's impact search when it explodes, and they disappear if the main orb is removed. The data does not show whether this changes how the talent plays compared with before.",
+        "basis": "New tracker XalatathHarbingersConsumptionOrbitalTracker (MaxTrackedUnits 3, ReplaceOldest) is on the main missile unit. CreateUnit effects A, B and C spawn XalatathVoidEruptionV2HarbingersConsumptionOrbitMissile at ProjectionAngle $XalatathVoidEruptionV2OrbitRotationalOffsetA, B and C (angle values not shown) and distance $XalatathVoidEruptionV2HarbingersConsumptionOrbitDistance (value not shown). Each orbit is added to the tracker, then given a Follow kinetic (position of the main missile) and a Rotate kinetic (360 yaw, 60 cycles of $XalatathVoidEruptionV2OrbitRevPeriod). A separate Distance kinetic of 4.5 is defined, but it is not part of the applied kinetic set. KillMissileSwitch kills the tracked orbits when the spawned unit is the Harbinger's Consumption missile. MissileImpactSet runs XalatathVoidEruptionV2MissileImpactSearch and then kills the source orb. The talent itself modifies VoidEruptionV2LaunchMissile ImpactLocation.ProjectionDistanceScale by -3.5 and the guide actors' Height by -3.5. That entry is only shown in its new state, so it is not known to be a change. The old orbit implementation is not visible.",
+        "entries": [
+          "E531",
+          "E571",
+          "E582",
+          "E583",
+          "E584",
+          "E587",
+          "E594",
+          "E595",
+          "E596",
+          "E597",
+          "E598",
+          "E602",
+          "E603",
+          "E608",
+          "E609",
+          "E610",
+          "E611",
+          "E612",
+          "E613",
+          "E614",
+          "E615",
+          "E616",
+          "E617",
+          "E618",
+          "E619",
+          "E620",
+          "E621",
+          "E622",
+          "E623",
+          "E624",
+          "E625",
+          "E630",
+          "E631",
+          "E637",
+          "E638",
+          "E639"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "The Void Eruption cooldown reduction for each enemy Hero hit by an orb explosion now applies to the rebuilt Void Eruption ability instead of the old one. The reduction amount now comes from a new setting, so it is not known whether it changed from the old value. The tooltip says 10 seconds.",
+        "basis": "XalatathOrbitalEruptionHeroHitCooldownReduction moved from xalatathvoideruptiondata.xml to xalatathvoideruptionv2data.xml. Cost Abil changed from XalatathVoidEruption,Execute to XalatathVoidEruptionV2,Execute. CooldownTimeUse changed from -$XalatathOrbitalEruptionCooldownReductionPerHeroHit to -$XalatathVoidEruptionV2HarbingersConsumptionCooldownReductionPerHeroHit. The validators (talent check and TargetIsHero) are unchanged. Neither constant's value is shown.",
+        "entries": [],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 15368,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3342,
+    "output_tokens_details": {
+      "thinking_tokens": 2153
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.064331,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksnrjVYzj3KVFn5qXa1",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b93cec3b1746b1f9af44ee06a01756a00346b71db32e306029b6954b5f12ab4b",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "266c2d31c27b94e5b28ca2cec134217e9fbbbe7a3c3245bf3b349065477cfd9c",
+  "output": {
+    "items": [
+      {
+        "subject": "Cleansing Flame",
+        "kind": "unclear",
+        "text": "While Alexstrasza is in the sky during Cleansing Flame, she is Untargetable, Undetectable and cannot fight, and this state no longer explicitly keeps Cleansing Flame and its Dragonqueen version enabled. It is still not known whether the state disables her abilities, so the effect on gameplay (for example recasting or interacting with the ability mid-cast) cannot be determined yet.",
+        "basis": "E9: CBehaviorBuff AlexstraszaCleansingFlameCasterBehavior (parent StormStasisRemoved) lost AbilLinkEnableArray AlexstraszaCleansingFlame and AlexstraszaCleansingFlameDragonqueen; AlexstraszaDragonqueenDragonMorph is still enabled. StormStasisRemoved sets only state flags (Untargetable, SuppressCombat, etc.) and no ability enable or disable lists. Any disable list would come from its parent StormStasisIceBlock, which has not been seen.",
+        "entries": [
+          "E9"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormStasisIceBlock",
+            "mode": "entry"
+          },
+          {
+            "id": "AlexstraszaCleansingFlameApplyCasterBehavior",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7785,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1049,
+    "output_tokens_details": {
+      "thinking_tokens": 587
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.026235,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksfFv37xhwhhYb8bpc5",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ce4cdd4ccd2993fbce7aefe9be62c59a8e7860c9bf11e1e4942514545f488405",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "a64993819070182bb5a2865209ae7c80cbf8e58fe3c69b6679dfb7487c001d79",
+  "output": {
+    "items": [
+      {
+        "subject": "Tyrant Maw",
+        "kind": "internal",
+        "text": "Tyrant Maw's 50% bonus damage on Devouring Maw's initial impact is now applied through a damage modifier tied to the talent instead of per-target-type damage factors. The bonus stays at 50%.",
+        "basis": "E65 removes the 6 FlatModification entries setting AttributeFactor[Creep/Minion/Structure/Summoned/Merc/Heroic]=0.5 on DevouringMawImpactDamage. E64 adds MultiplicativeModifierArray TyrantMaw with Validator ZagaraHasTyrantMaw and Modifier $ZagaraTyrantMawModifier. E66 defines that constant as 0.5, the same value as before (read as +50%).",
+        "entries": [
+          "E64",
+          "E66",
+          "E65"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Tyrant Maw",
+        "kind": "unclear",
+        "text": "The talent no longer modifies the damage over time of Devouring Maw directly. Whether that damage still gets the 50% bonus cannot be determined from these changes.",
+        "basis": "E65 removes the 6 AttributeFactor=0.5 modifications on DevouringMawSustainedDamage. The only new modifier (E64) is on DevouringMawImpactDamage, and none is shown for the sustained effect. It may be added elsewhere in unchanged data.",
+        "entries": [
+          "E65"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "DevouringMawSustainedDamage",
+            "mode": "entry"
+          },
+          {
+            "id": "ZagaraHasTyrantMaw",
+            "mode": "references"
+          },
+          {
+            "id": "$ZagaraTyrantMawModifier",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5268,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1523,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 920
+    }
+  },
+  "usd": 0.02593,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksJaBJnMwCrjtSYLs1Y",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

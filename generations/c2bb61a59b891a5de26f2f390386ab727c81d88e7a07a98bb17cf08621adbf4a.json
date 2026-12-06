@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c2bb61a59b891a5de26f2f390386ab727c81d88e7a07a98bb17cf08621adbf4a",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0ef2b75107840f68d1e93ea0c2a853180511174347b44a1b6da9fb48a0257de7",
+  "output": {
+    "items": [
+      {
+        "subject": "Hearthstone",
+        "kind": "gameplay",
+        "text": "Healing from Hearthstone is no longer modified by effects that change the healing the caster deals.",
+        "basis": "E185 HearthstoneHealthCreateHealer gains Flags IgnoreBehaviorDealtMultipliers=1; the heal rate (1125) and validators are unchanged. Reading the engine semantics of this flag, dealt-multiplier behaviors on the caster are now ignored.",
+        "entries": [
+          "E185"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3222,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 524,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 322
+    }
+  },
+  "usd": 0.011848,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksWKiEqrHrjRz75WVyZ",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

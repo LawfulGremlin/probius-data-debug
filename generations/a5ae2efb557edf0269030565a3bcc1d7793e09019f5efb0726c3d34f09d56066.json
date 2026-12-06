@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a5ae2efb557edf0269030565a3bcc1d7793e09019f5efb0726c3d34f09d56066",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "91be37fa4e19ad843c3087a4a7419b6e343b4a7cf42739d662401350865a7b2b",
+  "output": {
+    "items": [
+      {
+        "subject": "Xal'atath",
+        "kind": "gameplay",
+        "text": "Xal'atath's Health regeneration no longer increases by 4% per level.",
+        "basis": "CHero Xalatath LevelScalingArray: the Modifications entry for Unit HeroXalatath, Field LifeRegenRate, Value 0.04 was removed. No replacement scaling entry appears in the given diff, though it could sit in unshown lines.",
+        "entries": [
+          "E330"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "unclear",
+        "text": "Xal'atath's base Health regeneration is now calculated as her maximum Health divided by 480, replacing the fixed value of 2.6484 per second. The new value depends on her base Health, which is not yet known, so the net change cannot be stated.",
+        "basis": "HeroXalatath LifeRegenRate changed from 2.6484 to $XalatathLifeRegen. The constant is defined as /($XalatathLife 480), evaluated as an expression, i.e. $XalatathLife / 480. It matches 2.6484 only if $XalatathLife is about 1271.2 (2.6484 x 480). The value of $XalatathLife is not in the given data.",
+        "entries": [
+          "E338"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathLife",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 12234,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1322,
+    "output_tokens_details": {
+      "thinking_tokens": 841
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.037863,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksnfezDufkcmjzMvq4P",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

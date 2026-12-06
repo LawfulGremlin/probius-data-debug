@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "genKey": "1b255e6934d2bbf676272a089c1adaa21d854fc4285717270abb1ae1840761f9",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ce681adc8794ff2bf3cd066226195db7aa7352c6e679979f70be79761af22207",
+  "output": {
+    "items": [
+      {
+        "subject": "Malicious Intent",
+        "kind": "gameplay",
+        "text": "Spell Power bonus increased from 25% to 30%.",
+        "basis": "DamageDealtFraction[Ability] and HealDealtAdditiveMultiplier[Life/Shields] 0.25 -> 0.3 in the active, post-teleport and improved post-teleport buffs (E123, E124, E122).",
+        "entries": [
+          "E122",
+          "E123",
+          "E124"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Malicious Intent",
+        "kind": "gameplay",
+        "text": "Spell Power duration after Shade of Mephisto ends increased from 2.5 to 3 seconds (the improved 10 second duration is unchanged).",
+        "basis": "MephistoShadeOfMephistoMaliciousIntentPostTeleportSpellPowerBuff Duration 2.5 -> 3 (E124).",
+        "entries": [
+          "E124"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Hateful Mending",
+        "kind": "gameplay",
+        "text": "Mana restored by Skull Missile increased from 10 to 15.",
+        "basis": "MephistoSkullMissileHatefulMendingManaRestoration RechargeVitalRate 10 -> 15 (E125).",
+        "entries": [
+          "E125"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Hateful Mending",
+        "kind": "gameplay",
+        "text": "Healing from Skull Missile increased from 70% to 85% of the damage dealt to Heroes.",
+        "basis": "MephistoSkullMissileDamage LeechFraction[Life] 0.7 -> 0.85, validated by the Hateful Mending combine validator (E127).",
+        "entries": [
+          "E127"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Static Barrier",
+        "kind": "gameplay",
+        "text": "Shield granted increased from 40% to 50% of the damage Lightning Nova dealt to Heroes.",
+        "basis": "MephistoLightningNovaStaticBarrierShieldFractionDummy XP value 0.4 -> 0.5; the dummy field appears to carry the shield fraction, which is a reading of the engine data rather than a stated value.",
+        "entries": [
+          "E126"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Added the Moophisto skin to Mephisto and its four variations. The skin's release date moved from 1 November to 23 November 2026, and it gains a tile cutscene and themed animations.",
+        "basis": "New SkinArray MephistoMoophisto on CHero; CSkin Moophisto common changes (release date, TileCutsceneFile, ThemedAnimations feature); new variation skins and reward skins.",
+        "entries": [
+          "E128",
+          "E132",
+          "E151",
+          "E152",
+          "E159",
+          "E160",
+          "E167",
+          "E168",
+          "E175",
+          "E176"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Updated the Moophisto skin's models and animations, and added a custom Hearthstone animation and sound.",
+        "basis": "Model required animations replaced, a Hearth anim event added, new Hearthstone actor listener/sound, and a Shade glaze material.",
+        "entries": [
+          "E129",
+          "E130",
+          "E131",
+          "E133",
+          "E140",
+          "E141",
+          "E142"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Added a floating crown effect to the Moophisto skin.",
+        "basis": "New crown FX model, actor, hover offset, spring site ops and attach macro.",
+        "entries": [
+          "E143",
+          "E144",
+          "E145",
+          "E146",
+          "E147"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Added textures, portrait lighting and portrait models for the four Moophisto variations.",
+        "basis": "New texture, light, portrait model and texture-select macro entries for Var1-Var4.",
+        "entries": [
+          "E148",
+          "E149",
+          "E150",
+          "E153",
+          "E154",
+          "E155",
+          "E156",
+          "E157",
+          "E158",
+          "E161",
+          "E162",
+          "E163",
+          "E164",
+          "E165",
+          "E166",
+          "E169",
+          "E170",
+          "E171",
+          "E172",
+          "E173",
+          "E174",
+          "E177",
+          "E178",
+          "E179"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Added custom Moophisto sounds for Skull Missile, Durance of Hate, Lightning Nova and Consume Souls.",
+        "basis": "New CSound entries and sound replacement entries in the skin.",
+        "entries": [
+          "E180",
+          "E181",
+          "E182",
+          "E183"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 26503,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2452,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 822
+    }
+  },
+  "usd": 0.07769,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksVfMezQuj8UZXFyJ7D",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

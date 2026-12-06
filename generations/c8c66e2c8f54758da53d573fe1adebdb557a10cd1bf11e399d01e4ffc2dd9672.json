@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c8c66e2c8f54758da53d573fe1adebdb557a10cd1bf11e399d01e4ffc2dd9672",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "9cf441e10b0e2ebdc7de2268b4d2607323abb07e8e1d262068ce59ff7804846e",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "A new store bundle entry (product ID, tile texture, release date) only adds a purchasable product and does not touch any game rules."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "Changes the home screen hero, music and bundle list in CConfig/CGameUI, which only affect menu presentation and store listing."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "A new portrait pack and reward portrait with product ID, icon and license; collectible cosmetics only."
+      },
+      {
+        "item": "V4",
+        "verdict": "gameplay",
+        "text": "Goblin Sappers' ranged attacks now create their warning persistent when the missile launches, which persists until destroyed with a 1.125-second duration (down from 1.25), checks every 0.0625 seconds that the Sapper is alive, and is positioned at the launch set location.",
+        "basis": "The CEffectLaunchMissile entries gain LaunchEffect and the CEffectCreatePersistent entries gain WhichLocation, PersistUntilDestroyed, PeriodicPeriodArray, PeriodicValidator (SourceNotDead) and a changed ExpireDelay, which alter effect execution (a launch-time effect with a periodic validator) and not only the actor visuals."
+      },
+      {
+        "item": "V5",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "The two CTalent definitions were removed from talentdata.xml, but the claimed move to Tyrande's own file keeps identical Face and Abil content, so the talents are unchanged."
+      },
+      {
+        "item": "V6",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "The item lists only UI layout and rendering changes, with no game data entries shown."
+      },
+      {
+        "item": "V7",
+        "verdict": "gameplay",
+        "text": "The party frame ally ping now checks whether the target is in a special death state instead of whether it is slowed.",
+        "basis": "The change replaces a validator condition (slowed vs. special death state), which alters which targets satisfy the check and so is a rules change rather than purely cosmetic."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5974,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 736,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.019364,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksrv9EqnqrRZZ4oVeUE",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

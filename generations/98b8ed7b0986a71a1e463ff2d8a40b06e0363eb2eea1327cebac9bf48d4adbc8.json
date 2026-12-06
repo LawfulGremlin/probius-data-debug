@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "98b8ed7b0986a71a1e463ff2d8a40b06e0363eb2eea1327cebac9bf48d4adbc8",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "a711139b103d1c6eeac90b0aaf754787c46735ba21f48e84643d4f139fabbfa5",
+  "output": {
+    "items": [
+      {
+        "subject": "Dust of Disappearance",
+        "kind": "unclear",
+        "text": "The hold-fire effect is now applied when the 0.5-second Unrevealable phase begins instead of when the stealth begins 0.5 seconds later. The effect applies a behavior named MedivhDustofDisappearanceHoldFire, but what that behavior does is not yet shown, so the player-facing result is still open.",
+        "basis": "InitialEffect MedivhDustofDisappearanceHoldFireApply moved from MedivhDustofDisappearanceCloak (now empty) to MedivhDustOfDisappearanceUnrevealableCloak (Duration 0.5, FinalEffect applies the cloak). The effect is a CEffectApplyBehavior for behavior MedivhDustofDisappearanceHoldFire, whose definition was not provided. The remove effect is still the FinalEffect of the 40s cloak, so removal timing during the 0.5s phase is also unknown.",
+        "entries": [
+          "E89",
+          "E90"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MedivhDustofDisappearanceHoldFire",
+            "mode": "entry"
+          },
+          {
+            "id": "MedivhDustofDisappearanceHoldFireRemove",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4126,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 769,
+    "output_tokens_details": {
+      "thinking_tokens": 333
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.016117,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksgoJhYmokt4HJrq4Hy",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

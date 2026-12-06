@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "genKey": "db030998d0aad4a05905f7b7bcb5da86de941e3e812356454ea21587896d25c1",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "943e717fe81419a1b82738a6b2a071f133326ddcc29378068495b51aab3a70a6",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "The only change adds Visibility=Hidden to NecromancerBonePrisonDamage. That field only controls whether the effect sends actor events to players, which is presentation. Amount stays at 80 and no validators, targets or behaviours change."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 230,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 464,
+    "output_tokens_details": {
+      "thinking_tokens": 342
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.005156,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksrcSd1QchzLZAxX5uZ",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

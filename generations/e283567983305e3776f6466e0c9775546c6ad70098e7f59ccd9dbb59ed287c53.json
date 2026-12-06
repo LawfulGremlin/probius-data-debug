@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e283567983305e3776f6466e0c9775546c6ad70098e7f59ccd9dbb59ed287c53",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "3f4f795806548ebe52e03e4087d6407f708e5bea9fba924bb75d11e084c12961",
+  "output": {
+    "items": [
+      {
+        "subject": "Pathfinder",
+        "kind": "gameplay",
+        "text": "When the Stealth from Pathfinder ends, the brief protection from being revealed that Genji gets on the jump (up to 1 second) is now removed as well. Previously it could outlast the Stealth. The Stealth duration itself is unchanged.",
+        "basis": "E34 FinalEffect of GenjiCyberAgilityPathfinderCloak changed from RemoveHoldFireBehavior to GenjiCyberAgilityPathfinderCloakRemoveSet (E35). E35 runs E36 (removes GenjiCyberAgilityPathfinderCloakSafety) and then RemoveHoldFireBehavior. The looked-up Safety behavior has parent StormUnrevealableCloak, Duration 1 and RemoveValidatorArray GenjiCasterHasCyberAgility. It is applied to the Caster by GenjiCyberAgilityPathfinderApplyCloakSafetyBehavior. What triggers that apply effect is not shown, so the exact timing of the overlap is inferred.",
+        "entries": [
+          "E34",
+          "E35",
+          "E36"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4655,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1457,
+    "output_tokens_details": {
+      "thinking_tokens": 1042
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.024055,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksfU33jucCpGTSGveUt",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

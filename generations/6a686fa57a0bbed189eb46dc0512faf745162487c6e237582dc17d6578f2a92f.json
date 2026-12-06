@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "6a686fa57a0bbed189eb46dc0512faf745162487c6e237582dc17d6578f2a92f",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "2e85c1b4092bef8f19a9be16af5b5fa49e49cb3a2cb06789e37886c16f8a4be5",
+  "output": {
+    "items": [
+      {
+        "subject": "Taste For Explosions",
+        "kind": "gameplay",
+        "text": "Quest progress is no longer withheld when Frag Launcher hits a Hero that is dead, in Stasis or Invulnerable. These hits now count toward the quest and its damage bonus.",
+        "basis": "E10 CEffectModifyTokenCount JunkratFragLauncherTasteForExplosionsModifyQuestToken: removed validators TargetNotDead, TargetNotStasis and TargetNotInvulnerable. TargetIsHero and NotStructure remain. Assumes the effect is not gated by these checks elsewhere (e.g. its parent effect or the calling effect).",
+        "entries": [
+          "E10"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3911,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 502,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 235
+    }
+  },
+  "usd": 0.013006,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksHnG44wG5uwyH1U3Ap",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

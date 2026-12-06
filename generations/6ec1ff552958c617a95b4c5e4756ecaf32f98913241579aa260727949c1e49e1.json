@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "6ec1ff552958c617a95b4c5e4756ecaf32f98913241579aa260727949c1e49e1",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "f4cc57d83cb1ae8c588d39b1b2bf4388738c9883d0115ea6c769ebb5f7b28d1e",
+  "output": {
+    "items": [
+      {
+        "subject": "Heavy Casters",
+        "kind": "unclear",
+        "text": "An internal effect tied to Heavy Casters no longer names a location for its search. It removes the Push Off scan marker that is created on Lúcio when Push Off launches. The new data shows no other change to Heavy Casters' numbers: it still looks for 1 marker within a 1.25 radius that belongs to Lúcio. Nothing in the unchanged data references this removal effect, so it is not shown whether it is used, or whether the search position changes.",
+        "basis": "CEffectDestroyPersistent LucioPushOffHeavyCastersDestroySearchPersistent: removed <WhichLocation Value=\"CasterUnit\" />; Effect LucioPushOffScanPersistent, Count 1, Radius 1.25 and RequireCaster Caster are unchanged. LucioPushOffScanPersistent is created at CasterUnit by LucioPushOffLaunchSet (6 periods of 0.0625 s, final effect LucioPushOffHeavyCastersRemoveMarker). The destroy effect is not referenced by any entry in the data shown, and the engine default for its location is not available, so whether the search location moves from the caster is unknown.",
+        "entries": [
+          "E60"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4844,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1493,
+    "output_tokens_details": {
+      "thinking_tokens": 1044
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.024793,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkshG8zYHe7cwEau17cn",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

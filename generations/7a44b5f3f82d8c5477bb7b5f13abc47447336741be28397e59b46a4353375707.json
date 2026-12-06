@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7a44b5f3f82d8c5477bb7b5f13abc47447336741be28397e59b46a4353375707",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "24479af8ec43e9247b9978527cb03d323131a39a2a7054e1ceaa97efa6d1428b",
+  "output": {
+    "items": [
+      {
+        "subject": "Bone Prison",
+        "kind": "cosmetic",
+        "text": "Bone Prison's damage effect is now flagged as hidden. Its damage stays at 80 (+4% per level), and no change to gameplay numbers or behavior is shown.",
+        "basis": "E184 CEffectDamage NecromancerBonePrisonDamage: added Visibility=Hidden; Amount unchanged at 80. The Visibility field governs how the effect is presented (actor and visibility handling), not damage rules.",
+        "entries": [
+          "E184"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3268,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 473,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 263
+    }
+  },
+  "usd": 0.01143,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksVy6G5CuUKZu7TSaD1",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

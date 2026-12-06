@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "genKey": "996761178e0dd022451f90bc8227e98e7fddd5231c8b06c1b293e2a078635ec5",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1cef9403aaf9dc5b6891a856cbddbca260298e0e2f109f1a3509c742994b65e4",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Mei's Icicle search width was increased from 1 to 1.25, so Icicles now find targets in a wider area.",
+        "basis": "const $MeiOWIcicleSearchWidth in meiowdata.xml changed from 1 to 1.25. The entry shows only the constant's definition, so the claim that nothing uses it can't be confirmed. A search-width constant for Icicle would normally feed the Icicle search area, so the change is treated as gameplay."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 180,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 861,
+    "output_tokens_details": {
+      "thinking_tokens": 678
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.009026,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksrXetgMjxqmy2vCsEa",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

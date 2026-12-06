@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "9e15c5df0a27f9100862147c16d12972aceaa61957596c1affd7612636a0af0f",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "bfd365312b705dc47a776395e72c48250c952ca74c5a67fa0dac213636ed9089",
+  "output": {
+    "items": [
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The Dark Heart detonation no longer runs the effect that creates the Unstable Core void flames pool. In the new build nothing else refers to that effect, so the pool is not created through it any more. It is still not shown whether another effect now creates the pool on detonation or expiry, or whether the pool no longer appears on detonation.",
+        "basis": "XalatathDarkHeartRitualDetonateSet no longer contains EffectArray XalatathUnstableCoreCreateUnit, and TargetLocationType UnitOrPoint was also removed. The references lookup for XalatathUnstableCoreCreateUnit returned no entries in the new build.",
+        "entries": [],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathUnstableCore",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4359,
+    "cache_creation_input_tokens": 1748,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1748
+    },
+    "output_tokens": 951,
+    "output_tokens_details": {
+      "thinking_tokens": 624
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.02522,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksLKsPVpU4fpm5m5SLn",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "genKey": "77783accd33f27d372afef25fdbd705c9b12acb49e3f80414cf08de813e06c07",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "9df3069f0a601774d38793ff17053670623c3e679c35694020370bab660a5bfe",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloak of Shadows",
+        "kind": "internal",
+        "text": "Cloak of Shadows now applies its 25 Spell Armor by modifying Void Step's teleport effect directly, which now carries an armor behavior. The amount is 25 while teleporting, which matches the tooltip. The data does not show whether the old build gave a different amount or none.",
+        "basis": "E333 adds FlatModification entries on XalatathVoidStepCasterBehavior ArmorModification.ArmorSet[Hero/Merc/Monster/Summon/Structure/Minion].ArmorMitigationTable[Ability] with $XalatathCloakOfShadowsSpellArmorBonus. The constant is 25 (looked up). E306 gives XalatathVoidStepCasterBehavior parent StormArmor, which makes the armor fields available. The old implementation is not visible, so this is read as a re-implementation of the tooltip's 25 Spell Armor.",
+        "entries": [
+          "E333",
+          "E306"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "internal",
+        "text": "While teleporting, Void Step still blocks Void Eruption, but it now blocks it under the ability's new link name. Void Convergence and Void Volley remain blocked.",
+        "basis": "E306: AbilLinkDisableArray XalatathVoidEruption replaced by XalatathVoidEruptionV2 in XalatathVoidStepCasterBehavior. The other disabled links are unchanged. This is read as a rename to the new Void Eruption ability link.",
+        "entries": [
+          "E306"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6682,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1683,
+    "output_tokens_details": {
+      "thinking_tokens": 1110
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.030369,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksipUTSe18MjwzaEsTZ",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "2192b2ca864812310b8bfbba4f4e744505e463303b9e8d199aa10c6cdd08daa8",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "abaeb59b8ddf92ad61d2f7b6b24377f8878acad4225660ba8ebd5fc12674761d",
+  "output": {
+    "items": [
+      {
+        "subject": "Cleansing Flame",
+        "kind": "gameplay",
+        "text": "While Alexstrasza is in the sky during Cleansing Flame, Cleansing Flame (and its Dragonqueen version) is no longer kept usable. It is now disabled together with her other abilities, and only the Dragonqueen transformation ability stays usable.",
+        "basis": "E9: the caster behavior AlexstraszaCleansingFlameCasterBehavior lost AbilLinkEnableArray AlexstraszaCleansingFlame and AlexstraszaCleansingFlameDragonqueen; AlexstraszaDragonqueenDragonMorph stays in the enable list. The parent StormStasisIceBlock sets ModifyFlags DisableAbils=1, and StormStasisRemoved (seen earlier) sets only state flags and no enable list, so the DisableAbils=1 appears to be inherited. The enable list is the exception list for that disable, so the two abilities are now disabled. The behavior is applied by AlexstraszaCleansingFlameApplyCasterBehavior in the cast effect set. Whether StormStasisRemoved or its other parents override DisableAbils was not seen, hence medium confidence.",
+        "entries": [
+          "E9"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6426,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1120,
+    "output_tokens_details": {
+      "thinking_tokens": 670
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.024227,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksftNmUZQEHSx1QxE1R",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

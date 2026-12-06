@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d113ecca674eac228bde3d6439b7014a5f6745834321ccabbaf806bbdb8171f0",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "6a10a4c2da18e6fc28cc24d8d9a0618389023853c29c94389a6d438fddf9bc44",
+  "output": {
+    "items": [
+      {
+        "subject": "Massive Shove",
+        "kind": "unclear",
+        "text": "When a shove ends through its final cleanup, the placement-check effect on the shoved target is now also removed. It was already removed when the shove ends by hitting terrain. What that effect does during a shove is not shown yet, so the player-visible result is unknown.",
+        "basis": "E208 adds EffectArray StukovMassiveShoveDestroyPlacementCheckPersistent to StukovMassiveShoveShovedBehaviorFinalSet. The looked-up effect is a CEffectDestroyPersistent with WhichLocation=TargetUnit, Effect=StukovMassiveShovePlacementCheckPersistent, Count=1. The same destroy effect was already used in StukovMassiveShoveKnockbackHitChangedSet. The contents of StukovMassiveShovePlacementCheckPersistent are not yet seen.",
+        "entries": [
+          "E208"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StukovMassiveShovePlacementCheckPersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "StukovMassiveShovePlacementCheckPersistent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4637,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 806,
+    "output_tokens_details": {
+      "thinking_tokens": 396
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.017509,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksi9EHfPBdA2MtKcwjA",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

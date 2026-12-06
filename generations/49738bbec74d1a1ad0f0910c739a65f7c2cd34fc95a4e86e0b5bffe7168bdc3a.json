@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "genKey": "49738bbec74d1a1ad0f0910c739a65f7c2cd34fc95a4e86e0b5bffe7168bdc3a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0bd6f3a23dbba95746db06f0fabfd662112cf13dc407730e5d784552c454c9e0",
+  "output": {
+    "items": [
+      {
+        "subject": "Ice Wall",
+        "kind": "unclear",
+        "text": "The time-stop debuff that Ice Wall applies on impact no longer has an explicit infinite duration. The debuff itself still has the Ice Wall duration, so it now either lasts that long or expires differently, and the data shown does not say which. The exact effect on trapped Heroes is not confirmed.",
+        "basis": "E121 MeiOWIceWallTimeStopDebuffApplyUntimedBehavior: Duration -1 removed, UseDuration still 1. The debuff MeiOWIceWallTimeStopDebuff has Duration $MeiOWIceWallDuration. The effect is applied from MeiOWIceWallImpactSet. Whether UseDuration with no Duration gives zero, falls back to the buff duration, or ends the debuff early depends on engine defaults.",
+        "entries": [
+          "E121"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MeiOWIceWallTimeStopDebuffApplyBehavior",
+            "mode": "entry"
+          },
+          {
+            "id": "MeiOWIceWallDuration",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Ice Wall",
+        "kind": "unclear",
+        "text": "The persistent handler that applies Ice Wall's time-stop debuff no longer uses the global time scale source. This probably does not alter how long the effect lasts unless the target's time scale differs from the global one.",
+        "basis": "E120 MeiOWIceWallTimeStopPrepPersistentHandler: TimeScaleSource Global removed. ExpireDelay 1.0625, FinalEffect MeiOWIceWallTimeStopDebuffApplyBehavior and PeriodicValidator are unchanged. The default time scale source is not available.",
+        "entries": [
+          "E120"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4552,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1420,
+    "output_tokens_details": {
+      "thinking_tokens": 791
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.023479,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkshEYFJD76gkBnnvPgq",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

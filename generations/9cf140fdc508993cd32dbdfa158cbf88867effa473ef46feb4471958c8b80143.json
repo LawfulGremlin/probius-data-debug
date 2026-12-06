@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "genKey": "9cf140fdc508993cd32dbdfa158cbf88867effa473ef46feb4471958c8b80143",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "2f212bfb85cbb6fc113d25e036325aed38a63e172c179c8134574945ac1ef14f",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only SimpleDisplayText tooltip references were removed from CButton entries; no rules fields changed."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Changes are limited to actor filters, fog visibility, scale formatting and an actor event trigger on CActorSplat and CActorModel; no effects or behaviours changed."
+      },
+      {
+        "item": "V3",
+        "verdict": "gameplay",
+        "text": "Cloak of Shadows now grants its Spell Armor by modifying Void Step's teleport behavior, which is now an armor behavior, so the armor bonus is applied through Void Step.",
+        "basis": "E333 adds six FlatModifications on XalatathVoidStepCasterBehavior ArmorSet[...].ArmorMitigationTable[Ability], and E306 gives that behavior parent StormArmor; this is a change to the armor behavior, not a tooltip or rename."
+      },
+      {
+        "item": "V4",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E306 only swaps the AbilLinkDisableArray entry from XalatathVoidEruption to XalatathVoidEruptionV2, and HeroAbilArray now points to V2, so the same ability stays blocked under its new link."
+      },
+      {
+        "item": "V5",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E315 only removes InfoFlags Hidden from the decay buff, which controls whether the buff icon displays; the regen modification and disable validator are unchanged."
+      },
+      {
+        "item": "V6",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E316 removes an explicit Vital value of Life from a CValidatorUnitCompareVital; Life is the default vital, and the compare (GT) and value (5.6875) are unchanged."
+      },
+      {
+        "item": "V7",
+        "verdict": "gameplay",
+        "text": "Xal'atath's level scaling changed: the Health Regeneration scaling and the Dark Heart bonus damage scaling were removed, and Void Eruption's damage scaling now targets the new flight and explosion damage effects instead of the old tiered effects.",
+        "basis": "E330 deletes the HeroXalatath LifeRegenRate and XalatathDarkHeartDetonateBonusDamage scaling entries, replaces the 16 Void Eruption and Orbital Eruption tier entries with XalatathVoidEruptionV2FlightDamage and ExplosionDamage, and renames the Unstable Core damage entry."
+      },
+      {
+        "item": "V8",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E306 and E314 only change the disabled ability link from XalatathVoidEruption to XalatathVoidEruptionV2; the other disabled links are unchanged."
+      },
+      {
+        "item": "V9",
+        "verdict": "agree",
+        "text": "",
+        "basis": "All entries are actor events, guide quads and regions, visual consts, team-color macros and sound assignments; the accumulator token only feeds the impact visual scale and nothing in these entries references it for rules."
+      },
+      {
+        "item": "V10",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Every entry is a CActor*, CActorSiteOpRotator or CModel visual definition (guides, warning circles, orb models); none touch effects, behaviours or validators."
+      },
+      {
+        "item": "V11",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E327 only removes InfoFlags Hidden from an otherwise empty CBehaviorBuff, which affects display only."
+      },
+      {
+        "item": "V12",
+        "verdict": "gameplay",
+        "text": "Void Step's teleport counter reset now happens when the Void Step persistent is created and only if the teleport-active check passes, instead of unconditionally at cast.",
+        "basis": "E309 removes XalatathVoidAcolyteResetTeleportCounter from XalatathVoidStepInitialSet and E310 adds it as the InitialEffect of XalatathVoidStepPeriodicPersistent, which is gated by ValidatorArray CheckTeleportActive and runs at a different point in the effect order."
+      },
+      {
+        "item": "V13",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E647 adds a CEffectCreatePersistent that nothing references, so it has no effect on the rules."
+      },
+      {
+        "item": "V14",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E354 only changes the trigger terms of a CActorModel visual."
+      },
+      {
+        "item": "V15",
+        "verdict": "agree",
+        "text": "",
+        "basis": "All entries are CActorSound, CActorUnit (visual-only fire unit), CActorModel and CModel changes; no effects or behaviours changed."
+      },
+      {
+        "item": "V16",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E296 only removes On event triggers from a CActorModel visual."
+      },
+      {
+        "item": "V17",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only FogVisibility fields were removed from CActorSplat visuals."
+      },
+      {
+        "item": "V18",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Changes are ModelFlags AlwaysVisibleToCreator, number formatting, and removal of actor creation events in actor entries; no rules data changed."
+      },
+      {
+        "item": "V19",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only SimpleDisplayText tooltip fields were removed from CButton entries."
+      },
+      {
+        "item": "V20",
+        "verdict": "agree",
+        "text": "",
+        "basis": "New CHeroMastery and CRewardHeroMastery entries are mastery ring cosmetics and rewards with product and license IDs, and have no gameplay rules."
+      },
+      {
+        "item": "V21",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Entries are actor guides, regions, a query response, an actor-side filter validator, sounds and a radius const used for the indicator; none alter effects or behaviours in these entries."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 55037,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4026,
+    "output_tokens_details": {
+      "thinking_tokens": 2130
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.15039,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkssPFeofMfNLo59hi4y",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

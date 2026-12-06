@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "genKey": "47ebced3edac289080b0f8cd10af458db4b9c0fb95fa41b052d4c85a4f12099e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "f763d09a5ddd18db0dd1f1146b92b7e4f50b97d145d846d1232fbe092544f59d",
+  "output": {
+    "items": [
+      {
+        "subject": "Xal'atath",
+        "kind": "gameplay",
+        "text": "Base Health regeneration increased from 2.65 to 2.77 per second. Health regeneration no longer gains 4% per level through the hero's level scaling.",
+        "basis": "CUnit HeroXalatath LifeRegenRate 2.6484 -> $XalatathLifeRegen = /($XalatathLife 480) with $XalatathLife = 1330, so 1330/480 = 2.7708. The LevelScalingArray Modifications entry for Unit HeroXalatath LifeRegenRate (0.04) was removed, while the LifeMax scaling entry (0.04) remains. Whether regeneration still grows with level is not shown, because LifeMax keeps scaling but the value is not tied to it by any shown scaling entry.",
+        "entries": [
+          "E338",
+          "E380",
+          "E330"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 10840,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 858,
+    "output_tokens_details": {
+      "thinking_tokens": 539
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.030435,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksjrS3sCejESaoU5Cff",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

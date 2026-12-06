@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "06d81d39bdf880c2b0eb6f68b9381d2501dac0e6e7f9d0728a2443ba385e2074",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "127f890e2ca886ff8d090075a6e0d165ecd8a57fd15c428e0ff5fd49e621bb68",
+  "output": {
+    "items": [
+      {
+        "subject": "Ice Wall",
+        "kind": "unclear",
+        "text": "The effect that applied Ice Wall's time-stop debuff with an explicit infinite duration no longer sets that duration. A separate effect that applies the same debuff already uses only the debuff's own duration, which is the Ice Wall duration. The change probably affects how long trapped Heroes stay frozen, but the data does not show whether the debuff is now timed, still lasts until the wall ends, or ends differently. The exact effect on trapped Heroes is still not confirmed.",
+        "basis": "E121 MeiOWIceWallTimeStopDebuffApplyUntimedBehavior: Duration -1 removed, UseDuration still 1. The sibling MeiOWIceWallTimeStopDebuffApplyBehavior has no Duration or UseDuration and applies the same MeiOWIceWallTimeStopDebuff. That debuff has Duration $MeiOWIceWallDuration (from the earlier read). Nothing in the data shown refers to MeiOWIceWallDuration by id. It is still unknown where the Untimed effect is used and whether UseDuration without a Duration gives zero or falls back to the buff duration.",
+        "entries": [
+          "E121"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MeiOWIceWallTimeStopDebuffApplyUntimedBehavior",
+            "mode": "references"
+          },
+          {
+            "id": "MeiOWIceWallTimeStopDebuff",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3899,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 933,
+    "output_tokens_details": {
+      "thinking_tokens": 419
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.017303,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksi5X3vBp1792aTB14T",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

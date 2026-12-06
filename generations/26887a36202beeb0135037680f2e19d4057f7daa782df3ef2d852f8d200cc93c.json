@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "26887a36202beeb0135037680f2e19d4057f7daa782df3ef2d852f8d200cc93c",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "0b208ea9cc8de4794c6ab730b57120fa9930f61ecac182385e943a8d173010ba",
+  "output": {
+    "items": [
+      {
+        "subject": "Mei",
+        "kind": "internal",
+        "text": "No player-visible change: an Icicle search width value was changed from 1 to 1.25, but nothing in the game data uses it.",
+        "basis": "Constant $MeiOWIcicleSearchWidth 1 -> 1.25. The references lookup returned no entries using it, so no ability, effect or behavior reads the value. A script reference is possible but not shown.",
+        "entries": [
+          "E114"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3435,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 459,
+    "output_tokens_details": {
+      "thinking_tokens": 280
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.011635,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkshmLfR6t2hWDveADvB",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

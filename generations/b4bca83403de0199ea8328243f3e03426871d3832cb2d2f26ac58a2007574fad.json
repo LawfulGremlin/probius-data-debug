@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b4bca83403de0199ea8328243f3e03426871d3832cb2d2f26ac58a2007574fad",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "b2e778577d382d367e067ba1db0ae7042afa3649ed8df554c9857ea591ccfcae",
+  "output": {
+    "items": [
+      {
+        "subject": "Moophisto Launch Bundle",
+        "kind": "cosmetic",
+        "text": "Added the Moophisto Launch Bundle to the store, with a release date of November 23, 2026.",
+        "basis": "New CBundle MoophistoLaunchBundle (ProductId 2162043, ReleaseDate 11/23/2026) is registered in Config BundleArray.",
+        "entries": [
+          "E200"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Home Screen",
+        "kind": "cosmetic",
+        "text": "The home screen now features Moophisto Mephisto instead of Xalatath, with the matching home screen music, layout and background.",
+        "basis": "Config HomeScreenHeroArray Xalatath -> MephistoMoophisto; GameUI MusicArray and IntroMusic MX_Heroes_Xalatath -> MX_Heroes_Mephisto; new Home57-1 layout, debug button and frame.",
+        "entries": [
+          "E186",
+          "E187"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "The Gold Sink",
+        "kind": "cosmetic",
+        "text": "Added The Gold Sink portrait.",
+        "basis": "New CPortraitPack and CRewardPortrait TheGoldSink (ProductId 2162044, License 1230374).",
+        "entries": [
+          "E206",
+          "E207"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Goblin Sapper",
+        "kind": "gameplay",
+        "text": "Goblin Sappers (laner and defender) firing their ranged attack at a target point closer than 0.5 range now launch the missile from a point offset 0.5 forward.",
+        "basis": "The weapon launch sets now point to a new CEffectSwitch. If MercSapperWeaponMinimumDistanceCast (location range LT 0.5) holds, it uses a missile copy with LaunchOffset Y=0.5; otherwise the original missile is used. The actor attack actions send Create when the offset effect starts.",
+        "entries": [
+          "E188",
+          "E189",
+          "E192",
+          "E197",
+          "E201",
+          "E202",
+          "E203",
+          "E204",
+          "E205"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Goblin Sapper",
+        "kind": "cosmetic",
+        "text": "The ranged attack warning marker shown to enemies is now created when the missile launches and removed when its timer ends, instead of when the damage lands. The marker's duration is reduced from 1.25 to 1.125 seconds.",
+        "basis": "The warning CreatePersistent is now the LaunchEffect of the launch missiles. ExpireDelay 1.25 -> 1.125, with added PersistUntilDestroyed, PeriodicPeriodArray 0.0625 and PeriodicValidator SourceNotDead. The warning actors now destroy on the persistent's Stop instead of the damage effect's Start.",
+        "entries": [
+          "E190",
+          "E191",
+          "E193",
+          "E194",
+          "E195",
+          "E196"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Tyrande",
+        "kind": "unclear",
+        "text": "Removed the talent entries Harsh Moonlight (linked to Sentinel Shot) and Moonlit Arrows (linked to Light of Elune).",
+        "basis": "CTalent TyrandeHarshMoonlight (Abil TyrandeSentinelShot) and TyrandeMoonlitArrows (Abil TyrandeLightofElune) were removed. It is not shown whether any hero talent list still uses them.",
+        "entries": [
+          "E198",
+          "E199"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "TyrandeHarshMoonlight",
+            "mode": "references"
+          },
+          {
+            "id": "TyrandeMoonlitArrows",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "",
+        "kind": "cosmetic",
+        "text": "Interface updates: added the Moophisto home screen layout, a new Unranked Draft button layout, and subpixel rendering on the death stun icon.",
+        "basis": "Stormlayout changes in descindex, homescreenherohomeinfopanel, screenplay, home57-1 and channelbars; no catalog entries.",
+        "entries": [],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "",
+        "kind": "cosmetic",
+        "text": "The party frame ally ping now checks whether the target is in a special death state instead of whether it is slowed.",
+        "basis": "uilib.galaxy libUIUI_gf_PartyFrameAllyPing: the condition UnitHasBehaviorWithCategoryFlag changed from c_behaviorCategorySlow to c_behaviorCategorySpecialDeathState.",
+        "entries": [],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 11683,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2628,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1029
+    }
+  },
+  "usd": 0.04981,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksWWMCk8tfHUQ8aPNzw",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

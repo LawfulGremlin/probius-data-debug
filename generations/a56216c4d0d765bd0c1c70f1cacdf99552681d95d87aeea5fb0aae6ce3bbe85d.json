@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a56216c4d0d765bd0c1c70f1cacdf99552681d95d87aeea5fb0aae6ce3bbe85d",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ea69c3e9b923fccf751f07741622f172992376f123d42679f8d691e6b5d44baf",
+  "output": {
+    "items": [
+      {
+        "subject": "Deep Breathing",
+        "kind": "gameplay",
+        "text": "The Quest bonus per Hero hit by Dragon's Breath increased from 0.5% to 0.6% damage.",
+        "basis": "CAccumulatorToken ChromieDragonsBreathDeepBreathingAccumulator Scale 0.005 -> 0.006 per Hero hit (0.5% -> 0.6%).",
+        "entries": [
+          "E21"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Timewalker's Pursuit",
+        "kind": "gameplay",
+        "text": "Spell Power bonus reduced from 15% to 12%.",
+        "basis": "CBehaviorBuff ChromieTimewalkersPursuitQuestCompleteAbilityPower DamageDealtFraction[Ability] 0.15 -> 0.12.",
+        "entries": [
+          "E22"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Once Again the First Time",
+        "kind": "gameplay",
+        "text": "Echo damage after completing the Quest increased from 50% to 55%.",
+        "basis": "The Echo and PastAndFutureMe damage effects' OnceAgainTheFirstTime modifier went from a fixed -0.5 to $ChromieOnceAgainTheFirstTimeQuestTotalBonus = $ChromiePastAndFutureMeDamageModifier + 0.15. The 40% base Echo damage in the tooltip implies a modifier of -0.6, so -0.6 + 0.15 = -0.45, i.e. 55% damage, up from 50%. The modifier's value is not shown in the given lines.",
+        "entries": [
+          "E23",
+          "E24",
+          "E25",
+          "E26"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$ChromiePastAndFutureMeDamageModifier",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5412,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1170,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 528
+    }
+  },
+  "usd": 0.022688,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksU1ZXjVgij5na7fd52",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "993ba37fe6b3aeb9ba6cc9abbf1fce8b92e1a7988a19749a74a2667538b52c13",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "3b4fe863642dee66307763927f36506e81a40a6b16e237e91bd895ba43b2c364",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "The new GreymaneDisengageHeroicUseModifyCooldown keeps the GreymaneNotInWorgenForm validator and sets Disengage's cooldown to Fraction Cooldown=1, which is its normal cooldown (5 seconds, or 4 with Running Wild), the same values the old switch hardcoded."
+      },
+      {
+        "item": "V2",
+        "verdict": "gameplay",
+        "text": "Greymane's Eyes in the Dark safety cloak is now removed whenever the Stealth from Disengage ends, including when it is broken early, so the safety cloak can no longer outlast the Stealth.",
+        "basis": "GreymaneDisengageEyesInTheDark FinalEffect changed from RemoveHoldFireBehavior to GreymaneDisengageEyeInTheDarkRemoveSet, which adds a CEffectRemoveBehavior for GreymaneDisengageEyesInTheDarkDecloakSafety. If the Stealth ends within the safety's 0.625s window, the safety is cut short."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2366,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1537,
+    "output_tokens_details": {
+      "thinking_tokens": 1153
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.020158,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksqyTtbq8mtFEFg5gRA",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

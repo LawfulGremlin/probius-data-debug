@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "06deab6090b657bf7597f653bec1df82136295a99ca27bbe3b9620eee4a6eb6f",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "202f649ba0e5e792f3d5aad883ae05aaec0074c704cd95fe7806bf7b389ec924",
+  "output": {
+    "items": [
+      {
+        "subject": "Adhesive Petroleum",
+        "kind": "unclear",
+        "text": "The 35% bonus Basic Attack damage against enemies standing in an Ignited Oil Spill now also requires Blaze to have the Adhesive Petroleum talent. Before, it only required the target to carry the Adhesive Petroleum damage debuff. The 35% value is unchanged. Whether this alters play depends on whether that debuff can be applied without the talent, and the data seen so far does not show this.",
+        "basis": "E32: FirebatWeaponDamage MultiplicativeModifierArray[1] (Modifier 0.35, Crit 1) validator changed from FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior to FirebatWeaponAdhesivePetroleumCombine. E33: the combine is And(FirebatHasOilSpillAdhesivePetroleumTalent, FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior). The old validator is a CValidatorUnitCompareBehaviorCount, true when the target has at least 1 FirebatOilSpillAdhesivePetroleumAttackDamageBehavior. The talent validator is a CValidatorPlayerTalent on the Caster for FirebatOilSpillAdhesivePetroleum. Which effects apply the behavior, and whether they are gated by the talent, is not shown.",
+        "entries": [
+          "E32",
+          "E33"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "FirebatOilSpillAdhesivePetroleumAttackDamageBehavior",
+            "mode": "references"
+          },
+          {
+            "id": "FirebatOilSpillAdhesivePetroleumAttackDamageBehavior",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4849,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1082,
+    "output_tokens_details": {
+      "thinking_tokens": 471
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.020693,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksg34uCh22DyV1ewck4",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "4a514ae089921ddc426e31e43187bf0f56c51e7fad6db3d7fd4c42d9510cca98",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ceebab459965c19166997f46a48e79de2324946ebb95584e8e7d9a67a91f997f",
+  "output": {
+    "items": [
+      {
+        "subject": "Tyrant Maw",
+        "kind": "gameplay",
+        "text": "The damage bonus from Tyrant Maw now applies only to the initial impact damage of Devouring Maw. The damage over time (94 per second) no longer receives the bonus. Previously the talent increased both the impact damage and the damage over time by 50%.",
+        "basis": "E65 removes the six AttributeFactor modifications (value 0.5 for Creep, Minion, Structure, Summoned, Merc and Heroic) on DevouringMawSustainedDamage. In the new data DevouringMawSustainedDamage has only the PackInstinct modifier, with no TyrantMaw modifier. ZagaraHasTyrantMaw is referenced only by the Devouring Maw button tooltip and by DevouringMawImpactDamage, which now has a TyrantMaw multiplicative modifier ($ZagaraTyrantMawModifier). The value of that modifier is not shown, so the 50% impact bonus is taken from the talent tooltip. The impact-damage AttributeFactor removals in E65 appear to be replaced by this modifier, and the Chance=1 modification on DevouringMawApplyTyrantMawDebuff is unchanged.",
+        "entries": [
+          "E65"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says Devouring Maw deals 50% more damage, with no restriction. The data applies the Tyrant Maw bonus only to the impact damage; the damage over time gets no bonus."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6017,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1423,
+    "output_tokens_details": {
+      "thinking_tokens": 906
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.026439,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksLd8xfoW18MfnCYmS8",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

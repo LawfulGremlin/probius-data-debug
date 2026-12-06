@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "genKey": "61f4d9480c6c1f560ec99c3ec06a52a90acda614d4868296d13eed288aaf6531",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "70321303a9ac23a616ed03ca933cfe11546c4353552594aafa2e22ccd955229c",
+  "output": {
+    "items": [
+      {
+        "subject": "Incendiary Elixir",
+        "kind": "gameplay",
+        "text": "Each enemy Hero hit by Gilnean Cocktail's explosion now increases its explosion damage by 30 instead of 25.",
+        "basis": "GreymaneGilneanCocktailIncendiaryElixirQuestIncrementModification: EffectArray value for GreymaneGilneanCocktailSpreadDamage AmountArray changed 25 -> 30.",
+        "entries": [
+          "E40"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Darkflight",
+        "kind": "gameplay",
+        "text": "When Darkflight's cooldown is set while Greymane is mounted, it now uses the ability's full current cooldown instead of a fixed 5 seconds. With Running Wild, the cooldown there is now 4 seconds instead of 5.",
+        "basis": "GreymaneDarkflightMountModifyCooldown: Cost CooldownTimeUse=5 replaced by Fraction Cooldown=1 (CooldownOperation Set). Base cooldown is 5, so this only differs when the cooldown is modified, e.g. Running Wild -1s. This assumes the fraction applies to the modified cooldown.",
+        "entries": [
+          "E39"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Go for the Throat",
+        "kind": "internal",
+        "text": "The cooldown that Go for the Throat puts on Disengage is now set through a single effect. The result is the same: Disengage goes on its normal cooldown, 5 seconds, or 4 with Running Wild.",
+        "basis": "CEffectSwitch GreymaneDisengageHeroicUseSwitch and the two fixed-time effects (CooldownTimeUse 5 and 4) were removed. They were replaced by GreymaneDisengageHeroicUseModifyCooldown with the same validator GreymaneNotInWorgenForm and Fraction Cooldown=1. The cast sets E41 and E42 point to the new effect. Equivalent assuming the fraction uses the Running Wild-adjusted cooldown.",
+        "entries": [
+          "E41",
+          "E42",
+          "E43",
+          "E44",
+          "E45",
+          "E46"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Eyes in the Dark",
+        "kind": "unclear",
+        "text": "When the Stealth from Disengage ends, a Decloak Safety behavior is now also removed. The data does not show what that behavior does.",
+        "basis": "GreymaneDisengageEyesInTheDark FinalEffect changed from RemoveHoldFireBehavior to the new set GreymaneDisengageEyeInTheDarkRemoveSet. The set removes GreymaneDisengageEyesInTheDarkDecloakSafety and then applies RemoveHoldFireBehavior.",
+        "entries": [
+          "E37",
+          "E47",
+          "E48"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GreymaneDisengageEyesInTheDarkDecloakSafety",
+            "mode": "entry"
+          },
+          {
+            "id": "GreymaneDisengageEyesInTheDarkDecloakSafety",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Gilnean Roulette",
+        "kind": "unclear",
+        "text": "Cursed Bullet's damage no longer has a separate calculation when Gilnean Roulette is taken. It always uses the standard Cursed Bullet current-Health calculation. The numeric effect is not shown.",
+        "basis": "GreymaneCursedBulletDamagePercentDamage: the FlatModifierArray GilneanRoulette (validator GreymaneHasCursedBulletGilneanRoulette, accumulator GreymaneCursedBulletGilneanRouletteTalentCurrentHealthAccumulator) was removed. The GreymaneCursedBullet entry lost its validator GreymaneDoesNotHaveCursedBulletGilneanRoulette. Whether the two accumulators differed is unknown.",
+        "entries": [
+          "E38"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GreymaneCursedBulletCurrentHealthAccumulator",
+            "mode": "entry"
+          },
+          {
+            "id": "GreymaneCursedBulletGilneanRouletteTalentCurrentHealthAccumulator",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6476,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2389,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 924
+    }
+  },
+  "usd": 0.037006,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksUUz3aK24uqsYrgKPh",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

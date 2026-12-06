@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b847cc78a83dc9f5e939c82fe2557b9ffac3feea50732196799f26635af258eb",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "385448366b32b2c1a9c5df00a34e6e227393733d897dcea846bd216043ecf944",
+  "output": {
+    "items": [
+      {
+        "subject": "Gazlowe",
+        "kind": "gameplay",
+        "text": "Basic Attack damage increased from 100 to 105.",
+        "basis": "$GazloweHeroWeaponDamage 100 -> 105, used by CEffectDamage TinkerWeaponDamage Amount.",
+        "entries": [
+          "E244"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Gazlowe",
+        "kind": "gameplay",
+        "text": "Base Health increased from 2275 to 2375.",
+        "basis": "$GazloweHeroHealth 2275 -> 2375, used for HeroTinker LifeStart and LifeMax.",
+        "entries": [
+          "E245"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Gazlowe",
+        "kind": "gameplay",
+        "text": "Health regeneration increased from 4.74 to 4.94 per second.",
+        "basis": "$GazloweHeroHealthRegen 4.74 -> 4.94, used for HeroTinker LifeRegenRate.",
+        "entries": [
+          "E246"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Deth Lazor",
+        "kind": "gameplay",
+        "text": "Healing from damage dealt increased from 25% to 30%. Healing against enemy Heroes stays at 75%.",
+        "basis": "$GazloweDethLazorLeechAmount 0.25 -> 0.3 sets LeechFraction of DethLazorCharged1Damage. The hero modifier const -(0.75/leech - 1) gives 2 -> 1.5, so the hero leech is leech*(1+mod) = 0.75 in both builds.",
+        "entries": [
+          "E247"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Bomb Toss",
+        "kind": "gameplay",
+        "text": "No longer grants Xplodium Charge an additional charge. Instead, Xplodium Charge's cooldown is reduced by 3 seconds.",
+        "basis": "Removed the modifications Cost.Charge.CountMax +1 and Cost.Charge.HideCount -1 on TinkerXplodiumBomb. Added Cost.Charge.TimeUse -3 (the charge recharge time is shortened by 3 seconds).",
+        "entries": [
+          "E248"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4632,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1429,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 624
+    }
+  },
+  "usd": 0.023718,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksX9ZLExbHuHMoYWqSX",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

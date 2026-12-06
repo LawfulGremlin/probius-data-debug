@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e1bf5c21c500fe8a5b2c0fefdc01e4ce786b3ef2230ecc006f6a1469070818b4",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "e5b55b119f62bd42cc245f7cd20eda811dfd9ef57ba556c15e6b0af5739e5a98",
+  "output": {
+    "items": [
+      {
+        "subject": "Taste For Explosions",
+        "kind": "gameplay",
+        "text": "Frag Launcher hits on Heroes that are dead, in Stasis, or Invulnerable can now also count toward the Quest. Previously these hits were excluded.",
+        "basis": "CEffectModifyTokenCount JunkratFragLauncherTasteForExplosionsModifyQuestToken: removed ValidatorArray TargetNotDead, TargetNotStasis and TargetNotInvulnerable. TargetIsHero and NotStructure remain. Other validators on the calling effect or behavior are not shown.",
+        "entries": [
+          "E50"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3911,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 507,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 264
+    }
+  },
+  "usd": 0.013056,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksUfbWstqX4Gb9iLbZh",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

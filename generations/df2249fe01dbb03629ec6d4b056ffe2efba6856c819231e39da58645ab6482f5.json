@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "df2249fe01dbb03629ec6d4b056ffe2efba6856c819231e39da58645ab6482f5",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "f7e2cfff9f7007a71da68303a769ba10c7a84aa710be10a68f247b68935b6497",
+  "output": {
+    "items": [
+      {
+        "subject": "Massive Shove",
+        "kind": "unclear",
+        "text": "When a shove ends through its final cleanup, the check that runs on the shoved target is now also stopped. Previously it was only stopped when the shove ended by hitting terrain. While active, this check runs every 0.0625 seconds for up to 12.5 seconds and triggers the shove's terrain-collision handling. It now stops with the shove instead of possibly running on after it. What that handling does is not yet visible, so the player-visible result is unknown.",
+        "basis": "E208 adds EffectArray StukovMassiveShoveDestroyPlacementCheckPersistent to StukovMassiveShoveShovedBehaviorFinalSet. That effect destroys StukovMassiveShovePlacementCheckPersistent (TargetUnit, Count=1). The persistent has PeriodCount=200 and period 0.0625, so 200 x 0.0625 = 12.5 s, and its periodic effect is StukovMassiveShoveKnockbackHitChangedSetValidated. The persistent is created in StukovMassiveShoveImpactApplyCollisionCheckSet. The contents of the validated set, including whether its validator would still pass after the shove ends, are not seen.",
+        "entries": [
+          "E208"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StukovMassiveShoveKnockbackHitChangedSetValidated",
+            "mode": "entry"
+          },
+          {
+            "id": "StukovMassiveShoveKnockbackHitChangedSet",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4563,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 897,
+    "output_tokens_details": {
+      "thinking_tokens": 369
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.018271,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksidDnUvsC5EKQw6x5e",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

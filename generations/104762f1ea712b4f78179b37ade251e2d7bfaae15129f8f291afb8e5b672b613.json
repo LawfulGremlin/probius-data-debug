@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "genKey": "104762f1ea712b4f78179b37ade251e2d7bfaae15129f8f291afb8e5b672b613",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "998f1059268c74fc41e1047bc47e56c3bedb908538cd6854820db15417b607b8",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only LeechScoreArray[0] was removed from the locust damage effects. That array only controls which score statistic records the healing. LeechFraction of 0.2 and the other damage values are unchanged, so the healing itself is the same."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The only addition is a LeechScoreArray entry (SelfHealing, validated by SourceIsHero). It affects score statistics only. LeechFraction, LeechValidator and LeechRecipientArray are unchanged."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The talent's six AttributeFactor +0.2 modifications on each Stab effect (Creep, Merc, Structure, Minion, Summoned, Heroic) were removed. They are replaced by a MultiplicativeModifierArray entry of 0.2 gated on HasAbathurMasteryNeedlespine, on both AbathurSymbioteStabDamage and AbathurSymbioteStabDamageHivemind. The +20% bonus and the targets it applies to are the same, assuming the validator checks that the talent is taken."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3791,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 410,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.011738,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksqoJhQJ57icg6wVsNs",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

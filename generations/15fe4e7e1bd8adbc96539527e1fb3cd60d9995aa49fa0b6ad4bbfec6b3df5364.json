@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "genKey": "15fe4e7e1bd8adbc96539527e1fb3cd60d9995aa49fa0b6ad4bbfec6b3df5364",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "7cd73ba8344549e08b47f1a536ffee3e8ff3937fd34b91c00e9f9734b43fff64",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "The Dark Heart's chase-Marked-target effect set no longer includes the effect that searches for a Marked target to detonate on. No other data entry refers to that search effect any more, so it is no longer triggered from the catalog data. Whether the detonation is now handled by the remaining tracker effect or by script, or has changed, is not visible in these lines.",
+        "basis": "CEffectSet XalatathChaseMarkedTargetSet drops EffectArray XalatathShadowMarkUnitTrackerDetonationSearch and keeps XalatathShadowMarkUnitTrackerEnum. A references lookup on XalatathShadowMarkUnitTrackerDetonationSearch returns no entries in the new build, so the effect is orphaned in the catalog. Galaxy script use cannot be ruled out.",
+        "entries": [
+          "E323"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathShadowMarkUnitTrackerEnum",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathChaseMarkedTargetSet",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathShadowMarkUnitTrackerDetonationSearch",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4539,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 867,
+    "output_tokens_details": {
+      "thinking_tokens": 429
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.017923,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksouD6q6iTsSvwwg2Dt",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

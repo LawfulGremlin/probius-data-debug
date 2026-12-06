@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "genKey": "8f4f5f1d072287e63f22d08fd12cf5e509b6d92ac509cc5f7d1ebf20ec425f33",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "26abb043e6690a423c1d88d49d1846ed11c81b191aa13ad00bba29e989e1e9aa",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "Void Eruption now uses a rebuilt version of the ability. The new version still costs 80 Mana, has a 75 second cooldown and a range of 500, and can be cancelled while channelling. Its flight and explosion damage still gain +4% per level. The per-tier damage effects, including those of Harbinger's Consumption's orbiting orbs, are replaced by one flight damage effect and one explosion damage effect. The data seen so far does not show whether the damage, size, timing or any other behaviour changed.",
+        "basis": "E330: HeroAbilArray Abil XalatathVoidEruption -> XalatathVoidEruptionV2 (Button unchanged). The LevelScalingArray for XalatathVoidEruption drops the FinalDamageTier1-4, FlightDamageTier1-4 and OrbitalEruption tier 1-4 entries, and adds XalatathVoidEruptionV2FlightDamage and XalatathVoidEruptionV2ExplosionDamage (Value 0.04). The new CAbilEffectTarget XalatathVoidEruptionV2 has Cost Energy 80, Cooldown TimeUse 75, Range 500 and Channel cancelable. These match the current tooltip (cooldown 75, mana 80). The explosion damage Amount is the constant $XalatathVoidEruptionV2ExplosionDamage plus an accumulator, and its value is not shown. The old ability's values are not available for comparison.",
+        "entries": [
+          "E330"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruption",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruptionV2FlightDamage",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruptionV2ExplosionDamageAccumulator",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 9663,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1297,
+    "output_tokens_details": {
+      "thinking_tokens": 648
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.032471,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksnu8rgP86v2mHj8mpf",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

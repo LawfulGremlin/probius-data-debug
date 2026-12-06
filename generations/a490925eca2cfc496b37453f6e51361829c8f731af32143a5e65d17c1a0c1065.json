@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a490925eca2cfc496b37453f6e51361829c8f731af32143a5e65d17c1a0c1065",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "d008ca18dc27f1080647464a33adf5ae7a231a68a42b152575f7f057b2456624",
+  "output": {
+    "items": [
+      {
+        "subject": "Gilnean Roulette",
+        "kind": "gameplay",
+        "text": "Cursed Bullet no longer deals less damage when Gilnean Roulette is taken. With the talent, it previously dealt 30% of the target's current Health (capped at 1095.3 damage). It now deals the standard 35% (capped at 1277.85 damage).",
+        "basis": "E38 GreymaneCursedBulletDamagePercentDamage: the GilneanRoulette FlatModifierArray (validator GreymaneHasCursedBulletGilneanRoulette, accumulator GreymaneCursedBulletGilneanRouletteTalentCurrentHealthAccumulator) was removed. The GreymaneCursedBullet array lost its validator GreymaneDoesNotHaveCursedBulletGilneanRoulette, so it always applies. Looked-up accumulators: the Roulette one has Ratio 0.3 and MaxAccumulation 1095.3; the base one has Ratio 0.35 and MaxAccumulation 1277.85. Both use VitalType Life, UnitSource Target.",
+        "entries": [
+          "E38"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4664,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 769,
+    "output_tokens_details": {
+      "thinking_tokens": 358
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.017193,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksgKmFNQN6dapZ2za7F",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

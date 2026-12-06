@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "genKey": "fac00ae306803ffd16814e1946f9016505556df82e5ca65cf7aacf9d29603d3e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "958fdf6843125c4e733597c86b0f1c310b685102828c936a0819df997307b1dd",
+  "output": {
+    "items": [
+      {
+        "subject": "Cleansing Flame",
+        "kind": "unclear",
+        "text": "While Alexstrasza is under the Cleansing Flame caster effect, Cleansing Flame and its Dragonqueen version are no longer listed as abilities that stay enabled. The caster effect is applied to Alexstrasza while she is in the air, and it takes the stasis-removed state from its parent (untargetable, no combat, no collision, air plane). It is still not shown whether the parent disables abilities, so it is unconfirmed whether Cleansing Flame can still be used or cancelled during the channel. Dragonqueen's morph ability stays enabled.",
+        "basis": "E4 CBehaviorBuff AlexstraszaCleansingFlameCasterBehavior (parent StormStasisRemoved): removed AbilLinkEnableArray AlexstraszaCleansingFlame and AlexstraszaCleansingFlameDragonqueen; AlexstraszaDragonqueenDragonMorph kept. StormStasisRemoved sets only StateFlags and PlaneDelta Air; it has no ability-disabling field of its own, so any disable would come from its parent StormStasisIceBlock, which was not provided. Other entries that reference the behavior (apply, remove, validators, On Ruby Wings talent) only apply, remove or check it and did not change.",
+        "entries": [
+          "E4"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormStasisIceBlock",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7810,
+    "cache_creation_input_tokens": 1748,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1748
+    },
+    "output_tokens": 1081,
+    "output_tokens_details": {
+      "thinking_tokens": 567
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.033422,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksLKoAyJe8jwp5gtooo",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

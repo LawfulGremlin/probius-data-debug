@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ae42a1b722a65e83003c04fe0b6243c302df743af8662f28b5b5f9e2c6fec201",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "28dc6037e9335ae984d05b65fa08bcc98e708d83c6f0213028462e7fbaa62a54",
+  "output": {
+    "items": [
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The Dark Heart's detonation no longer creates the Unstable Core pool of void flames through its old direct effect, and no other data in the new build uses that effect any more. The detonation now first checks that the Dark Heart is alive and has no suicide delay, and it then also updates the Void Adept token and applies a suicide delay to the Dark Heart. The pool's damage effect was renamed in the level scaling, which still gives 4% per level. The data does not show where the pool is now created. It is likely moved to the Dark Heart's removal handling, but this is unconfirmed, so the talent's behaviour cannot be said to have changed.",
+        "basis": "E321: EffectArray XalatathUnstableCoreCreateUnit and TargetLocationType UnitOrPoint removed from XalatathDarkHeartRitualDetonateSet; added validators TargetNotDead and XalatathDarkHeartRitualTargetDoesNotHaveSuicideDelay and effects XalatathVoidAdeptTalentModifyToken and XalatathDarkHeartApplySuicideDelay. Lookup: no entries refer to XalatathUnstableCoreCreateUnit in the new build. E330: level scaling entry XalatathUnstableCoreFireDamage -> XalatathUnstableCoreDamage (Value 0.04, unchanged). The new creation point of the pool is not visible.",
+        "entries": [
+          "E321",
+          "E330"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreDamage",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartApplySuicideDelay",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 9126,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1534,
+    "output_tokens_details": {
+      "thinking_tokens": 915
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.033767,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksn4rUZaWQMLMreaVVB",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

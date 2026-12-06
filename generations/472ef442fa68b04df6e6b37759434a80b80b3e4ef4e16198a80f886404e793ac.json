@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "genKey": "472ef442fa68b04df6e6b37759434a80b80b3e4ef4e16198a80f886404e793ac",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "17c9a4edbe46adb72f2bf22c6a408dcba27d8de6cdabfec905cad63a8fed5d24",
+  "output": {
+    "verdict": "uncertain",
+    "explanation": "The new value matches: the data sets MedivhPortalRavenFamiliarImpactDamage Amount to 98, and the bullet also says 98. The old value does not match. The data shows 114 and the bullet says 121. The ratio 121/114 is about 1.061, which is not a clean factor, and the same factor would also change the new value. A second damage effect, a scaling or level-bonus entry, or an intermediate build could explain the gap. I am asking for the references to the effect to check for another source of 121 before I call it a conflict.",
+    "lookups": [
+      {
+        "id": "MedivhPortalRavenFamiliarImpactDamage",
+        "mode": "references"
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 317,
+    "cache_creation_input_tokens": 641,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 641
+    },
+    "output_tokens": 671,
+    "output_tokens_details": {
+      "thinking_tokens": 439
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.009908,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chkt6EVAd3eneqHuH5kLb",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

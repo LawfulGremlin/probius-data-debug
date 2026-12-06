@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7b15b0326b9728ff3f7df8498b746b9448b61dce8e1fd987e078558d93e5ed23",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1fbd62e84c0993f9cd7c483924cc339bd1544838816aded0764dff872afdc4dd",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Void Eruption has been rebuilt as a new version of the ability. The orb can be charged for up to 2.25 seconds and can't be released before 0.25 seconds have passed. It travels 16.5 range, starting 3.5 in front of Xal'atath, and takes 2.25 seconds to reach the end of its path. While flying, its radius grows from 1 to 4 with charge. Contact damage is dealt every 0.25 seconds. The base is 81.25 per hit (325 per second) and grows by up to 80% with charge, to 146.25 per hit. The explosion deals 320 base damage and grows by up to 110% with charge, to 672. Left-clicking while channeling launches the orb early. Cooldown (75 seconds) and mana cost (80) are unchanged.",
+        "basis": "Hero ability array, talent Abil, unit AbilArray, card layout and level scaling now point to XalatathVoidEruptionV2 and XalatathVoidEruptionV2Cancel. The V2 ability has Energy 80 and Cooldown 75. Constants: MaxChannelTime 2.25, MinChannelTime 0.25, MissileTravelDistance 16.5, ChargeForwardOffset 3.5, TimeToReachDestination 2.25, so speed is (16.5-3.5)/2.25 = 5.78. FlightMinRadius 1, FlightMaxRadius 4. FlightMinDamagePerSecond 325 / (1/0.25) = 81.25 per hit. FlightChargeMaximumDamageBonus 0.80 gives 81.25*1.8 = 146.25. ExplosionDamage 320. ChargeMaximumDamageBonus 1.1 gives 320*2.1 = 672. Token accumulators scale damage and radius, with token count floor(2.25/0.0625) = 36. The Cancel ability has a 0.5 s cooldown. Level scaling entries for the old Tier1-4 flight and final damage effects and the Orbital Eruption tiers were removed, and V2 entries for flight and explosion damage were added at 4% per level. The V2 damage effects themselves are not shown, so the claim that the bonuses are multiplicative on the stated base values is a reading of the accumulators. The old build's values are not in the data, so the old numbers are not stated.",
+        "entries": [
+          "E331",
+          "E338",
+          "E330",
+          "E409",
+          "E411",
+          "E413",
+          "E414",
+          "E415",
+          "E416",
+          "E417",
+          "E418",
+          "E419",
+          "E420",
+          "E424",
+          "E438",
+          "E439",
+          "E440",
+          "E441",
+          "E445",
+          "E447",
+          "E448",
+          "E449",
+          "E455",
+          "E456",
+          "E457",
+          "E458",
+          "E459",
+          "E460",
+          "E461",
+          "E463",
+          "E464",
+          "E465",
+          "E466",
+          "E467",
+          "E468"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says the orb reaches maximum size after 2 seconds and that charging increases contact damage up to 81 and explosion damage up to 320. The data has a 2.25 second maximum channel. It has 81.25 contact damage and 320 explosion damage as the base, growing by up to 80% and 110% with charge."
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "unclear",
+        "text": "Xal'atath's Health regeneration is no longer a fixed 2.6484 on her unit. It now reads from a constant, and her regeneration is no longer listed for the 4% per level scaling. The constant's value is not shown, so the net effect on regeneration is not known.",
+        "basis": "HeroXalatath LifeRegenRate changed from 2.6484 to $XalatathLifeRegen. The level scaling modification for HeroXalatath LifeRegenRate (0.04) was removed from the hero's scaling list. Whether the constant is 2.6484 and whether scaling moved elsewhere are not visible.",
+        "entries": [
+          "E338",
+          "E330"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathLifeRegen",
+            "mode": "entry"
+          },
+          {
+            "id": "$XalatathLifeRegen",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "The Dark Heart Ritual's bonus detonation damage effect is no longer scaled by 4% per level through its level scaling entry. Unstable Core's pool damage level scaling now points to a renamed effect. The data given does not show whether the damage values changed.",
+        "basis": "In the hero's level scaling for XalatathDarkHeartRitual, the modification of XalatathDarkHeartDetonateBonusDamage Amount (0.04) was removed, and XalatathUnstableCoreFireDamage was replaced by XalatathUnstableCoreDamage with the same 0.04. Whether the effects were merged, replaced or renamed is not visible in the given lines.",
+        "entries": [
+          "E330"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartDetonateBonusDamage",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathUnstableCoreDamage",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 18598,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4227,
+    "output_tokens_details": {
+      "thinking_tokens": 2522
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.079641,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkskRDmxsriNRmushrjp",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "6272e488a39904a550794815bd6d5a2d09341f9e3466ff8180a6a8464e795585",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "3f77fbef3b9ce88722eef2f921391fe8d9b40908ef13feb3c8042742080eff30",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Enemies damaged by the Dark Heart Ritual's damage link are now registered on a shared 'damaged unit' tracker used for summoned units, which is the same tracker the Dark Heart's damage link buff is tied to. The data seen so far does not show what that tracker does in gameplay, such as granting damage credit, tracking stats or triggering other effects.",
+        "basis": "E387 is a new CEffectAddTrackedUnit (parent StormSummonedUnitDamagedUnitTrackerAdd). The parent adds TrackedUnit=Target to behavior StormSummonedUnitDamagedUnitTracker. TrackerUnit is set from effect XalatathDarkHeartRitualApplyDamageLinkBuff, Value Target. E320 adds E387 to XalatathDarkHeartRitualDamageLinkImpactSet. The consumers of StormSummonedUnitDamagedUnitTracker are still unknown.",
+        "entries": [
+          "E320",
+          "E387"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitDamagedUnitTracker",
+            "mode": "references"
+          },
+          {
+            "id": "StormSummonedUnitDamagedUnitTracker",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5057,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 797,
+    "output_tokens_details": {
+      "thinking_tokens": 344
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.018259,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkspV82tLLxs3LXeKiMe",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

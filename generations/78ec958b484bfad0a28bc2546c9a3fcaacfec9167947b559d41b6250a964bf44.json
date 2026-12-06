@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "78ec958b484bfad0a28bc2546c9a3fcaacfec9167947b559d41b6250a964bf44",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "a1e98038949c68fd28e033746309cc2d1b17047a6573862d02d582b55d1b030f",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "A new effect was added that runs Void Volley's area search (the enemy-damaging impact area, which also briefly reveals the area for 0.75 seconds) at the location of the source unit. Nothing in the data refers to it yet, so it is not known whether or how it is used and what it changes in play.",
+        "basis": "Added CEffectCreatePersistent XalatathVoidVolley2AoESearchAtSourcePersistent (WhichLocation SourceUnit, InitialEffect XalatathVoidVolley2AoESearch). XalatathVoidVolley2AoESearch is a CEffectEnumArea (ImpactLocation TargetPoint, radius $XalatathVoidVolley2AoERadius, AreaArray effect XalatathVoidVolley2ImpactSet, enemy filter, RevealerParams Duration 0.75). Reference lookup shows no entries referring to the new effect, so it is currently unused in the given data.",
+        "entries": [
+          "E61"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4933,
+    "cache_creation_input_tokens": 1748,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1748
+    },
+    "output_tokens": 377,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.020628,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksLKrQAxQoayEbTemhW",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

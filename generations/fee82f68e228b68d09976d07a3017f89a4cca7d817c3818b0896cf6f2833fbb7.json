@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "fee82f68e228b68d09976d07a3017f89a4cca7d817c3818b0896cf6f2833fbb7",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "546cfdf0110439f45a7b08957aa1b1a5549da45ba6989c1c9a2f69ddfefc6b4c",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "While chasing a Marked target, the Dark Heart no longer runs the check that detonated it on the nearest enemy within 1 range of itself. That check, which affected at most 1 enemy, is no longer called from this effect set. The Dark Heart still moves toward the Marked target through the remaining tracker effect. The data seen so far does not show whether detonation is now triggered by the movement effect, by a behavior, or by script, or whether the detonation behavior has changed.",
+        "basis": "CEffectSet XalatathChaseMarkedTargetSet drops EffectArray XalatathShadowMarkUnitTrackerDetonationSearch and keeps XalatathShadowMarkUnitTrackerEnum. The removed CEffectEnumArea searched from SourceUnit with radius 1 and MaxCount 1, filtering out Self, Player, Ally and Neutral, and applied XalatathDarkHeartRitualDetonateOnMarkedSet. The kept enum XalatathShadowMarkUnitTrackerEnum applies XalatathDarkHeartMoveToMarkedTarget to tracked units. The only referrer of the chase set is XalatathChaseTargetSwitch, which still uses it when a Marked target is tracked. The search effect is now unreferenced in the catalog. Where the detonation set is triggered now still needs checking.",
+        "entries": [
+          "E323"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartRitualDetonateOnMarkedSet",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathDarkHeartMoveToMarkedTarget",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5491,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1016,
+    "output_tokens_details": {
+      "thinking_tokens": 424
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.021317,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkspVsS1MtjF1hL5Drqg",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

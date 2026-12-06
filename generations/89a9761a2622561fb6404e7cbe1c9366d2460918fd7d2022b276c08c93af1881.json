@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "genKey": "89a9761a2622561fb6404e7cbe1c9366d2460918fd7d2022b276c08c93af1881",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "857acd27399eb891d0de9b3b432b37436fdc6cf7d884e3db5f552583de9b1b1a",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "A new effect was added that runs Void Volley's area-of-effect search (the same search used when Void Volley projectiles detonate) from Xal'atath's own location. The data shown does not connect it to any ability or behaviour, so its effect on gameplay is not known.",
+        "basis": "New CEffectCreatePersistent XalatathVoidVolley2AoESearchAtSourcePersistent: WhichLocation SourceUnit, InitialEffect XalatathVoidVolley2AoESearch. The references to XalatathVoidVolley2AoESearch are this effect, XalatathVoidVolley2DetonateSet and XalatathVoidVolley2ContactDetonateSet, and the two sets run the search directly rather than through the new effect. No reference to the new effect itself has been seen yet.",
+        "entries": [
+          "E647"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidVolley2AoESearchAtSourcePersistent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5067,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 621,
+    "output_tokens_details": {
+      "thinking_tokens": 255
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.016519,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksq2haUiVEv1iSycoHj",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

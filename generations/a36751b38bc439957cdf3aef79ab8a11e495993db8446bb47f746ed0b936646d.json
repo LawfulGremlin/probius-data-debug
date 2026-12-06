@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a36751b38bc439957cdf3aef79ab8a11e495993db8446bb47f746ed0b936646d",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "ffccf10571ec0b1000c68ac4e1679fc3fa74026b99103c68cc390b930162b00c",
+  "output": {
+    "items": [
+      {
+        "subject": "Underking",
+        "kind": "internal",
+        "text": "Underking's +100% Burrow Charge damage is now applied through a damage modifier on Burrow Charge instead of per-target-type damage factors set by the talent. The listed values show no change to the bonus.",
+        "basis": "E6 removes seven FlatModification entries setting AnubarakBurrowChargeDamage AttributeFactor[Creep/Tower/Minion/Merc/Structure/Heroic/Summoned] to 1.0. E5 adds MultiplicativeModifierArray 'Underking' with Modifier=1 on AnubarakBurrowChargeDamage, validated by AnubarakHasAnubarakMasteryUnderkingBurrowCharge. Modifier 1 matches the tooltip's +100% damage, so I read this as the same behaviour moved. This rests on engine semantics, not on a stated value.",
+        "entries": [
+          "E5",
+          "E6"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4210,
+    "cache_creation_input_tokens": 1644,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1644
+    },
+    "output_tokens": 926,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 581
+    }
+  },
+  "usd": 0.024256,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksH7G2evK8eHZ1w3gpa",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

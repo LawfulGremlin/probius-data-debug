@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "33625fc9715b0932315bfd39b6a3a5d6dd72e4b3aa61d38d57bf942b350440a9",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "52f9460629ffb9e1b3e18064f8149d8a853f8be646e1638e29f388975bf5d6dd",
+  "output": {
+    "items": [
+      {
+        "subject": "Shadow Mark",
+        "kind": "unclear",
+        "text": "Shadow Mark's impact is now applied in two overlapping areas instead of one switch that picked either the center or the outer effect. Enemies in the center now take the outer-area effects (damage and reveal) and the center effects (damage, mark application, reveal). Previously they received only the center effects. Whether the damage numbers change is not yet known, because the old center damage is not visible.",
+        "basis": "E324: AreaArray XalatathShadowMarkImpactSwitch (radius $XalatathShadowMarkOuterImpactRange) replaced by XalatathShadowMarkInnerImpactSet (radius $XalatathShadowMarkInnerImpactRange) plus XalatathShadowMarkOuterImpactSet (radius $XalatathShadowMarkOuterImpactRange). The old switch chose InnerImpactSet if XalatathShadowMarkTargetIsInInnerArea, otherwise OuterImpactSet (the default), so a target got exactly one set. Now a target inside the inner radius is also inside the outer radius and gets both. The inner set holds the first-part and second-part mark sets, RemoveCasterBehavior, ApplyAbilityImpactReveal and XalatathShadowMarkInnerDamage. The outer set holds RemoveCasterBehavior, XalatathShadowMarkOuterDamage and ApplyAbilityImpactReveal. The tooltip's 65 damage plus an additional 130 in the center fits the new stacking, but the values of the two damage effects are needed to tell whether the center total changed.",
+        "entries": [
+          "E324"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathShadowMarkInnerDamage",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathShadowMarkOuterDamage",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5537,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1282,
+    "output_tokens_details": {
+      "thinking_tokens": 638
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.024069,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksocyYE484mxAKLSWwJ",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

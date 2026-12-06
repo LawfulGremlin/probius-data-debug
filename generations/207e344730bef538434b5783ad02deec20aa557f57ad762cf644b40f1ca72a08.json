@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "207e344730bef538434b5783ad02deec20aa557f57ad762cf644b40f1ca72a08",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "78ea540b70a3b4d5d74d24043e3935b7b006456ab49daf6f6374c6f6d498f439",
+  "output": {
+    "items": [
+      {
+        "subject": "Once Again the First Time",
+        "kind": "gameplay",
+        "text": "Echo damage after completing the quest increased from 50% to 55%.",
+        "basis": "CEffectDamage ChromieSandBlastPastAndFutureMeDamage, MultiplicativeModifierArray OnceAgainTheFirstTime Modifier changed from -0.5 to -0.45. This is a reduction of the parent Sand Blast damage, so 1-0.5=50% becomes 1-0.45=55%. This matches the current tooltip.",
+        "entries": [
+          "E9"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3708,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 437,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 216
+    }
+  },
+  "usd": 0.01195,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksHYGS127AFip7hyTjU",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

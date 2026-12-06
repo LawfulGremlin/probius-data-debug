@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d6dc68339f9c8c0a8cc9ae58bbefb6e1d99ef337cc0a333cbd25097708af7b6e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1d9a0105478c6051aadc73a7313d9197fd21529167ffd5ea83122bb7c289a7e5",
+  "output": {
+    "items": [
+      {
+        "subject": "Heavy Casters",
+        "kind": "unclear",
+        "text": "The effect that removes Push Off's scan persistent no longer specifies the caster's position as the place it searches. It still looks for 1 persistent within a 1.25 radius, owned by the caster. Nothing in the unchanged data refers to this effect, so it is not shown whether it is used in play or what the search location becomes.",
+        "basis": "CEffectDestroyPersistent LucioPushOffHeavyCastersDestroySearchPersistent: removed <WhichLocation Value=\"CasterUnit\" />; Effect LucioPushOffScanPersistent, Count 1, Radius 1.25 and RequireCaster Caster are unchanged. The target scan persistent is created at CasterUnit with 6 periods of 0.0625 s and a final effect LucioPushOffHeavyCastersRemoveMarker. No entry in the unchanged data references the destroy effect, and the default location is not known.",
+        "entries": [
+          "E60"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "LucioPushOffScanPersistent",
+            "mode": "references"
+          },
+          {
+            "id": "LucioPushOffHeavyCastersRemoveMarker",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4133,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1102,
+    "output_tokens_details": {
+      "thinking_tokens": 677
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.019461,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksgeYr3FrPJV4QrEJ3P",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

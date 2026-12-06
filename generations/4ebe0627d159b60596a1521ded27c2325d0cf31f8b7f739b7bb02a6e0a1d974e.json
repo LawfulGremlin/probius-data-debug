@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "4ebe0627d159b60596a1521ded27c2325d0cf31f8b7f739b7bb02a6e0a1d974e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "c806a5509867466dfa946d6e1e6d1e3c858bb27ba08a3f3272dc58fcb9f7b5fd",
+  "output": {
+    "items": [
+      {
+        "subject": "Relentless Whispers",
+        "kind": "unclear",
+        "text": "Relentless Whispers now carries a data modification that adds 0.75 to the Basic Attack damage fraction of Void Step's charge weapon buff. Void Step's tooltip entry for the talent and a talent-check validator already existed, so the earlier behaviour may have been implemented elsewhere. The data seen so far doesn't show whether the effective bonus changed or whether the old mechanism still applies as well.",
+        "basis": "E336 adds an AbilityModificationArray entry (FlatModification, Behavior XalatathVoidStepChargeWeaponBehaviorBuff, Modification.DamageDealtFraction[Basic], +0.75). References to XalatathPummelingStep are only the Void Step button tooltip appender, the hero entry and validator XalatathHasXalatathPummelingStepTalent. How that validator is used, and the base value of the buff's fraction, are not shown.",
+        "entries": [
+          "E336"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidStepChargeWeaponBehaviorBuff",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathHasXalatathPummelingStepTalent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6550,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 967,
+    "output_tokens_details": {
+      "thinking_tokens": 533
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.022945,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksj8omdJq5uSMtWJf5t",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

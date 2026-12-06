@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a51fec10057faa9a98e842109e2e18201d3d13c9fa788a1d82bdb0a715020856",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "fd5f454400ee5e6d441594dc0c4c3e384d0dd7342fd7b54863f5cc34120a1b20",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Step",
+        "kind": "gameplay",
+        "text": "Basic Attack damage bonus per teleport increased from 10% to 15%.",
+        "basis": "$XalatathVoidStepWeaponBonus 0.10 -> 0.15, used as DamageDealtFraction[Basic] of XalatathVoidStepChargeWeaponBehaviorBuff.",
+        "entries": [
+          "E43"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Shadow Mark",
+        "kind": "gameplay",
+        "text": "Center damage increased from 120 to 130, and the outer damage from 60 to 65.",
+        "basis": "$XalatathShadowMarkInnerDamage 120 -> 130; $XalatathShadowMarkOuterDamage = inner / 2, so 60 -> 65.",
+        "entries": [
+          "E44"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Quest: the Void Volley damage bonus per stack reduced from 1% to 0.75%.",
+        "basis": "$XalatathVoidVolleyTalentQuestDamageBonusPerStack 0.01 -> 0.0075, used as the Scale of XalatathVoidVolleyTalentDamageAccumulator.",
+        "entries": [
+          "E45"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "Reworked how the Dark Heart detonates. A persistent controller now cancels into a detonation when a Shadow Marked enemy is in range. The detonation can no longer trigger repeatedly on the same Dark Heart, and it now also counts toward Void Adept's progress. The separate detonation search from Shadow Mark's chase effect was removed.",
+        "basis": "Added XalatathDarkHeartRitualControllerPersistent (CancelEffect = DetonateSet, ExpireDelay = lifetime, PeriodicValidator = NoMarkedTargetsInRange) to SpawnSet. DetonateSet gains validators TargetNotDead and TargetDoesNotHaveSuicideDelay, plus effects VoidAdeptTalentModifyToken and ApplySuicideDelay. The tracker detonation search was removed from XalatathChaseMarkedTargetSet. The exact trigger conditions are read from the validators and may differ in practice.",
+        "entries": [
+          "E47",
+          "E48",
+          "E50",
+          "E57",
+          "E58",
+          "E59",
+          "E60"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartRitualApplyChasingController",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathShadowMarkUnitTrackerDetonationSearch",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathDarkHeartDetonateMissileSuicideDelay",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The effect that creates the Unstable Core void flames pool was removed from the Dark Heart detonation effect set. It is not shown whether the pool is now created elsewhere.",
+        "basis": "XalatathDarkHeartRitualDetonateSet no longer contains EffectArray XalatathUnstableCoreCreateUnit; TargetLocationType UnitOrPoint was also removed.",
+        "entries": [],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The detonation's vision reveal now lasts 0.75 seconds, up from 0.5. The detonation area now also includes the primary target.",
+        "basis": "XalatathDarkHeartRitualDetonateSearchArea: RevealerParams Duration 0.5 -> 0.75; ExcludeArray Target removed.",
+        "entries": [
+          "E49"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Anchored Core",
+        "kind": "cosmetic",
+        "text": "The Dark Heart's detonation impact visual now triggers from the detonation search area and scales with Anchored Core's +25% radius.",
+        "basis": "Actor XalatathDarkHeartRitualInitialImpact trigger moved from DetonationImpactSet.Start to DetonateSearchArea.Start; Anchored Core added a Scale x1.25 modification for this actor.",
+        "entries": [
+          "E46",
+          "E51"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Time for the orb to reach its destination increased from 2 to 2.25 seconds, so it travels more slowly. The minimum contact damage rate was reduced from 360 to 325 per second, which is 90 to about 81 per 0.25 seconds.",
+        "basis": "$XalatathVoidEruptionV2MissileTimeToReachDestination 2 -> 2.25 (missile speed = distance / time, orbit revolution period also uses it). $XalatathVoidEruptionV2FlightMinDamagePerSecond 360 -> 325, and the per-tick damage scales with it. Per-tick figures use the tooltip's 0.25 s interval: 360*0.25 = 90, 325*0.25 = 81.25.",
+        "entries": [
+          "E53",
+          "E55"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "cosmetic",
+        "text": "The flight warning area is now more transparent (opacity 0.6 to 0.15).",
+        "basis": "$XalatathVoidEruptionV2FlightWarningAreaOpacity 0.6 -> 0.15, used by SetOpacity on the warning area actors.",
+        "entries": [
+          "E54"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "internal",
+        "text": "No gameplay change; the stored number format was normalized.",
+        "basis": "Values -3.5 -> -3.500000 in the talent modifications, the same numeric value.",
+        "entries": [
+          "E52"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "cosmetic",
+        "text": "The ground impact visual now triggers from the area search of the Void Volley impact instead of the detonate sets.",
+        "basis": "Actor XalatathVoidVolleyGroundImpact: triggers on Void Volley2 DetonateSet and ContactDetonateSet replaced by XalatathVoidVolley2AoESearch.Start; At Effect.",
+        "entries": [
+          "E56"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "A new effect was added that runs Void Volley's area search at the source unit's location. It is not shown where it is used or what it changes.",
+        "basis": "Added CEffectCreatePersistent XalatathVoidVolley2AoESearchAtSourcePersistent (WhichLocation SourceUnit, InitialEffect XalatathVoidVolley2AoESearch). No visible reference in the given lines.",
+        "entries": [
+          "E61"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidVolley2AoESearchAtSourcePersistent",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidVolley2AoESearch",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 10177,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4199,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1639
+    }
+  },
+  "usd": 0.062508,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksJHfdAfviw63eya26e",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

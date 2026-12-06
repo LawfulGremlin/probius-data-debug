@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "66136218a6ebd2fcc323362733790e38627963752c30013dccda017d982303c5",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "070f53335cda9174d18f6275d92afd36a8c2582a41590d46b60fe16261d13a46",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The old talent modifications added +0.5 AttributeFactor for Creep, Tower, Minion, Merc, Structure, Heroic and Summoned on RagnarosBlastWaveDamage. The new MultiplicativeModifierArray entry adds Modifier 0.5 behind a Caster talent validator for RagnarosBlastWaveEngulfingFlame. Both give +50% damage to the same targets when the caster has the talent, so the effect is unchanged."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Changing which tooltip the stack counter shows in the interface is a UI-only change and does not affect any game rules."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1754,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1559,
+    "output_tokens_details": {
+      "thinking_tokens": 1305
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.019154,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chkss4tbinVLPGUSjP8s1",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "1019d5bd691f4ec2d263876e6382e9acfd574df0d3923e2e1393e79384f6530a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "670a76efcb15b5fcb7321a43609b4e29ea5e327bc558568dd207b2f85c44b8da",
+  "output": {
+    "items": [
+      {
+        "subject": "Shadow Mark",
+        "kind": "unclear",
+        "text": "Shadow Mark's impact now applies two overlapping areas instead of a single choice between the center and the outer area. Enemies in the center are now hit by both the outer-area effects (outer damage, reveal) and the center effects (center damage, mark application, reveal). Before, they received only the center effects. The center damage effect already adds the outer damage amount to its own (a 'Combine' modifier). If that combine is a plain addition, center targets now take the outer damage twice in total: once from the outer area and once folded into the center damage. The tooltip describes 65 damage plus an additional 130 in the center. Whether the center total changes depends on the constant values for center and outer damage, which are still not visible.",
+        "basis": "E324: AreaArray XalatathShadowMarkImpactSwitch (radius $XalatathShadowMarkOuterImpactRange) replaced by XalatathShadowMarkInnerImpactSet (radius $XalatathShadowMarkInnerImpactRange) plus XalatathShadowMarkOuterImpactSet (radius $XalatathShadowMarkOuterImpactRange). The old switch gave a target exactly one set. Now a target inside the inner radius is also inside the outer radius and gets both. The new-build entry XalatathShadowMarkInnerDamage has Amount=$XalatathShadowMarkInnerDamage and FlatModifierArray Combine Modifier=$XalatathShadowMarkOuterDamage. XalatathShadowMarkOuterDamage has Amount=$XalatathShadowMarkOuterDamage. If Combine adds the outer amount, center total = Inner + Outer (combine) + Outer (outer set) = Inner + 2*Outer. Before it was Inner + Outer. If the constant is negative or the tooltip's 130 is Inner alone, the result differs. Constant values are not given, so this stays open.",
+        "entries": [
+          "E324"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathShadowMarkInnerDamage",
+            "mode": "entry"
+          },
+          {
+            "id": "$XalatathShadowMarkOuterDamage",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5652,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1900,
+    "output_tokens_details": {
+      "thinking_tokens": 1148
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.030479,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkspNgaowqoumBv8U6AD",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

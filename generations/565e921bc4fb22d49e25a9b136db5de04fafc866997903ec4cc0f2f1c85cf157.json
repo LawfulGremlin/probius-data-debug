@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "genKey": "565e921bc4fb22d49e25a9b136db5de04fafc866997903ec4cc0f2f1c85cf157",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "372bba95f0fa74aea7f1678c1a919da36d65c1f369723db6c592989f75043e29",
+  "output": {
+    "items": [
+      {
+        "subject": "Pathfinder",
+        "kind": "unclear",
+        "text": "When the stealth granted by Pathfinder (Jumping over terrain with Cyber Agility) ends, an additional hidden behavior is now removed along with the existing hold-fire removal. What that behavior does for players is not shown in the given lines.",
+        "basis": "E34 FinalEffect of GenjiCyberAgilityPathfinderCloak changed from RemoveHoldFireBehavior to the new set GenjiCyberAgilityPathfinderCloakRemoveSet (E35), which runs GenjiCyberAgilityPathfinderCloakRemoveSafetyBehavior (E36, removes behavior GenjiCyberAgilityPathfinderCloakSafety) and then RemoveHoldFireBehavior. The Safety behavior's definition and who applies it are not in the given data.",
+        "entries": [
+          "E34",
+          "E35",
+          "E36"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GenjiCyberAgilityPathfinderCloakSafety",
+            "mode": "entry"
+          },
+          {
+            "id": "GenjiCyberAgilityPathfinderCloakSafety",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3722,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 603,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 193
+    }
+  },
+  "usd": 0.013638,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksUSZwVJut5cc8YW92G",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

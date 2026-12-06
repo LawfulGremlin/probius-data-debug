@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "genKey": "5bd88ecbf11bfec26c655b583e4b29dbb8254695fe7def64162a03ececc042d3",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "af26ffb26228b298e94c4cb5ff9af55d0b33ab0287054d1ff643497f51ce097d",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Engulfing Flame's Blast Wave bonus now applies as a single 50% modifier to all targets, instead of 50% for each matching target attribute such as Minion, Merc, Creep or Heroic.",
+        "basis": "The seven AttributeFactor[...] +0.5 modifications (Creep, Tower, Minion, Merc, Structure, Heroic, Summoned) were removed from the talent. RagnarosBlastWaveDamage gained one MultiplicativeModifierArray entry with Modifier 0.5 behind a caster-has-talent validator. Per-attribute bonuses stacked on targets with several attributes, and targets with none of those attributes got nothing. The new modifier applies once to every target, so damage can change for those cases."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1714,
+    "cache_creation_input_tokens": 560,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 560
+    },
+    "output_tokens": 1408,
+    "output_tokens_details": {
+      "thinking_tokens": 1128
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.019748,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksNmnvCMscph4AfQMWp",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

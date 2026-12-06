@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "genKey": "cd0cb2dc15acb6827bdab05772961775d1a01d7522b2c5795aaea5d445cd089c",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "199b255c0a71caff22e61759bc1b757c4862f99a9d10b5e9ed5c9ffb894a6cd1",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "Dark Heart detonation on Shadow Marked targets now comes from a dedicated check on the Dark Heart. It detonates when a Shadow Marked enemy is within 1 range of it. After detonating, the Dark Heart stops moving and is removed after 0.0625 seconds, and it cannot detonate again during that time. The detonation now also grants Void Adept quest progress. The separate detonation check on the Shadow Mark tracker was removed.",
+        "basis": "E57 adds XalatathDarkHeartRitualControllerPersistent to SpawnSet (E47), with ExpireDelay = $XalatathDarkHeartRitualLifetime, CancelEffect = DetonateSet and PeriodicValidator = NoMarkedTargetsInRange (E59). E59 counts 0 Shadow Marked enemies (XalatathShadowMarkTargetHasOwnDebuff) within Radius 1. I read this as: when the validator fails, the persistent is cancelled and DetonateSet fires. E48 gives DetonateSet the validators TargetNotDead and TargetDoesNotHaveSuicideDelay (E60). It also adds XalatathVoidAdeptTalentModifyToken and ApplySuicideDelay (E58). The suicide-delay buff has Duration 0.0625, SuppressMoving and FinalEffect XalatathDarkHeartDetonateMissileSuicide. E50 drops XalatathShadowMarkUnitTrackerDetonationSearch from XalatathChaseMarkedTargetSet. No other entry referenced it. It is unknown whether the Void Adept token effect was already applied elsewhere before, so the 'now also' progress claim is not certain. The cancel-on-validator-failure semantics are engine reading.",
+        "entries": [
+          "E47",
+          "E48",
+          "E50",
+          "E57",
+          "E58",
+          "E59",
+          "E60"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The Dark Heart's detonation effect set no longer directly creates the Unstable Core void flame pool. It is not shown whether the pool is now created elsewhere, for example by the new suicide effect, so Unstable Core may be unchanged or may no longer trigger on detonation.",
+        "basis": "E48 removes EffectArray XalatathUnstableCoreCreateUnit and TargetLocationType UnitOrPoint from XalatathDarkHeartRitualDetonateSet. The given lines do not show another reference to the creation effect.",
+        "entries": [
+          "E48"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathDarkHeartDetonateMissileSuicide",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidAdeptTalentModifyToken",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6714,
+    "cache_creation_input_tokens": 1748,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1748
+    },
+    "output_tokens": 2526,
+    "output_tokens_details": {
+      "thinking_tokens": 1510
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.04568,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksLKstNFdTsH6PdVfLW",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "genKey": "fa9dd6af99f373c51fe8f0771c8a42acb6493c1d44e62b7415ce8e14c0c428f0",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "489813f0152c30777e42ff304cbb26e90a0f75e3f8c0256e234886fd92d1ae20",
+  "output": {
+    "items": [
+      {
+        "subject": "Needlespine",
+        "kind": "internal",
+        "text": "Needlespine's 20% damage increase to Stab, including the Hivemind Symbiote's Stab, is now applied as a direct damage modifier instead of per-target-type damage bonuses. The 20% value is unchanged.",
+        "basis": "E3 removes the Needlespine AbilityModificationArray entries that set AttributeFactor[Creep/Merc/Structure/Minion/Summoned/Heroic] +0.2 on AbathurSymbioteStabDamage and AbathurSymbioteStabDamageHivemind. E1 and E2 add MultiplicativeModifierArray 'Needlespine' with Validator HasAbathurMasteryNeedlespine and Modifier 0.2 to those same effects. The bonus stays 20%; the unchanged tooltip also says 20%. Possible small differences on targets lacking those attributes are not visible in the lines given.",
+        "entries": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6299,
+    "cache_creation_input_tokens": 1644,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1644
+    },
+    "output_tokens": 1194,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 830
+    }
+  },
+  "usd": 0.031114,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksH6pyoxXBenjCEjrfg",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "genKey": "bd9bcdeaa6bef4e3d5e598e6050d10e82f4e9f46fed9328559f15780ddf2720a",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "4062acfc26a86a6b19608cf4e7c0b5db32cd2e7d3403bafba66ce3432f1b1e2e",
+  "output": {
+    "items": [
+      {
+        "subject": "Shadow Walk",
+        "kind": "gameplay",
+        "text": "When Shadow Walk ends, Tassadar now has any Hold Fire state removed, provided he is no longer cloaked.",
+        "basis": "E211 adds FinalEffect TassadarShadowWalkHoldFireRemoveSet to the TassadarShadowWalk buff. E212 is the set that runs E213 and E214. E213 removes 1 HoldFire behavior from the Caster if CasterIsNotCloaked. E214 removes 1 HoldFireInitial behavior from the Caster if HoldFireRemovalValidatorCombine passes. Reading what HoldFire does in-game rests on engine semantics.",
+        "entries": [
+          "E211",
+          "E212",
+          "E213",
+          "E214"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4363,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 573,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 285
+    }
+  },
+  "usd": 0.01462,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksWooS5jBgBVLYxGRQB",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

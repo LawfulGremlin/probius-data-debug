@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "genKey": "2ca7fd9984bfccd3fb9fcef6fe6c10edc627224beff375c0ade8d47ace719146",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "e7188a1902a48f46d741c090189e802bd27fd676b2a6140476c26458c4842036",
+  "output": {
+    "items": [
+      {
+        "subject": "Adhesive Petroleum",
+        "kind": "internal",
+        "text": "The 35% bonus Basic Attack damage against enemies affected by Adhesive Petroleum now also checks that Blaze has the Adhesive Petroleum talent. This is most likely a redundant safeguard, since the affected-enemy state presumably only exists when the talent is taken. No change to the 35% value is intended by the data.",
+        "basis": "FirebatWeaponDamage MultiplicativeModifierArray[1] (Modifier 0.35, Crit 1) validator changed from FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior to the new FirebatWeaponAdhesivePetroleumCombine = And(FirebatHasOilSpillAdhesivePetroleumTalent, FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior). FirebatHasOilSpillAdhesivePetroleumTalent is a CValidatorPlayerTalent on the Caster for FirebatOilSpillAdhesivePetroleum (Find 1). The only validator reference to the old target-behavior validator is now the combine. Whether the target behavior can ever be applied without the talent is not shown, so the check is judged redundant, not confirmed.",
+        "entries": [
+          "E32",
+          "E33"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4920,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1281,
+    "output_tokens_details": {
+      "thinking_tokens": 749
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.022825,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksfFrKT9KiYRjSvnkQF",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

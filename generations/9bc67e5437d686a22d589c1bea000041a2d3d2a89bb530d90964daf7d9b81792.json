@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "genKey": "9bc67e5437d686a22d589c1bea000041a2d3d2a89bb530d90964daf7d9b81792",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "9657f0b117037aaf6e9cb601639ad46be34f13c903bf93ffe7c86829dca28c9d",
+  "output": {
+    "items": [
+      {
+        "subject": "Phase Prism",
+        "kind": "cosmetic",
+        "text": "The Phase Prism targeting guide now uses the Sci-Fi visual style instead of the Fantasy one.",
+        "basis": "CActorQuad ArtanisPhasePrismGuide parent changed from StormGuideVisualQuadDownClosestFantasy to StormGuideVisualQuadDownClosestSciFi; the dimensions are unchanged.",
+        "entries": [
+          "E12"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Blade Dash",
+        "kind": "cosmetic",
+        "text": "The Blade Dash targeting guide now uses the Sci-Fi visual style instead of the Fantasy one.",
+        "basis": "CActorQuad ArtanisBladeDashGuide parent changed from StormGuideVisualQuadDownFantasy to StormGuideVisualQuadDownSciFi; the dimensions are unchanged.",
+        "entries": [
+          "E13"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Solarite Reaper",
+        "kind": "unclear",
+        "text": "The way Solarite Reaper increases the first dash damage of Blade Dash was reworked. It used to add a 175% damage factor against each target type. It is now a single 1.75 damage modifier while the talent is taken. The final damage value may differ.",
+        "basis": "The talent's AbilityModificationArray was removed. It had set AttributeFactor[Creep, Tower, Minion, Merc, Structure, Heroic, Summoned] on ArtanisBladeDashFirstDamage to 1.75. ArtanisBladeDashFirstDamage gained MultiplicativeModifierArray SolariteReaper with Modifier 1.75 and Validator HasTalentArtanisBladeDashSolariteReaper. If AttributeFactor is additive (+175%) and the modifier is a plain multiplier (x1.75), the bonus would change from +175% to +75%. The data does not settle this.",
+        "entries": [
+          "E14",
+          "E15"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "HasTalentArtanisBladeDashSolariteReaper",
+            "mode": "entry"
+          },
+          {
+            "id": "ArtanisBladeDashFirstDamage",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4883,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1870,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1085
+    }
+  },
+  "usd": 0.02863,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksTJ3wx8uuXqJmV7ZCu",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

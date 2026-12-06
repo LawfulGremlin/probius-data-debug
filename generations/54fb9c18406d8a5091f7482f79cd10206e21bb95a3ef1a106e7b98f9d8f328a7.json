@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "genKey": "54fb9c18406d8a5091f7482f79cd10206e21bb95a3ef1a106e7b98f9d8f328a7",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "6e7cffc0ba2fbd142ac9e510e3352d74c955eeb3355af17f31d236060409d056",
+  "output": {
+    "items": [
+      {
+        "subject": "Flailing Swipe",
+        "kind": "gameplay",
+        "text": "Damage increased from 48 to 62.",
+        "basis": "CEffectDamage StukovFlailingSwipeDamage Amount 48 -> 62",
+        "entries": [
+          "E209"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Fetid Touch",
+        "kind": "gameplay",
+        "text": "Quest reward now reduces the cooldown of Weighted Pustule by 6 seconds, up from 5 seconds.",
+        "basis": "CEffectModifyPlayer StukovWeightedPustuleFetidTouchQuestModification subtracts from Abil StukovWeightedPustule Cost[0].Cooldown.TimeUse: 5 -> 6",
+        "entries": [
+          "E210"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": "Tooltip says the reward reduces the cooldown of Weighted Pustule by 5 seconds; data now reduces it by 6 seconds."
+      },
+      {
+        "subject": "Massive Shove",
+        "kind": "unclear",
+        "text": "When a shove ends, an additional effect that destroys a placement check persistent is now also applied. The visible result of this is not shown in the data.",
+        "basis": "Added EffectArray StukovMassiveShoveDestroyPlacementCheckPersistent to the effect set StukovMassiveShoveShovedBehaviorFinalSet; the effect's content is not given",
+        "entries": [
+          "E208"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StukovMassiveShoveDestroyPlacementCheckPersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "StukovMassiveShoveDestroyPlacementCheckPersistent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Stukov",
+        "kind": "cosmetic",
+        "text": "Corrected the texture path of Stukov's health indicator in the hero console.",
+        "basis": "stukov.stormlayout HealthIndicator Texture changed from @UI/UI/HeroConsole/Hero/HealthIndicator to @UI/HeroConsole/Hero/HealthIndicator",
+        "entries": [],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4674,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 754,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.017052,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksWfMgsC4Qdfmi8VYVU",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

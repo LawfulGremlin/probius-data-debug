@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0a0692addca8ac95cc2de93aac96d1a38cea1f061c681da39709008482ce0e3a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "3d768977c84c851179e8755f7a9b63155d41104ead9f3c0d833e28853e74ec8f",
+  "output": {
+    "items": [
+      {
+        "subject": "Eyes in the Dark",
+        "kind": "gameplay",
+        "text": "When the Stealth from Disengage expires, Greymane's short Unrevealable safety cloak (0.625 seconds) is now removed along with it, if present. Previously only the hold-fire restriction was removed at that point. The data does not show when the safety cloak is applied.",
+        "basis": "GreymaneDisengageEyesInTheDark FinalEffect changed from RemoveHoldFireBehavior to the new set GreymaneDisengageEyeInTheDarkRemoveSet (E47). The set runs GreymaneDisengageEyesInTheDarkRemoveSafetyBehavior (E48), then RemoveHoldFireBehavior. E48 removes GreymaneDisengageEyesInTheDarkDecloakSafety, a CBehaviorBuff with parent StormUnrevealableCloak and Duration 0.625. An apply effect (ApplyDecloakSafetyBehavior, on Caster) and a validator (SourceHasNoDecloakSafetyBehavior) also reference that buff, but the lines given do not show where they are used.",
+        "entries": [
+          "E37",
+          "E47",
+          "E48"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GreymaneDisengageEyesInTheDarkApplyDecloakSafetyBehavior",
+            "mode": "references"
+          },
+          {
+            "id": "GreymaneSourceHasNoDisengageEyesInTheDarkDecloakSafetyBehavior",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5174,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1161,
+    "output_tokens_details": {
+      "thinking_tokens": 635
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.022133,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksgCKXSGf8zPqQSQbJU",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

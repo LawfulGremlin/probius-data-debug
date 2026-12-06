@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "genKey": "2860eb18329dcdd987ef9ab41bea8d114ec720d571ed9187b20571aef9176238",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "2945c645745f8a3dc15e4b707d79f868b0d0efdf14ad1de33d5274627a658e7c",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The Dark Heart no longer makes enemies within its link radius Detected for 1.1 seconds on a periodic pulse. That self-reveal has been removed, along with its timed-life effects.",
+        "basis": "Removed XalatathDarkHeartRitualImpactSelfReveal (Duration 1.1, ModifyFlags Detected=1), its ApplyBehavior, the EnumArea over $XalatathDarkHeartRitualLinkRadius on enemies, CreatePersistent SelfRevealDelayPersistent (ExpireDelay 0.0625) and TimedLifeInitialSet. XalatathDarkHeartRitualTimedLife (Period 1, PeriodCount 1) lost its InitialEffect and PeriodicEffect. A different reveal mechanism is added (see the next item), so the net effect on reveals is not fully shown.",
+        "entries": [
+          "E308",
+          "E363",
+          "E364",
+          "E371",
+          "E372",
+          "E373"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "The Dark Heart's damage link buff now runs a combined effect each pulse: the same damage search as before (up to 15 visible enemies in the link radius) plus a new reveal dummy. The dummy only fires when the Dark Heart has damaged units tracked. The Dark Heart now uses the shared summoned-unit target and damaged-unit trackers instead of the Shadow Mark trackers. What the new dummy reveals or triggers is not visible in the given data.",
+        "basis": "DamageLinkBuff Initial and Periodic effect changed from DamageLinkPeriodicSearch to TargetSearchSet (DamageLinkPeriodicSearch + CreatePersistentRevealDummy). CreatePersistentRevealDummy has parent StormSummonedUnitSpellDamageDealtPersistent, whose InitialEffect is StormSummonedUnitSpellDamageDealtDummy, which is only a dummy effect. It is validated by HasDamagedUnitsTracked (parent StormSummonedUnitHasDamagedUnitsTracked). The unit's behaviors XalatathShadowMarkUnitTracker and XalatathShadowMarkDummyUnitTracker were replaced by StormSummonedUnitTargetTracker and StormSummonedUnitDamagedUnitTracker. The consumer of the dummy is unknown.",
+        "entries": [
+          "E307",
+          "E386",
+          "E388",
+          "E407",
+          "E339"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitSpellDamageDealtDummy",
+            "mode": "references"
+          },
+          {
+            "id": "StormSummonedUnitHasDamagedUnitsTracked",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "When the Dark Heart's damage link ends, the pool of void flames is now created by a persistent effect instead of a unit-creating effect. Whether the pool's behavior or numbers change is not shown.",
+        "basis": "DamageLinkBuff FinalEffect changed from XalatathUnstableCoreCreateUnit to XalatathUnstableCoreCreatePersistent. The new effect's contents are not given.",
+        "entries": [
+          "E307"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreatePersistent",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 8340,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2592,
+    "output_tokens_details": {
+      "thinking_tokens": 1392
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.042775,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksifgsANdx5R3uDqhJv",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

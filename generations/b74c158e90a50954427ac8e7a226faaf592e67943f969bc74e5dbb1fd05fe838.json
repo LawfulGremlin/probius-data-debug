@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b74c158e90a50954427ac8e7a226faaf592e67943f969bc74e5dbb1fd05fe838",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "14ec871d9681798c66e0190b21bb0feb1c8e8da10d47d03d376a86a9755f1bfb",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloud Serpent",
+        "kind": "gameplay",
+        "text": "The missile that carries Cloud Serpent to the targeted ally no longer has teleport validation, for both the version visible to the other team and the one hidden from it. The missile's only impact effect is applying the Cloud Serpent behavior to the ally. This probably changes how the cast resolves when the target teleports or is displaced while the missile is in flight. The exact outcome depends on engine semantics that the data does not show. No numbers, cooldowns or durations change.",
+        "basis": "E51 (CloudSerpentCastMissileLaunchInvisibletoOtherTeam) and E52 (LiLiCloudSerpentCastMissileLaunch) each gain SharedFlags[ValidateTeleport]=0. Both launch effects share the impact set LiLiCloudSerpentCastMissileImpactSet, whose only effect is LiLiCloudSerpentApplyTurretSerpentBehavior. CloudSerpentSwitchforLaunchMissile picks between the two launches by the validator TargetShouldNotBeVisibleCombine. The effect of ValidateTeleport=0 is read from engine semantics, not from the data.",
+        "entries": [
+          "E51",
+          "E52"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4482,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1003,
+    "output_tokens_details": {
+      "thinking_tokens": 555
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.019169,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksga4UXD64DFmWq33r4",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

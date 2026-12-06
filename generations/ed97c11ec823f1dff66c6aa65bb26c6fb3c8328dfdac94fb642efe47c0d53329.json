@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ed97c11ec823f1dff66c6aa65bb26c6fb3c8328dfdac94fb642efe47c0d53329",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "7a8afd6d68f46091d51118353c36f149dc00779a4141605ce7c8f6244093c617",
+  "output": {
+    "items": [
+      {
+        "subject": "Relentless Whispers",
+        "kind": "unclear",
+        "text": "Relentless Whispers now adds 0.75 (75 percentage points) to the Basic Attack damage bonus of Void Step's per-teleport buff, which has a duration of 1.25 seconds and stacks up to 3 times. The talent's own effect that applies a separate caster behavior when Void Step teleports is still in the data and unchanged. Whether that behavior already gave the same bonus, in which case it would now stack with the new modification, is not shown in the data seen so far.",
+        "basis": "E336 adds a FlatModification to XalatathVoidStepChargeWeaponBehaviorBuff on Modification.DamageDealtFraction[Basic], value +0.75. The buff has Duration 1.25, MaxStackCount 3 and a base DamageDealtFraction[Basic] of $XalatathVoidStepWeaponBonus; the constant's value is not shown. The tooltip suggests it is 15%, which would give 0.15 + 0.75 = 0.90 per stack, but this is not confirmed. XalatathPummelingStepApplyCasterBehavior (validators CheckTeleportActive and XalatathHasXalatathPummelingStepTalent) applies XalatathPummelingStepCasterBehavior, whose contents are not shown. XalatathHasXalatathPummelingStepTalent is also used by the Void Step button tooltip appender.",
+        "entries": [
+          "E336"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathPummelingStepCasterBehavior",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathPummelingStepApplyCasterBehavior",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidStepWeaponBonus",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5759,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1560,
+    "output_tokens_details": {
+      "thinking_tokens": 944
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.027293,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksjmuhLFcGmGJE2Khgc",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

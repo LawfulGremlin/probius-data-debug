@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "genKey": "3733f19690a5bcb152f90faa24a4b81e2d1c8e410a024fd704c4901b45ea0a15",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "9d0d46dce253989a327f4c8d784dafc98b2fb23d39e95c2ba612717e63c6f559",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "Void Eruption has been rebuilt as a new version of the ability (V2). The Void Eruption talent, Harbinger's Consumption, the hero's ability list and the ability's cancel button all point to it. The channel lasts up to the maximum channel time and then launches the Orb automatically. Recasting launches the Orb early once a short minimum channel time has passed, and the recast button is only shown while channeling. Being stunned, silenced, dazed, put in stasis or killed during the channel cancels the cast. The shown data does not include the earlier implementation, so it is not known whether any of this differs from before. It matches the current tooltip, which describes a channel that can be recast to launch early.",
+        "basis": "The added V2 buffs, effects and validators implement the channel. CasterBehavior is Channeled with Duration $XalatathVoidEruptionV2MaxActualChannelTime, and its ExpireEffect ForceLaunchSet fires the missile. The cancel ability XalatathVoidEruptionV2Cancel runs SelfCancelSet, which applies EarlyFire (0.125s), and the CasterBehavior FinalEffect ForceLaunchSetFromEarly, guarded by the CasterHasEarlyFire validator, then fires the missile. The cancel button has ShowValidator HasVoidEruptionV2CasterBehavior. CancelNotAvailable lasts $XalatathVoidEruptionV2MinChannelTime and is removed on the cancel ability's cooldown regen. StartCastSet sets the cancel ability's cooldown to MinChannelTime. The CCListener and Active buffs remove themselves on caster Dazed, Dead, Silenced, Stasis or Stunned, or on DazeInterrupted (0.125s), and cancel the missile. Referencing entries show the hero, the talents and the Xal'atath Void Step and Void Convergence caster behaviors already use XalatathVoidEruptionV2. The old build's values are not available, so whether the behaviour changed stays open.",
+        "entries": [
+          "E522",
+          "E523",
+          "E524",
+          "E525",
+          "E526",
+          "E527",
+          "E528",
+          "E530",
+          "E534",
+          "E535",
+          "E536",
+          "E537",
+          "E538",
+          "E539",
+          "E540",
+          "E541",
+          "E542",
+          "E547",
+          "E549",
+          "E550",
+          "E551",
+          "E552",
+          "E553",
+          "E554",
+          "E555",
+          "E556",
+          "E557",
+          "E558",
+          "E559",
+          "E560",
+          "E561",
+          "E562",
+          "E563",
+          "E564",
+          "E565",
+          "E632",
+          "E633",
+          "E634",
+          "E635",
+          "E636",
+          "E641"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 23895,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1839,
+    "output_tokens_details": {
+      "thinking_tokens": 980
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.066355,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksmgQc8bo48fNnEtAYC",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "genKey": "2ffa5ba8ab3c69a7296cb0114f7bcd7400567e776f5479492aeeb2870e734629",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1d71503711a14a3b9dd22c066bde32c342a7ce73490e92cc56ada6cb114b8c70",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Each Dark Heart now also creates a controller effect that lasts for the Dark Heart's lifetime and runs the Dark Heart's detonation effects when it is cancelled. It also checks periodically whether a Shadow Mark-afflicted enemy is within 1 range of the Dark Heart. Nothing else in the data refers to the detonation effects, so this controller is the only place that runs them by that name. The data still does not show whether the Dark Heart now detonates in new situations, such as on expiry or when a marked enemy gets close, or whether this only duplicates how the detonation was already triggered.",
+        "basis": "E319 adds XalatathDarkHeartRitualControllerPersistent to XalatathDarkHeartRitualSpawnSet. E385: CancelEffect XalatathDarkHeartRitualDetonateSet, ExpireDelay $XalatathDarkHeartRitualLifetime, PeriodicValidator XalatathDarkHeartRitualNoMarkedTargetsInRange. E405: area of radius 1 at the target unit, Count 0 of units passing XalatathShadowMarkTargetHasOwnDebuff, Compare Eq. The reference lookup for XalatathDarkHeartRitualDetonateSet finds only E385. XalatathDarkHeartDetonateMissileSuicide is a StormSuicide kill with Death Fire, and the data does not link it to this change. What a failed periodic validator does, and what the detonate set contains, are not shown.",
+        "entries": [
+          "E319",
+          "E385",
+          "E405"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartRitualDetonateSet",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartDetonateMissileSuicide",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5836,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2041,
+    "output_tokens_details": {
+      "thinking_tokens": 1400
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.032257,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksksiyApXQuRuEQnLcS",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

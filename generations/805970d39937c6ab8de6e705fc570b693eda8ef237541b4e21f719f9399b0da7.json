@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "genKey": "805970d39937c6ab8de6e705fc570b693eda8ef237541b4e21f719f9399b0da7",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "4646a6da480e690bd755f2060f990f2119e241a9760fa8e0a35c981746f459f0",
+  "output": {
+    "items": [
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The pool of void flames left when the Dark Heart expires or detonates is now created by a persistent effect. It lasts 6 periods of 1 second and runs an area search each second, only with the talent. This matches the tooltip's 6 seconds and once-per-second damage. The Dark Heart's own periodic target search was also swapped for a different effect. What the old pool did, and whether its damage, duration or area changed, is not shown.",
+        "basis": "E307: FinalEffect XalatathUnstableCoreCreateUnit -> XalatathUnstableCoreCreatePersistent; Initial/PeriodicEffect XalatathDarkHeartRitualDamageLinkPeriodicSearch -> XalatathDarkHeartRitualTargetSearchSet. New persistent effect: validator XalatathHasXalatathUnstableCoreTalent, location SourcePoint, PeriodCount 6, PeriodicPeriodArray 1, periodic effect XalatathUnstableCoreSearchArea, ExpireDelay 0.25. The old unit effect and the damage in the search area are not yet seen.",
+        "entries": [
+          "E307"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathUnstableCoreSearchArea",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartRitualTargetSearchSet",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartRitualDamageLinkPeriodicSearch",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4980,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1083,
+    "output_tokens_details": {
+      "thinking_tokens": 511
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.020965,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksm3oCELD4Mq4mar3i3",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "684e628c5fd5a2546565acf3bd13018223a35ce39457ba52a11ed132ce7b98a5",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "1e764ba8d1ad7a5549ebf2dec6458b8b9520c7934c0f16934c603b0ad017a864",
+  "output": {
+    "items": [
+      {
+        "subject": "Adhesive Petroleum",
+        "kind": "unclear",
+        "text": "The 35% bonus Basic Attack damage against enemies affected by Adhesive Petroleum now also requires Blaze to have the Adhesive Petroleum talent. The data does not show whether this changes anything in practice.",
+        "basis": "FirebatWeaponDamage MultiplicativeModifierArray[1] (Modifier 0.35, Crit 1) validator changed from FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior to the new FirebatWeaponAdhesivePetroleumCombine. That combine is And(FirebatHasOilSpillAdhesivePetroleumTalent, FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior). If the target behavior is only ever applied when the talent is taken, behavior is unchanged.",
+        "entries": [
+          "E32",
+          "E33"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "FirebatHasOilSpillAdhesivePetroleumTalent",
+            "mode": "entry"
+          },
+          {
+            "id": "FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4107,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 733,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 296
+    }
+  },
+  "usd": 0.015708,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksUHx1zDVTZq9tbGKzc",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

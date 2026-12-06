@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "genKey": "af569e85613f35971ee1b6dc6e02fb3d252a5a446c2486fd4df9ad7fd0065b75",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "7780e55b29e03f8664b786ef5d01c7f9d192ed74e78a9a5352548cb52191b410",
+  "output": {
+    "items": [
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The Dark Heart's detonation no longer runs the effect that created the Unstable Core void flames pool, and that effect no longer exists in the new build. The talent itself is still present, with its tooltip and talent check intact. The data seen so far does not show whether a different effect now creates the pool on detonation or expiry, or whether the pool is no longer created on detonation.",
+        "basis": "XalatathDarkHeartRitualDetonateSet no longer contains EffectArray XalatathUnstableCoreCreateUnit (and TargetLocationType UnitOrPoint was removed). Entry lookup of XalatathUnstableCoreCreateUnit: not found in the new build. References to XalatathUnstableCore are only the CButton XalatathDarkHeartRitual TooltipAppender, CHero Xalatath and validator XalatathHasXalatathUnstableCoreTalent. None of these shows a replacement pool effect. Next step is to see what uses the talent validator.",
+        "entries": [],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathHasXalatathUnstableCoreTalent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6317,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 922,
+    "output_tokens_details": {
+      "thinking_tokens": 505
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.022029,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksLvC8jGeKxF3gxnjFL",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ee3d5ca77d892cdca1c283e13c811560c0de16bf81853add0efea9a4c6389d0e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "02856587e90bae93aed2952f131208a4880227c143f716086da611c2071d5d8c",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "The Dark Heart's damage link now also runs an extra effect each second that marks the Dark Heart as having dealt spell damage, once it has damaged units. The Dark Heart also now uses the shared summoned-unit trackers instead of the Shadow Mark trackers. When the Dark Heart expires, Unstable Core's pool of void flames is now created through a persistent effect instead of a unit effect. The catalog shows no damage, reveal or targeting numbers changing, and the new effect looks like a hook for scripts or shared systems. Whether it has any gameplay effect is still not visible.",
+        "basis": "E307: DamageLinkBuff Initial/Periodic effect changed from DamageLinkPeriodicSearch to TargetSearchSet (E386: DamageLinkPeriodicSearch + CreatePersistentRevealDummy), and FinalEffect changed from XalatathUnstableCoreCreateUnit to XalatathUnstableCoreCreatePersistent. E388 inherits from StormSummonedUnitSpellDamageDealtPersistent, whose only InitialEffect is StormSummonedUnitSpellDamageDealtDummy; that persistent has no other referrers in the catalog. E407 validates it with HasDamagedUnitsTracked (GE 1 on StormSummonedUnitDamagedUnitTracker). E339: XalatathShadowMarkUnitTracker and XalatathShadowMarkDummyUnitTracker replaced by StormSummonedUnitTargetTracker and StormSummonedUnitDamagedUnitTracker. No catalog consumer of the dummy was found, so any effect would come from Galaxy or an unseen entry.",
+        "entries": [
+          "E307",
+          "E386",
+          "E388",
+          "E407",
+          "E339"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitSpellDamageDealtDummy",
+            "mode": "entry"
+          },
+          {
+            "id": "StormSummonedUnitDamagedUnitTracker",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6825,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1796,
+    "output_tokens_details": {
+      "thinking_tokens": 1081
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.031785,
+  "stopReason": "end_turn",
+  "requestId": "msg_011Chksk2Dv8uEzkWWCBg9bN",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

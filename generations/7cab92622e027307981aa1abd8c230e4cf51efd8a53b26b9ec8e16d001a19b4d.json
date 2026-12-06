@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7cab92622e027307981aa1abd8c230e4cf51efd8a53b26b9ec8e16d001a19b4d",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "3ac20998fb7af6f31c2abfc77f9f274a5116785bf93ed17b60f20d6427ad3b71",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The Dark Heart's detonation damage to the Marked target is now dealt as part of the detonation damage itself (260 base, with the bonus 65 for a Marked target, both unchanged in the tooltip), and no longer by a separate bonus damage effect. The detonation area now also includes the primary target, which it excluded before. The separate bonus damage effect no longer gains damage per level, since the detonation damage's bonus already scales by 4% per level. No new damage numbers are shown in the data.",
+        "basis": "E322: ExcludeArray Target removed from XalatathDarkHeartRitualDetonateSearchArea. E330: LevelScalingArray entry for XalatathDarkHeartDetonateBonusDamage removed. XalatathDarkHeartRitualDetonationDamage keeps FlatModifierArray Marker (validator XalatathShadowMarkTargetHasOwnDebuff, Modifier $XalatathDarkHeartRitualDetonationBonusDamage), which E330 still scales by 0.04. The old behaviour of the removed bonus effect is not visible, so the net change on the primary target is a reading.",
+        "entries": [
+          "E322",
+          "E330"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The Dark Heart can now detonate only once. After detonating, it is removed 0.0625 seconds later and can't move during that time. Detonating also updates Void Adept's quest progress as part of the detonation.",
+        "basis": "E321 DetonateSet: added validators TargetNotDead and XalatathDarkHeartRitualTargetDoesNotHaveSuicideDelay (E406, behavior count of XalatathDarkHeartDetonateMissileSuicideDelay), plus effects XalatathVoidAdeptTalentModifyToken and XalatathDarkHeartApplySuicideDelay (E389). The delay behavior has Duration 0.0625, FinalEffect XalatathDarkHeartDetonateMissileSuicide, and SuppressMoving=1. That the final effect removes the Dark Heart is inferred from its name.",
+        "entries": [
+          "E321",
+          "E389",
+          "E406"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The detonation's reveal now lasts 0.75 seconds, up from 0.5.",
+        "basis": "E322 RevealerParams Duration 0.5 -> 0.75 on XalatathDarkHeartRitualDetonateSearchArea.",
+        "entries": [
+          "E322"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Each Dark Heart now also creates a controller effect that lasts as long as the Dark Heart's lifetime and runs the detonation when it is cancelled. It also has a periodic check on whether any Shadow Mark-afflicted enemy is within 1 range of the Dark Heart. The data does not show whether this makes the Dark Heart detonate in new situations, such as on expiry or when no marked target remains nearby.",
+        "basis": "E319 adds XalatathDarkHeartRitualControllerPersistent to the spawn set. E385: CancelEffect XalatathDarkHeartRitualDetonateSet, ExpireDelay $XalatathDarkHeartRitualLifetime, PeriodicValidator XalatathDarkHeartRitualNoMarkedTargetsInRange. E405: location enum area at the target unit, Radius 1, Count 0 of units passing XalatathShadowMarkTargetHasOwnDebuff, Compare Eq. The periodic effects, and what a failed validator does, are not given.",
+        "entries": [
+          "E319",
+          "E385",
+          "E405"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartRitualDetonateSet",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathDarkHeartDetonateMissileSuicide",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The Dark Heart's detonation no longer creates the Unstable Core pool of void flames directly, and the detonation set no longer uses a unit-or-point target location. The pool's damage effect was renamed in the level scaling, which still gives 4% per level. The data does not show whether the pool is now created elsewhere, for example by the new controller.",
+        "basis": "E321: EffectArray XalatathUnstableCoreCreateUnit and TargetLocationType UnitOrPoint removed from XalatathDarkHeartRitualDetonateSet. E330: level scaling entry XalatathUnstableCoreFireDamage -> XalatathUnstableCoreDamage (Value 0.04). The replacement location of the pool creation is not visible.",
+        "entries": [
+          "E321",
+          "E330"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "gameplay",
+        "text": "Xal'atath's Health Regeneration no longer increases by 4% per level.",
+        "basis": "E330: LevelScalingArray Modifications for Unit HeroXalatath field LifeRegenRate (Value 0.04) removed. This may be offset elsewhere, which is not shown.",
+        "entries": [
+          "E330"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "Void Eruption is now driven by a new version of the ability. The per-level scaling for its many damage tiers, including Harbinger's Consumption's orbiting orbs, is replaced by one flight damage effect and one explosion damage effect, each still +4% per level. The data does not show how its damage or behaviour changed.",
+        "basis": "E330: HeroAbilArray Abil XalatathVoidEruption -> XalatathVoidEruptionV2 (Button unchanged). The LevelScalingArray for XalatathVoidEruption drops the FinalDamageTier1-4, FlightDamageTier1-4 and XalatathOrbitalEruption tier entries, and adds XalatathVoidEruptionV2FlightDamage and XalatathVoidEruptionV2ExplosionDamage (Value 0.04). The new ability's contents are not visible.",
+        "entries": [
+          "E330"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruptionV2ExplosionDamage",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 11361,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5317,
+    "output_tokens_details": {
+      "thinking_tokens": 3002
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.076067,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksiB5uuFP5tJzj31nF8",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

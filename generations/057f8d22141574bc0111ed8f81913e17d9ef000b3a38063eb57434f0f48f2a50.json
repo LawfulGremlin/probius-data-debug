@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "genKey": "057f8d22141574bc0111ed8f81913e17d9ef000b3a38063eb57434f0f48f2a50",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "11ae9ae44e0f05710eab2a114a26f7381fe1affc896d2e17e4091ff1975d94c5",
+  "output": {
+    "items": [
+      {
+        "subject": "",
+        "kind": "cosmetic",
+        "text": "Interface: the Unranked Draft button on the play screen is now hidden and no longer clickable. It is anchored to the Custom Games button instead of Quick Match.",
+        "basis": "screenplay.stormlayout: UnrankedDraftButton frame moved after CustomGamesButton, anchors changed from QuickMatchButton to CustomGamesButton, added AcceptsMouse=false and Alpha=0.",
+        "entries": [],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "",
+        "kind": "cosmetic",
+        "text": "Interface: the Moophisto home screen background image now scales to fit the screen height or fill the width depending on the aspect ratio. Edge gradient and vignette frames were added.",
+        "basis": "home57-1.stormlayout: added AspectRatioFrame children to BackgroundImage (BackgroundEdgeGradientMask, BackgroundFillSwitch with FitHeight/FillWidth states at MinVisibleAspectRatio 1.78) and BackgroundEdgeGradientVignietteTemplate to HomeCutscene.",
+        "entries": [],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2318,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 599,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 172
+    }
+  },
+  "usd": 0.01079,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkswfFgZFiwH5rdenQ2o",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

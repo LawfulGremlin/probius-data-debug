@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "genKey": "de7d5f562465b5762787f8025026b89287335296d33af9f3d19b31b4419c9553",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "8822bc59cbf053d2bea0460d9431ba103aff565b869a406706c1dae0cb51738e",
+  "output": {
+    "items": [
+      {
+        "subject": "Divine Steed",
+        "kind": "gameplay",
+        "text": "Movement Speed bonus decay duration increased from 3 to 4 seconds.",
+        "basis": "$YrelDivineSteedMountSpeedBuffDuration 3 -> 4; used as Duration of CBehaviorBuff YrelDivineSteedMountSpeedBuff and in the per-step multiplier expression, so the decay is spread over the longer duration.",
+        "entries": [
+          "E648"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Light of Karabor",
+        "kind": "gameplay",
+        "text": "Healing bonus per Hero hit reduced from 40% to 35%. The maximum bonus when more than one Hero is hit is reduced from 80% to 70%.",
+        "basis": "YrelVindicationLightOfKaraborHealingAccumulator Scale 0.4 -> 0.35 (per Hero hit), MaxAccumulation 0.8 -> 0.7.",
+        "entries": [
+          "E649"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3377,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 572,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 197
+    }
+  },
+  "usd": 0.012638,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksYFGA8zQ6Eev6LdSPo",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

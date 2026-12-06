@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b4fbfa9056b435cb6b421f17299e086c1b8116d896149b45088520b7790ada6c",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "fcb683e0599a31d89bb94a07c0cd4309d3d4d352350a8188e4ece364fc2aae14",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "The separate bonus detonation damage effect of the Dark Heart Ritual no longer exists, and it is no longer scaled by 4% per level. The remaining scaling entries for the detonation (including its Marker-based modifier) are unchanged. The data does not show whether the 65 bonus damage to the Marked target changed or was merged into the detonation damage.",
+        "basis": "E330: in LevelScalingArray XalatathDarkHeartRitual the Modification of Effect XalatathDarkHeartDetonateBonusDamage Amount (0.04) was removed. The lookup shows that effect is not in the new game data. XalatathDarkHeartRitualDetonationDamage keeps its Amount and FlatModifierArray[Marker].Modifier scaling at 0.04. Whether the bonus now lives in that Marker modifier is not visible.",
+        "entries": [
+          "E330"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartRitualDetonationDamage",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "internal",
+        "text": "The pool damage effect of Unstable Core was renamed. It still scales by 4% per level, and no damage change is shown.",
+        "basis": "E330: LevelScalingArray XalatathDarkHeartRitual replaced Effect XalatathUnstableCoreFireDamage with XalatathUnstableCoreDamage, same Field Amount and Value 0.04. The new effect is a CEffectDamage (parent StormSpell) with Amount $XalatathUnstableCoreDamage, Visibility Hidden. The old effect's value is not shown, so equality with the old value is assumed from the unchanged scaling.",
+        "entries": [
+          "E330"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 8939,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1634,
+    "output_tokens_details": {
+      "thinking_tokens": 989
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.034393,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksoV2oKYuisC1LW7JH2",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

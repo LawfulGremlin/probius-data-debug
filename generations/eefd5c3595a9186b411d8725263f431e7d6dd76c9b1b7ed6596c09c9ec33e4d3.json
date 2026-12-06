@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "eefd5c3595a9186b411d8725263f431e7d6dd76c9b1b7ed6596c09c9ec33e4d3",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "44519c42624d733524780c6775b91bde2bc4c19c4d05177fee4053f2a60f273d",
+  "output": {
+    "items": [
+      {
+        "subject": "Cleansing Flame",
+        "kind": "unclear",
+        "text": "While Alexstrasza is in the Cleansing Flame channel, the behavior no longer explicitly enables Cleansing Flame or its Dragonqueen version. The effect on gameplay (for example recasting or interacting with the ability mid-cast) cannot be determined from these lines.",
+        "basis": "CBehaviorBuff AlexstraszaCleansingFlameCasterBehavior (parent StormStasisRemoved): removed AbilLinkEnableArray AlexstraszaCleansingFlame and AlexstraszaCleansingFlameDragonqueen; AlexstraszaDragonqueenDragonMorph remains enabled. The effect depends on what the parent behavior disables.",
+        "entries": [
+          "E9"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormStasisRemoved",
+            "mode": "entry"
+          },
+          {
+            "id": "AlexstraszaCleansingFlameCasterBehavior",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5370,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 652,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 295
+    }
+  },
+  "usd": 0.017424,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksTJ1iEwnbLtvBXXMTw",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

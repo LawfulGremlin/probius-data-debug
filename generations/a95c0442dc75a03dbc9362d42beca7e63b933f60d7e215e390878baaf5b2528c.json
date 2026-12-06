@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a95c0442dc75a03dbc9362d42beca7e63b933f60d7e215e390878baaf5b2528c",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "79e37d8853eb074e9b3009de4b3bcad90f859de96cac6e9a85a5f51f951b1236",
+  "output": {
+    "items": [
+      {
+        "subject": "Solarite Reaper",
+        "kind": "gameplay",
+        "text": "Solarite Reaper now multiplies the damage of the first dash of Blade Dash by 1.75 (a 75% increase) while the talent is taken. Previously it added a 175% bonus against all target types, which is 2.75 times the base damage.",
+        "basis": "Removed from the talent: 7 FlatModification entries setting ArtanisBladeDashFirstDamage AttributeFactor[Creep/Tower/Minion/Merc/Structure/Heroic/Summoned] = 1.75, which cover all target types. Added to ArtanisBladeDashFirstDamage (Amount 63): MultiplicativeModifierArray SolariteReaper, Modifier 1.75, Validator HasTalentArtanisBladeDashSolariteReaper. That validator is CValidatorPlayerTalent: Caster, Find 1, Value ArtanisBladeDashSolariteReaper. The effect is only used in ArtanisBladeDashFirstImpactSet, so only the first dash is affected. Assuming AttributeFactor adds to base damage (1 + 1.75 = 2.75x) and the modifier multiplies it (1.75x), the bonus goes from +175% to +75%. This rests on engine semantics, not on the given lines.",
+        "entries": [
+          "E14",
+          "E15"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says the talent increases the first dash damage by 175%. If the 1.75 modifier is a plain multiplier, the new data gives only a 75% increase."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6760,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1623,
+    "output_tokens_details": {
+      "thinking_tokens": 1080
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.029925,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksfFt4Qskn7A7WRibLA",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

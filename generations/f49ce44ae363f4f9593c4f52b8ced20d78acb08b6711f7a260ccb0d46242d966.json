@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f49ce44ae363f4f9593c4f52b8ced20d78acb08b6711f7a260ccb0d46242d966",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "4b90e3db675ab3a756fea479c96008d80c0ffd742ee22b7decb1851f415fb05c",
+  "output": {
+    "items": [
+      {
+        "subject": "Unstable Core",
+        "kind": "gameplay",
+        "text": "The Dark Heart's detonation no longer creates the Unstable Core void flame pool. Nothing else in the data now creates it, so the pool may no longer appear on detonation. The expiry path is not shown, so it is unknown whether the pool still appears when the Dark Heart expires.",
+        "basis": "E48 removes EffectArray XalatathUnstableCoreCreateUnit from XalatathDarkHeartRitualDetonateSet. A references lookup for XalatathUnstableCoreCreateUnit returns no entries in the new build, so no other catalog entry triggers it. A Galaxy script or other non-catalog trigger cannot be ruled out.",
+        "entries": [
+          "E48"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCore",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathDarkHeartApplySuicideDelay",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": "The tooltip says the pool is left behind when the Dark Heart expires or detonates. The data no longer creates it on detonation through the detonate effect set, and no other reference to the creation effect is visible."
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The Dark Heart's detonation now applies only to a target that is not dead and is not already under a detonation suicide delay. It also now updates the Void Adept quest token and applies a suicide delay to the Dark Heart, which looks intended to prevent repeated detonations.",
+        "basis": "E48 adds ValidatorArray TargetNotDead and XalatathDarkHeartRitualTargetDoesNotHaveSuicideDelay to XalatathDarkHeartRitualDetonateSet. It also adds EffectArray XalatathVoidAdeptTalentModifyToken and XalatathDarkHeartApplySuicideDelay. XalatathDarkHeartDetonateMissileSuicide is a StormSuicide damage effect with Death Fire. The purpose of the suicide delay is inferred from the names.",
+        "entries": [
+          "E48"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5614,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1803,
+    "output_tokens_details": {
+      "thinking_tokens": 1064
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.029433,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksMgDn4ACftnks4zu9C",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

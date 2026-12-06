@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "genKey": "1bd77036e13f874a8fefeadbe9641733cf0c54fd4ed4cec2d85e3709da59cde5",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "772452d7fee1ec17f1176305ad99eb49d0def5dc4ba148aaa08b136e12de563d",
+  "output": {
+    "items": [
+      {
+        "subject": "Tyrant Maw",
+        "kind": "internal",
+        "text": "The 50% bonus damage of Devouring Maw (initial impact and damage per second) is now applied through a single damage modifier instead of separate per-target-type bonuses. The stated value of 50% more damage is unchanged.",
+        "basis": "E652 removes 12 FlatModifications that set AttributeFactor[Creep/Minion/Structure/Summoned/Merc/Heroic]=0.5 on DevouringMawImpactDamage and DevouringMawSustainedDamage. E650 and E651 add MultiplicativeModifierArray TyrantMaw (Validator ZagaraHasTyrantMaw, Modifier $ZagaraTyrantMawModifier). E653 defines the constant as 0.5. The 0.5 value is the same in both builds, so this reads as a refactor; it assumes the engine treats a modifier of 0.5 as +50%. The DevouringMawApplyTyrantMawDebuff Chance modification is untouched.",
+        "entries": [
+          "E650",
+          "E651",
+          "E652",
+          "E653"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5667,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 938,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 541
+    }
+  },
+  "usd": 0.020878,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksYaDBMoCkJaxioZa5d",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

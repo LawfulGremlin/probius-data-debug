@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a7c33539c5675bf0556baa659effd771cbd57aca5a807f806e61c0c278f14adb",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "e10fc88c79336da49bf9c4ed4d38d5d05de99ed7763e6e2322d663bdb7d87ad9",
+  "output": {
+    "items": [
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "Harbinger's Consumption now modifies the new chargeable version of Void Eruption instead of the previous Void Eruption. With the talent, the orbiting Void Orbs now travel a shorter distance (the launch destination is pulled back by 3.5), and the Void Eruption visuals are lowered by 3.5.",
+        "basis": "E337: talent Abil XalatathVoidEruption -> XalatathVoidEruptionV2; new AbilityModificationArray: effect XalatathVoidEruptionV2LaunchMissile ImpactLocation.ProjectionDistanceScale -3.5 (flat), actors XalatathVoidEruptionV2Guide and XalatathVoidEruptionV2ActiveGuide Height -3.5. CHero Xalatath already lists XalatathVoidEruptionV2 as the heroic with the XalatathVoidEruption button, and the tooltip validator checks the talent. The old ability's behavior is not shown, so the old-versus-new difference is inferred from the new definitions.",
+        "entries": [
+          "E337"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "The orbiting Void Orbs of Harbinger's Consumption are now defined for the new Void Eruption. There are three orbs spaced 120 degrees apart, orbiting at a distance of 4.5 and completing 1.25 rotations over the channel and flight time. They launch from the orbit to a destination shortened by the charge forward offset. The old orbit values are not shown, so this describes the new setup only.",
+        "basis": "New constants: OrbitDistance 4.5; RadiusHalf = 4.5/2; RadiusSqrt3Half = 4.5*(sqrt3/2); RotationalOffset 0.25 -> OffsetA = 360*0.25 = 90 degrees, OffsetB = A+120 = 210, OffsetC = B+120 = 330; OrbitNumberOfRotations 1.25; OrbitRevPeriod = (MaxActualChannelTime + MissileTimeToReachDestination)/1.25; OrbitRotationPerSecond = 360/RevPeriod; HarbingersConsumptionMissileTravelDistance = MissileTravelDistance - ChargeForwardOffset (values not shown); OrbActorMaxScaleHarbingers 9. Site offsets: orbit offset Y = -4.5, launch impact offset Y = -(travel distance).",
+        "entries": [
+          "E421",
+          "E422",
+          "E423",
+          "E427",
+          "E430",
+          "E431",
+          "E432",
+          "E433",
+          "E434",
+          "E435",
+          "E436",
+          "E437",
+          "E475",
+          "E476"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 8965,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2044,
+    "output_tokens_details": {
+      "thinking_tokens": 1087
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.038545,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkskcUwRHQ61ssK3zeYc",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c523be262862cfd600ccc3486836159e29d7561cc5637735e79b2faab3b7a33c",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "cf49cc9e3f5c05fa8b908af1c4483b7d5a594bd11b4ca1cf22d302a96d152eb8",
+  "output": {
+    "items": [
+      {
+        "subject": "Spirit Shield",
+        "kind": "gameplay",
+        "text": "The Spell Armor granted by Spirit Shield is reduced from 70 to 50, both while it is primed and while it is active.",
+        "basis": "ArmorMitigationTable[Ability] changed 70 -> 50 in all six ArmorSets (Hero, Merc, Monster, Summon, Structure, Minion) of ThrallSpiritShieldPrimed and ThrallSpiritShieldActive.",
+        "entries": [
+          "E16",
+          "E17"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "gameplay",
+        "text": "Upon dying, Thrall now loses 8 stacks of Echo of the Elements progress. Progress cannot fall below a reward milestone already reached (20 or 50 stacks).",
+        "basis": "ThrallHeroDeathSet gains ThrallEchooftheElementsDeathReductionSwitch. Its default case ThrallEchooftheElementsDeathReduceProgress modifies the token count by -8 ($ThrallEchooftheElementsStackLossOnDeath). A count in (20, 28] is set to 20 and a count in (50, 58] is set to 50. The cases use new validators and the derived constants 20+8 and 50+8. The switch is gated by the Echo talent validator and by ThrallEchooftheElementsNotAtMilsetoneCount (a negated And of the no-stacks, exact-20, exact-50 and complete checks).",
+        "entries": [
+          "E19",
+          "E25",
+          "E26",
+          "E27",
+          "E28",
+          "E29",
+          "E30",
+          "E31",
+          "E32",
+          "E33",
+          "E34",
+          "E35",
+          "E36",
+          "E37",
+          "E38",
+          "E39",
+          "E40",
+          "E41"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "cosmetic",
+        "text": "The Echo of the Elements quest progress target is now 125 instead of 100, matching the Mythic Reward threshold.",
+        "basis": "CTalent ThrallEchooftheElements QuestData TargetCount 100 -> $ThrallEchooftheElementsMilestoneMaxStacks (125). It matches the token counter Max of 125, which is unchanged. TargetCount is most likely the displayed quest goal.",
+        "entries": [
+          "E20"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "internal",
+        "text": "The Echo of the Elements milestone values (20, 50 and 125 kills) are now stored as constants, with no change in value.",
+        "basis": "Hard-coded 20, 50 and 125 in ThrallEchooftheElementsTokenCounter (ConditionalEvents CompareValue, Max) and in HasEchooftheElementsFinalComplete are replaced by the new consts Milestone1Stacks=20, Milestone2Stacks=50 and MilestoneMaxStacks=125.",
+        "entries": [
+          "E18",
+          "E21",
+          "E22",
+          "E23",
+          "E24"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 12986,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1917,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 874
+    }
+  },
+  "usd": 0.045306,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChksHyeANS2eM519BS86N",
+  "createdAt": "2026-12-06T17:28:40Z"
+}

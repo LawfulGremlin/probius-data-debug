@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a2dccc131729100a3e23d1ca2e72814b1165b8163aa2cc7c1a10f7311ce81348",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "c28bb4ee6fa045116cbdbdf1b2e5aed4cb8926a9e5fa5465337857201ed1d965",
+  "output": {
+    "items": [
+      {
+        "subject": "Tyrande",
+        "kind": "unclear",
+        "text": "The talent entries Harsh Moonlight (Sentinel Shot) and Moonlit Arrows (Light of Elune) were removed from the shared talent data file. The new build still uses both talents: Tyrande's hero entry, the tooltip appenders on the Sentinel Shot and Light of Elune buttons, and the validators that check for each talent all still refer to them. They may have been moved elsewhere rather than deleted, but the data given does not show this, so no change to the talents' behavior can be stated.",
+        "basis": "E198 (CTalent TyrandeHarshMoonlight, Abil TyrandeSentinelShot) and E199 (CTalent TyrandeMoonlitArrows, Abil TyrandeLightofElune) are removed from base.stormdata talentdata.xml. In the new build, references to TyrandeHarshMoonlight are found in CButton TyrandeSentinel (TooltipAppender Validator TyrandeHasHarshMoonlightTalent), CValidatorPlayerTalent TyrandeHasHarshMoonlightTalent and CHero Tyrande. References to TyrandeMoonlitArrows are found in CButton TyrandeLightOfElune, CValidatorPlayerTalent TyrandeHasMoonlitArrowsTalent and CHero Tyrande. The CHero text is truncated, so the kind of reference there is not visible. Whether a CTalent with these ids still exists in the new build, for example in a hero-specific file, is not shown.",
+        "entries": [
+          "E198",
+          "E199"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "TyrandeHarshMoonlight",
+            "mode": "entry"
+          },
+          {
+            "id": "TyrandeMoonlitArrows",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4423,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1748,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1295,
+    "output_tokens_details": {
+      "thinking_tokens": 673
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.021971,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChkshorUA3dtgYFRWbY9F",
+  "createdAt": "2026-12-06T17:28:40Z"
+}
