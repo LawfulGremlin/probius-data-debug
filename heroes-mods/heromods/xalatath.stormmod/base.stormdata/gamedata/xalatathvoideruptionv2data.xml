@@ -721,6 +721,12 @@
     <MaxTrackedUnits value="3" />
     <UnitAddedAtMaxRule value="ReplaceOldest" />
   </CBehaviorUnitTracker>
+  <CBehaviorBuff id="XalatathVoidEruptionV2OrbitTimestopBehavior" parent="StormTimeStopParent">
+    <Alignment value="Positive" />
+    <DisableValidatorArray value="XalatathVoidEruptionV2CoreMissileIsTimeStopped" />
+    <DisableEffect value="XalatathVoidEruptionV2HarbingersConsumptionApplyKineticSet" />
+    <EnableEffect value="XalatathVoidEruptionV2HarbingersConsumptionRemoveKineticSet" />
+  </CBehaviorBuff>
   <CBehaviorBuff id="XalatathVoidEruptionV2NonHeroesBuff" parent="StormBlindNonHeroes">
     <RemoveValidatorArray value="VoidEruptionV2TargetHasBlind" />
     <Duration value="1" />
