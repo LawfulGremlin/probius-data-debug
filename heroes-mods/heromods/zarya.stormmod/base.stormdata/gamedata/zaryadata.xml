@@ -1247,6 +1247,7 @@
     <TimeScaleSource Value="Global" />
     <BehaviorFlags index="Permanent" value="1" />
     <BehaviorFlags index="EnabledWhileDead" value="1" />
+    <ExpireEffect value="ZaryaGravitonSurgeDestroySearchPersistent" />
   </CBehaviorBuff>
   <CBehaviorBuff id="ZaryaGravitonSurgeTargetDuration">
     <DisplayDuration index="Self" value="1" />
@@ -1587,6 +1588,13 @@
     <EffectArray value="ZaryaGravitonSurgeInitialCreatePersistent" />
     <EffectArray value="ZaryaGravitonSurgeCenterCreateUnit" />
   </CEffectSet>
+  <CEffectDestroyPersistent id="ZaryaGravitonSurgeDestroySearchPersistent">
+    <WhichLocation Effect="ZaryaGravitonSurgeMissileImpactSet" Value="TargetPoint" />
+    <Effect value="ZaryaGravitonSurgeCreatePersistent" />
+    <Count value="1" />
+    <Radius value="1.25" />
+    <RequireCaster Value="Caster" />
+  </CEffectDestroyPersistent>
   <CEffectCreatePersistent id="ZaryaGravitonSurgeCreatePersistent">
     <PeriodCount value="40" />
     <InitialEffect value="ZaryaGravitonSurgeInitialSet" />

@@ -117,6 +117,7 @@
     <HostSiteOps Ops="SOpAttachHead SOpUpDefault MephistoSkinMoophistoCrownHoverActor MephistoSkinMoophistoCrownSpringActor" />
     <Scale value="0.400000" />
     <ModelFlags index="AutomateGlobalLoops" value="1" />
+    <On Terms="UnitDeath" Send="Destroy Immediate" />
   </CActorModel>
   <CModel id="MephistoSkinMoophistoConsumeSoulsCastFX" parent="MephistoConsumeSoulsCastFX">
     <Model value="Assets\Effects\Storm_FX_Mephisto_Moophisto_Consume_Cast\Storm_FX_Mephisto_Moophisto_Consume_Cast.m3" />
@@ -213,6 +214,8 @@
     <HeroSelectCutsceneFile value="Cutscenes\HeroSelectMephistoMoophisto.StormCutscene" />
     <TileCutsceneFile value="Cutscenes\FrameMephistoMoophisto.StormCutscene" />
     <EndOfMatchCutsceneFile value="Cutscenes\EndOfMatch\EndOfMatch_LineUp_MephistoMoophisto.StormCutscene" />
+    <DraftPickCutsceneFile value="Cutscenes\DraftPick_MephistoMoophisto.StormCutscene" />
+    <DraftCutsceneFile value="Cutscenes\Draft_MephistoMoophisto.StormCutscene" />
     <SortName value="Skin/SortName/MephistoMoophistoCommonVar1" />
     <ReleaseDate Month="11" Day="23" Year="2026" />
     <InfoText value="Skin/Info/MephistoMoophisto" />

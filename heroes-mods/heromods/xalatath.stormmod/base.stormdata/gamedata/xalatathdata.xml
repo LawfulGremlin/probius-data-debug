@@ -1756,7 +1756,7 @@
   <CBehaviorBuff id="XalatathShadowMarkCasterBehavior">
     <InitialEffect value="XalatathDisableXalatathWeaponFacingPlayer" />
     <Duration value="0.15" />
-    <FinalEffect value="XalatathEnableXalatathWeaponFacingPlayer" />
+    <FinalEffect value="XalatathEnableXalatathWeaponFacingPlayerShadowMark" />
     <RemoveValidatorArray value="CasterNotDazedOrDeadOrSilencedOrStasisOrStunnedExceptTimeStop" />
     <Modification>
       <StateFlags index="SuppressAttack" value="1" />
@@ -2881,7 +2881,6 @@
     <EffectArray Operation="Set" Reference="Effect,XalatathVoidVolley2MissileSearch,AreaArray[0].MaxCount" Value="4294967295" />
   </CEffectModifyPlayer>
   <CEffectSet id="XalatathDarkHeartRitualPrepSet">
-    <EffectArray value="XalatathWeaponDisablerHoldFireApplyBehavior" />
     <EffectArray value="XalatathDarkHeartRitualSetFacing" />
     <EffectArray value="DismountDecloakCasterSet" />
   </CEffectSet>
@@ -3632,6 +3631,11 @@
     <EffectArray Operation="Set" Reference="Weapon,XalatathHeroWeapon,Options[ContinuouslyFaceTarget]" Value="0" />
   </CEffectModifyPlayer>
   <CEffectModifyPlayer id="XalatathEnableXalatathWeaponFacingPlayer">
+    <WhichPlayer Value="Caster" />
+    <EffectArray Operation="Set" Reference="Weapon,XalatathHeroWeapon,Options[ContinuouslyFaceTarget]" Value="1" />
+  </CEffectModifyPlayer>
+  <CEffectModifyPlayer id="XalatathEnableXalatathWeaponFacingPlayerShadowMark">
+    <ValidatorArray value="XalatathDoesNotHaveVoidVolleyLockFacing" />
     <WhichPlayer Value="Caster" />
     <EffectArray Operation="Set" Reference="Weapon,XalatathHeroWeapon,Options[ContinuouslyFaceTarget]" Value="1" />
   </CEffectModifyPlayer>
@@ -5548,6 +5552,11 @@
     <CombineArray value="IsNotMounting" />
     <CombineArray value="HeroGenericNotCommandeeringVehicle" />
   </CValidatorCombine>
+  <CValidatorUnitHasBehavior id="XalatathDoesNotHaveVoidVolleyLockFacing">
+    <WhichUnit Value="Caster" />
+    <Behavior value="XalatathLockFacingPoint" />
+    <Negate value="1" />
+  </CValidatorUnitHasBehavior>
   <CWeaponLegacy id="XalatathHeroWeapon" parent="StormHeroMediumWeapon">
     <Options index="CanInitiateAttackOrder" value="0" />
     <Options index="OnlyFireWhileInAttackOrder" value="0" />

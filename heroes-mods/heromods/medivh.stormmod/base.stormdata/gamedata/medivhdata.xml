@@ -64,7 +64,7 @@
     <Effect value="MedivhForceOfWillInitialSet" />
     <Cost>
       <Vital index="Energy" value="60" />
-      <Cooldown TimeUse="8" />
+      <Cooldown TimeUse="7.5" />
     </Cost>
     <TargetFilters value="Heroic;Neutral,Enemy,Missile,Item,Stasis,Dead,Hidden" />
     <Range value="13" />
@@ -3037,7 +3037,7 @@
     <RechargeVitalRate value="50" />
   </CEffectCreateHealer>
   <CEffectDamage id="MedivhArcaneRiftDamage" parent="StormSpell">
-    <Amount value="185" />
+    <Amount value="200" />
     <MultiplicativeModifierArray index="MedivhArcaneCharge" Validator="MedivhSourceHasArcaneRiftArcaneChargeMarker" Modifier="0.15" Crit="1" />
     <FlatModifierArray index="MastersTouchDamage" Validator="MedivhHasArcaneRiftTheMastersTouchQuestComplete" Modifier="75" />
   </CEffectDamage>
