@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d551a55ff9ab139c21f221b0f0844c998f6222f0c07536c51217ff97da7b67f1",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "57aa443d313c46b6158f503233432465b91a6da5e08d622eafa935e00174cb15",
+  "output": {
+    "items": [
+      {
+        "subject": "Graviton Surge",
+        "kind": "unclear",
+        "text": "Graviton Surge's gravity field is now explicitly removed when the caster's 2.5-second Graviton Surge duration expires. What this changes in play cannot be determined from these lines.",
+        "basis": "E47: CBehaviorBuff ZaryaGravitonSurgeCasterDuration (Duration 2.5) gains ExpireEffect ZaryaGravitonSurgeDestroySearchPersistent. E48 (new): CEffectDestroyPersistent that destroys 1 persistent created by ZaryaGravitonSurgeCreatePersistent, searched within radius 1.25 of the ZaryaGravitonSurgeMissileImpactSet target point, requiring the caster as owner. Whether the persistent already had its own duration, and whether this alters the effective duration, is not shown.",
+        "entries": [
+          "E47",
+          "E48"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "ZaryaGravitonSurgeCreatePersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "ZaryaGravitonSurgeCasterDuration",
+            "mode": "references"
+          },
+          {
+            "id": "ZaryaGravitonSurgeCreatePersistent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3947,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1644,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 751,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 315
+    }
+  },
+  "usd": 0.015568,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChoQMTo2eXKHzJ2n4RpL6",
+  "createdAt": "2026-12-08T01:37:21Z"
+}

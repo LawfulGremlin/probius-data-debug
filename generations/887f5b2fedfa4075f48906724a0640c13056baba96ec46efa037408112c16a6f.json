@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "887f5b2fedfa4075f48906724a0640c13056baba96ec46efa037408112c16a6f",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "c4a755859ce4c349daa7963c4901eda33865cf7fb9b0eb69d6059f74ed4704cf",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "The only change is an actor message in a CActorModel (On Terms=UnitDeath Send=Destroy Immediate) that removes a cosmetic crown model; no game rules, effects or behaviours are altered."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "The added DraftPickCutsceneFile and DraftCutsceneFile fields on the CSkin only reference cutscene assets for the draft UI and do not change any gameplay values."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1774,
+    "cache_creation_input_tokens": 560,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 560
+    },
+    "output_tokens": 205,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.007838,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChoQPj5bPDGZ5mNYuSy2R",
+  "createdAt": "2026-12-08T01:37:21Z"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "genKey": "5999919c033003ff7393f771f1a05548733e8abbd889ff13f8d4be4f8d926f48",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "5c6771ef3aebfb0425b3904df8f1a7f9ccd1a6267f200b3d1f78d8bf8990cbcb",
+  "output": {
+    "items": [
+      {
+        "subject": "Graviton Surge",
+        "kind": "internal",
+        "text": "No change to Graviton Surge's duration. The gravity field already ends after 2.5 seconds (3.5 with Gravity Kills), and the caster's tracking effect, which has the same duration, now also explicitly removes it at that moment.",
+        "basis": "E47: ZaryaGravitonSurgeCasterDuration (Duration 2.5) gains ExpireEffect ZaryaGravitonSurgeDestroySearchPersistent. E48: CEffectDestroyPersistent destroys 1 ZaryaGravitonSurgeCreatePersistent near the impact point (radius 1.25, caster-owned). The persistent already lasts PeriodCount 40 x PeriodPeriod 0.0625 = 2.5 s. Gravity Kills adds 16 periods (+1.0 s) to it and +1.0 to the caster behavior Duration, so both stay equal at 3.5 s. The destroy therefore fires at the moment the persistent would end anyway. Whether the early destroy skips or triggers the FinalEffect (ZaryaGravitonSurgeFinalSearchArea) rests on engine semantics.",
+        "entries": [
+          "E47",
+          "E48"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 8100,
+    "cache_creation_input_tokens": 1748,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1748
+    },
+    "output_tokens": 1270,
+    "output_tokens_details": {
+      "thinking_tokens": 822
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.035892,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChoQNy4wh2nbxFt24fMgp",
+  "createdAt": "2026-12-08T01:37:21Z"
+}

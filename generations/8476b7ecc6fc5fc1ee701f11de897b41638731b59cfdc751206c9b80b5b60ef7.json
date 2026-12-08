@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "genKey": "8476b7ecc6fc5fc1ee701f11de897b41638731b59cfdc751206c9b80b5b60ef7",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "5ba53c40795785f70c7e0a8f9147563d71a9ec3e212068f2c6238c3f43d8e78a",
+  "output": {
+    "items": [
+      {
+        "subject": "Unbridled Energy",
+        "kind": "gameplay",
+        "text": "Damage dealt by the Summon Ultralisk Ultralisk now also grants Unbridled Energy's Spell Power. This applies to its initial charge impact, its Basic Attacks, and the splash damage from those attacks.",
+        "basis": "The effect KerriganUnbridledEnergyApplySpellpowerBehavior is added to KerriganUltraliskChargeDamageImpactSet (E2), KerriganUltraliskWeaponDamageSet (E3) and KerriganUltraliskWeaponSplashDamageSet (E1). Any validators on the behavior effect are not shown, so whether it applies only to Heroes is assumed from the tooltip.",
+        "entries": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3983,
+    "cache_creation_input_tokens": 1644,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 1644
+    },
+    "output_tokens": 709,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 410
+    }
+  },
+  "usd": 0.021632,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChoQM6ba5xasDGxXiWmZG",
+  "createdAt": "2026-12-08T01:37:21Z"
+}

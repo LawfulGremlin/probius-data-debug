@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "genKey": "33e8c6aef22e375dda10ccec0b57117ccca7d61b37c8283f3eb9f77939a20277",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "b7dd37450518052e26d1c914800818ca5a6b840aced19da31842f2747d00a0bf",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Graviton Surge's caster duration buff now explicitly destroys the gravity field persistent effect when it expires, instead of relying on the persistent's own timing.",
+        "basis": "E47 adds ExpireEffect=ZaryaGravitonSurgeDestroySearchPersistent to ZaryaGravitonSurgeCasterDuration, and E48 adds a CEffectDestroyPersistent that destroys ZaryaGravitonSurgeCreatePersistent within radius 1.25 of the impact point; this is a new behavior that fires an effect that changes game state."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 586,
+    "cache_creation_input_tokens": 560,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 560
+    },
+    "output_tokens": 224,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.005652,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChoQPj2d4W7MjkkLh4rPy",
+  "createdAt": "2026-12-08T01:37:21Z"
+}

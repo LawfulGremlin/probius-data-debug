@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d10b1c136792a36aac14a7e0de63de89fc2769c239495efcaf63ca3783e6f1d4",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "promptVersion": 3,
+  "outputSchema": 1,
+  "inputSha": "51a2487f24b34bae21a5c45e38ffcff31d61d202a308f6dd92a44f527c83fe1b",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect: all changes are to actor events (CActorUnit, CActorModel) that only manage PauseScale and a visual Launched status on the orb and flight-area models.",
+        "basis": "E11-E17 modify only CActorUnit/CActorModel On-event handlers (PauseScale, StatusSet Launched, SetOpacity); no effects, validators, behaviours, or numeric game values change."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4970,
+    "cache_creation_input_tokens": 560,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 560
+    },
+    "output_tokens": 165,
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    },
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+  },
+  "usd": 0.01383,
+  "stopReason": "end_turn",
+  "requestId": "msg_011ChoQPiyeAMa5FxwW6rtru",
+  "createdAt": "2026-12-08T01:37:21Z"
+}
