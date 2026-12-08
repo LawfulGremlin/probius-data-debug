@@ -16,6 +16,8 @@
   <const id="$XalatathVoidEruptionV2HarbingersConsumptionOrbitRadiusHalf" value="/($XalatathVoidEruptionV2HarbingersConsumptionOrbitDistance 2)" evaluateAsExpression="1" />
   <const id="$XalatathVoidEruptionV2HarbingersConsumptionOrbitRadiusSqrt3Half" value="*($XalatathVoidEruptionV2HarbingersConsumptionOrbitDistance /(sqrt(3) 2))" evaluateAsExpression="1" />
   <const id="$XalatathVoidEruptionV2MissileSpeed" value="/(-($XalatathVoidEruptionV2MissileTravelDistance $XalatathVoidEruptionV2ChargeForwardOffset) $XalatathVoidEruptionV2MissileTimeToReachDestination)" evaluateAsExpression="1" />
+  <const id="$XalatathVoidEruptionV2MaxOrbDurationPlusSlop" value="+(+($XalatathVoidEruptionV2MaxActualChannelTime $XalatathVoidEruptionV2MissileTimeToReachDestination) 0.125)" evaluateAsExpression="1" />
+  <const id="$XalatathVoidEruptionV2TimeToReachDestinationPlusSlop" value="+($XalatathVoidEruptionV2MissileTimeToReachDestination 0.125)" evaluateAsExpression="1" />
   <const id="$XalatathVoidEruptionV2MissileStartingScale" value="3.5" />
   <const id="$XalatathVoidEruptionV2OrbActorMaxScale" value="12" />
   <const id="$XalatathVoidEruptionV2OrbActorMaxScaleHarbingers" value="9" />
@@ -497,6 +499,8 @@
     <On Terms="UnitDeath" Target="XalatathVoidEruptionV2Enemy" Send="Destroy" />
     <On Terms="Effect.XalatathVoidEruptionV2LaunchDummy.Start" Target="XalatathVoidEruptionV2Ally" Send="PauseScale" />
     <On Terms="Effect.XalatathVoidEruptionV2LaunchDummy.Start" Target="XalatathVoidEruptionV2Enemy" Send="PauseScale" />
+    <On Terms="Effect.XalatathVoidEruptionV2LaunchDummy.Start" Target="XalatathVoidEruptionV2Ally" Send="StatusSet Launched 1" />
+    <On Terms="Effect.XalatathVoidEruptionV2LaunchDummy.Start" Target="XalatathVoidEruptionV2Enemy" Send="StatusSet Launched 1" />
     <On Terms="Effect.XalatathVoidEruptionV2LaunchDummy.Start" Target="XalatathVoidEruptionV2Ally" Send="SetOpacity 1.000000" />
     <On Terms="Effect.XalatathVoidEruptionV2LaunchDummy.Start" Target="XalatathVoidEruptionV2Enemy" Send="SetOpacity 1.000000" />
     <Model value="Invisible" />
@@ -510,7 +514,7 @@
     <On Terms="StatusOn.*.TimeStopPaused" Send="AnimSetPausedAll" />
     <On Terms="StatusOff.*.TimeStopPaused" Send="AnimSetPausedAll 0" />
     <On Terms="StatusOn.*.TimeStopPaused" Send="PauseScale" />
-    <On Terms="StatusOff.*.TimeStopPaused" Send="PauseScale 0" />
+    <On Terms="StatusOff.*.TimeStopPaused; !IsStatus Launched 1" Send="PauseScale 0" />
     <On Terms="ActorCreation" Send="SetScale $XalatathVoidEruptionV2MissileStartingScale" />
     <On Terms="ActorCreation" Send="SetScale $XalatathVoidEruptionV2OrbActorMaxScale $XalatathVoidEruptionV2MissileScaleGrowDuration" />
     <On Terms="ActorCreation" Send="SetOpacity" />
@@ -525,7 +529,7 @@
     <On Terms="StatusOn.*.TimeStopPaused" Send="AnimSetPausedAll" />
     <On Terms="StatusOff.*.TimeStopPaused" Send="AnimSetPausedAll 0" />
     <On Terms="StatusOn.*.TimeStopPaused" Send="PauseScale" />
-    <On Terms="StatusOff.*.TimeStopPaused" Send="PauseScale 0" />
+    <On Terms="StatusOff.*.TimeStopPaused; !IsStatus Launched 1" Send="PauseScale 0" />
     <On Terms="ActorCreation" Send="SetScale $XalatathVoidEruptionV2MissileStartingScale" />
     <On Terms="ActorCreation" Send="SetScale $XalatathVoidEruptionV2OrbActorMaxScale $XalatathVoidEruptionV2MissileScaleGrowDuration" />
     <On Terms="ActorCreation" Send="SetOpacity" />
@@ -543,6 +547,8 @@
     <On Terms="UnitDeath" Target="XalatathVoidEruptionV2EnemyOrbit" Send="Destroy" />
     <On Terms="Effect.XalatathVoidEruptionV2LaunchDummyTarget.Start" Target="XalatathVoidEruptionV2AllyOrbit" Send="PauseScale" />
     <On Terms="Effect.XalatathVoidEruptionV2LaunchDummyTarget.Start" Target="XalatathVoidEruptionV2EnemyOrbit" Send="PauseScale" />
+    <On Terms="Effect.XalatathVoidEruptionV2LaunchDummyTarget.Start" Target="XalatathVoidEruptionV2AllyOrbit" Send="StatusSet Launched 1" />
+    <On Terms="Effect.XalatathVoidEruptionV2LaunchDummyTarget.Start" Target="XalatathVoidEruptionV2EnemyOrbit" Send="StatusSet Launched 1" />
     <Model value="Invisible" />
   </CActorUnit>
   <CActorModel id="XalatathVoidEruptionV2AllyOrbit" parent="StormModelAnimationStyleContinuous">
@@ -554,7 +560,7 @@
     <On Terms="StatusOn.*.TimeStopPaused" Send="AnimSetPausedAll" />
     <On Terms="StatusOff.*.TimeStopPaused" Send="AnimSetPausedAll 0" />
     <On Terms="StatusOn.*.TimeStopPaused" Send="PauseScale" />
-    <On Terms="StatusOff.*.TimeStopPaused" Send="PauseScale 0" />
+    <On Terms="StatusOff.*.TimeStopPaused; !IsStatus Launched 1" Send="PauseScale 0" />
     <On Terms="ActorCreation" Send="SetScale $XalatathVoidEruptionV2MissileStartingScale" />
     <On Terms="ActorCreation" Send="SetScale $XalatathVoidEruptionV2OrbActorMaxScaleHarbingers $XalatathVoidEruptionV2MissileScaleGrowDuration" />
     <Model value="XalatathVoidEruptionV2MissileTier1" />
@@ -568,7 +574,7 @@
     <On Terms="StatusOn.*.TimeStopPaused" Send="AnimSetPausedAll" />
     <On Terms="StatusOff.*.TimeStopPaused" Send="AnimSetPausedAll 0" />
     <On Terms="StatusOn.*.TimeStopPaused" Send="PauseScale" />
-    <On Terms="StatusOff.*.TimeStopPaused" Send="PauseScale 0" />
+    <On Terms="StatusOff.*.TimeStopPaused; !IsStatus Launched 1" Send="PauseScale 0" />
     <On Terms="ActorCreation" Send="SetScale $XalatathVoidEruptionV2MissileStartingScale" />
     <On Terms="ActorCreation" Send="SetScale $XalatathVoidEruptionV2OrbActorMaxScaleHarbingers $XalatathVoidEruptionV2MissileScaleGrowDuration" />
     <Model value="XalatathVoidEruptionV2MissileTier1" />
@@ -577,13 +583,15 @@
   <CActorModel default="1" id="XalatathVoidEruptionV2FlightAreaWarningParent" parent="StormModelAnimationStyleContinuousUnit">
     <Aliases value="_TimeStopAffectedActor" />
     <On Terms="StatusOn.*.TimeStopPaused" Send="PauseScale" />
-    <On Terms="StatusOff.*.TimeStopPaused" Send="PauseScale 0" />
+    <On Terms="StatusOff.*.TimeStopPaused; !IsStatus Launched 1" Send="PauseScale 0" />
     <On Terms="ActorCreation" Send="SetOpacity $XalatathVoidEruptionV2FlightWarningAreaOpacity" />
     <On Terms="ActorCreation; !ValidateCreationEffect XalatathHasXalatathOrbitalEruptionTalent" Send="SetVisibility" />
     <On Terms="ActorCreation" Send="SetScale $XalatathVoidEruptionV2FlightMaxRadius $XalatathVoidEruptionV2MaxActualChannelTime" />
     <On Terms="Effect.XalatathVoidEruptionV2LaunchDummy.Start" Send="PauseScale" />
     <On Terms="Effect.XalatathVoidEruptionV2LaunchDummyTarget.Start" Send="PauseScale" />
     <On Terms="Effect.XalatathVoidEruptionV2LaunchDummy.Start" Send="SetVisibility 1" />
+    <On Terms="Effect.XalatathVoidEruptionV2LaunchDummy.Start" Send="StatusSet Launched 1" />
+    <On Terms="Effect.XalatathVoidEruptionV2LaunchDummyTarget.Start" Send="StatusSet Launched 1" />
     <Model value="XalatathVoidEruptionV2CursorSplat" />
     <Scale value="$XalatathVoidEruptionV2FlightMinRadius" />
     <Flags index="VisionTestCenterOnly" value="1" />
@@ -704,6 +712,11 @@
   <CBehaviorBuff id="XalatathVoidEruptionV2CancelNotAvailable">
     <Duration value="$XalatathVoidEruptionV2MinChannelTime" />
   </CBehaviorBuff>
+  <CBehaviorBuff id="XalatathVoidEruptionV2MissileTimedLife" parent="StormTimedLife">
+    <RemoveValidatorArray value="XalatathVoidEruptionV2CasterHasChannelOrMissileHasMover" />
+    <Duration value="$XalatathVoidEruptionV2MaxOrbDurationPlusSlop" />
+    <FinalEffect value="TimedLifeFate" />
+  </CBehaviorBuff>
   <CBehaviorBuff id="XalatathVoidEruptionV2FlightDamageController">
     <Period value="0.0625" />
     <InitialEffect value="XalatathVoidEruptionV2FlightSearchArea" />
@@ -721,6 +734,12 @@
     <MaxTrackedUnits value="3" />
     <UnitAddedAtMaxRule value="ReplaceOldest" />
   </CBehaviorUnitTracker>
+  <CBehaviorBuff id="XalatathVoidEruptionV2OrbitTimestopBehavior" parent="StormTimeStopParent">
+    <Alignment value="Positive" />
+    <DisableValidatorArray value="XalatathVoidEruptionV2CoreMissileIsTimeStopped" />
+    <DisableEffect value="XalatathVoidEruptionV2HarbingersConsumptionApplyKineticSet" />
+    <EnableEffect value="XalatathVoidEruptionV2HarbingersConsumptionRemoveKineticSet" />
+  </CBehaviorBuff>
   <CBehaviorBuff id="XalatathVoidEruptionV2NonHeroesBuff" parent="StormBlindNonHeroes">
     <RemoveValidatorArray value="VoidEruptionV2TargetHasBlind" />
     <Duration value="1" />
@@ -801,6 +820,7 @@
     <EffectArray value="HeroGenericTimeStopListenerApplyBehavior" />
     <EffectArray value="XalatathVoidEruptionV2ApplyCCListener" />
     <EffectArray value="XalatathVoidEruptionV2ApplyFlightController" />
+    <EffectArray value="XalatathVoidEruptionV2ApplyMissileTimedLife" />
     <EffectArray value="XalatathVoidEruptionV2MissileSetFacing" />
   </CEffectSet>
   <CEffectApplyBehavior id="XalatathVoidEruptionV2ApplyFlightController">
@@ -809,6 +829,21 @@
     </Marker>
     <Behavior value="XalatathVoidEruptionV2FlightDamageController" />
   </CEffectApplyBehavior>
+  <CEffectApplyBehavior id="XalatathVoidEruptionV2ApplyMissileTimedLife">
+    <Behavior value="XalatathVoidEruptionV2MissileTimedLife" />
+  </CEffectApplyBehavior>
+  <CEffectModifyBehaviorBuffDuration id="XalatathVoidEruptionV2SetTimedLifeDurationToFlightTime">
+    <WhichUnit Value="Source" />
+    <Behavior value="XalatathVoidEruptionV2MissileTimedLife" />
+    <Operation value="Set" />
+    <Value value="$XalatathVoidEruptionV2TimeToReachDestinationPlusSlop" />
+  </CEffectModifyBehaviorBuffDuration>
+  <CEffectModifyBehaviorBuffDuration id="XalatathVoidEruptionV2SetTimedLifeDurationToFlightTimeOnOrbit">
+    <WhichUnit Value="Target" />
+    <Behavior value="XalatathVoidEruptionV2MissileTimedLife" />
+    <Operation value="Set" />
+    <Value value="$XalatathVoidEruptionV2TimeToReachDestinationPlusSlop" />
+  </CEffectModifyBehaviorBuffDuration>
   <CEffectModifyUnit id="XalatathVoidEruptionV2MissileSetFacing">
     <FacingLocation Effect="XalatathVoidEruptionV2StartCastSet" Value="FocusPoint" />
     <FacingType value="LookAt" />
@@ -1049,6 +1084,7 @@
     <EffectArray value="XalatathVoidEruptionV2LaunchDummy" />
     <EffectArray value="RemoveTimeStopListenerFromSource" />
     <EffectArray value="HeroGenericTimeStopRemoveBehaviorFromSource" />
+    <EffectArray value="XalatathVoidEruptionV2SetTimedLifeDurationToFlightTime" />
     <EffectArray value="XalatathVoidEruptionV2HarbingersConsumptionEnumOrbitsSet" />
     <EffectArray value="XalatathVoidEruptionV2HarbingersConsumptionRemoveTimeStopFromOrbits" />
   </CEffectSet>
@@ -1073,7 +1109,8 @@
     <EffectArray value="XalatathVoidEruptionV2LaunchDummyTarget" />
     <EffectArray value="XalatathVoidEruptionV2RemoveCCListener" />
     <EffectArray value="RemoveTimeStopListenerFromTarget" />
-    <EffectArray value="HeroGenericTimeStopRemoveBehavior" />
+    <EffectArray value="XalatathVoidEruptionV2OrbitRemoveUnitTimestopBehavior" />
+    <EffectArray value="XalatathVoidEruptionV2SetTimedLifeDurationToFlightTimeOnOrbit" />
   </CEffectSet>
   <CEffectRemoveBehavior id="RemoveTimeStopListenerFromTarget">
     <BehaviorLink value="HeroGenericTimeStopListener" />
@@ -1083,7 +1120,7 @@
     <ValidatorArray value="XalatathSourceIsHarbingersConsumptionMissile" />
     <TrackerUnit Value="Source" />
     <BehaviorLink value="XalatathHarbingersConsumptionOrbitalTracker" />
-    <Effect value="HeroGenericTimeStopRemoveBehavior" />
+    <Effect value="XalatathVoidEruptionV2OrbitRemoveUnitTimestopBehavior" />
   </CEffectEnumTrackedUnits>
   <CEffectModifyCatalogNumeric id="XalatathVoidEruptionV2SetImpactScale">
     <CatalogModifications Operation="Set" Reference="Actor,XalatathVoidEruptionV2MissileInitialImpact,Scale">
@@ -1167,6 +1204,7 @@
     <EffectArray value="XalatathVoidEruptionV2ApplyCasterBehavior" />
     <EffectArray value="HeroGenericTimeStopListenerApplyBehavior" />
     <EffectArray value="XalatathVoidEruptionV2ApplyCCListener" />
+    <EffectArray value="XalatathVoidEruptionV2ApplyMissileTimedLife" />
     <EffectArray value="XalatathVoidEruptionV2MissileSetFacing" />
     <EffectArray value="XalatathVoidEruptionV2HarbingersConsumptionCreateOrbitUnitsSet" />
   </CEffectSet>
@@ -1222,9 +1260,10 @@
     </WhichLocation>
   </CEffectCreateUnit>
   <CEffectSet id="XalatathVoidEruptionV2HarbingersConsumptionChargeSpawnEffectSet">
-    <EffectArray value="HeroGenericTimeStopListenerApplyBehavior" />
+    <EffectArray value="XalatathVoidEruptionV2OrbitApplyUnitTimestopBehavior" />
     <EffectArray value="XalatathVoidEruptionV2AddTrackedHarbingersConsumptionUnit" />
     <EffectArray value="XalatathVoidEruptionV2ApplyFlightController" />
+    <EffectArray value="XalatathVoidEruptionV2ApplyMissileTimedLife" />
     <EffectArray value="XalatathVoidEruptionV2HarbingersConsumptionApplyKineticSet" />
   </CEffectSet>
   <CEffectAddTrackedUnit id="XalatathVoidEruptionV2AddTrackedHarbingersConsumptionUnit">
@@ -1244,6 +1283,15 @@
   <CEffectApplyKinetic id="XalatathVoidEruptionV2HarbingersConsumptionApplyKineticSet">
     <Kinetic value="XalatathVoidEruptionV2HarbingersConsumptionSet" />
   </CEffectApplyKinetic>
+  <CEffectRemoveKinetic id="XalatathVoidEruptionV2HarbingersConsumptionRemoveKineticSet">
+    <KineticLink value="XalatathVoidEruptionV2HarbingersConsumptionSet" />
+  </CEffectRemoveKinetic>
+  <CEffectApplyBehavior id="XalatathVoidEruptionV2OrbitApplyUnitTimestopBehavior">
+    <Behavior value="XalatathVoidEruptionV2OrbitTimestopBehavior" />
+  </CEffectApplyBehavior>
+  <CEffectRemoveBehavior id="XalatathVoidEruptionV2OrbitRemoveUnitTimestopBehavior">
+    <BehaviorLink value="XalatathVoidEruptionV2OrbitTimestopBehavior" />
+  </CEffectRemoveBehavior>
   <CKineticSet id="XalatathVoidEruptionV2HarbingersConsumptionSet">
     <KineticArray value="XalatathVoidEruptionV2OrbitKineticFollow" />
     <KineticArray value="XalatathVoidEruptionV2OrbitKineticRotate" />
@@ -1380,5 +1428,19 @@
   <CValidatorUnitCompareBehaviorCount id="VoidEruptionV2TargetHasBlind">
     <Value value="1" />
     <Behavior value="XalatathVoidEruptionV2BlindDebuff" />
+  </CValidatorUnitCompareBehaviorCount>
+  <CValidatorCombine id="XalatathVoidEruptionV2CasterHasChannelOrMissileHasMover">
+    <CombineArray value="XalatathHasVoidEruptionV2CasterBehavior" />
+    <CombineArray value="XalatathVoidEruptionV2SpawnUnitHasMissileMover" />
+  </CValidatorCombine>
+  <CValidatorUnitMover id="XalatathVoidEruptionV2SpawnUnitHasMissileMover">
+    <WhichUnit Effect="XalatathVoidEruptionV2CreateUnitSpawnSetSwitch" />
+    <Value value="XalatathVoidEruptionV2MissileMover" />
+    <Find value="1" />
+  </CValidatorUnitMover>
+  <CValidatorUnitCompareBehaviorCount id="XalatathVoidEruptionV2CoreMissileIsTimeStopped">
+    <WhichUnit Effect="XalatathVoidEruptionV2CreateUnitSpawnSetSwitch" />
+    <Categories index="TimeStop" value="1" />
+    <Compare value="GT" />
   </CValidatorUnitCompareBehaviorCount>
 </Catalog>
