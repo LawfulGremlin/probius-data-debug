@@ -6,10 +6,11 @@
   <const id="$XalatathVoidVolley2AoERadius" value="1.5" />
   <CEffectSet id="XalatathVoidVolley2PrepSet">
     <EffectArray value="DismountDecloakCasterSet" />
-    <EffectArray value="XalatathWeaponDisablerHoldFireApplyBehavior" />
+    <EffectArray value="XalatathVoidVolleyWeaponCooldownApply" />
     <EffectArray value="XalatathVoidVolley2ApplyCasterBehavior" />
     <EffectArray value="XalatathVoidVolleyExtendChargeControllerDuration" />
     <EffectArray value="XalatathDisableXalatathWeaponFacingPlayer" />
+    <EffectArray value="XalatathVoidVolleyLockFacingToPoint" />
   </CEffectSet>
   <CEffectApplyBehavior id="XalatathVoidVolley2ApplyCasterBehavior">
     <WhichUnit Value="Caster" />
@@ -24,6 +25,24 @@
     <Operation value="Max" />
     <Value value="$XalatathVoidVolleyCastBuffer" />
   </CEffectModifyBehaviorBuffDuration>
+  <CEffectModifyUnit id="XalatathVoidVolleyWeaponCooldownApply">
+    <ImpactUnit Value="Caster" />
+    <Weapon Weapon="XalatathHeroWeapon" CooldownOperation="Max" CooldownAmount="$XalatathVoidVolleyHoldFireDuration" />
+  </CEffectModifyUnit>
+  <CEffectSet id="XalatathVoidVolleyLockFacingToPoint">
+    <EffectArray value="XalatathLockFacingPointSetFacingInstant" />
+    <EffectArray value="XalatathVoidVolleyLockFacingPointApplyBehavior" />
+  </CEffectSet>
+  <CEffectModifyUnit id="XalatathLockFacingPointSetFacingInstant" parent="LockFacingSetFacingInstantParent">
+    <FacingLocation Effect="XalatathVoidVolleyLockFacingToPoint" Value="TargetPoint" />
+  </CEffectModifyUnit>
+  <CEffectModifyUnit id="XalatathLockFacingPointSetFacing" parent="LockFacingSetFacingParent">
+    <FacingLocation Effect="XalatathVoidVolleyLockFacingToPoint" Value="TargetPoint" />
+  </CEffectModifyUnit>
+  <CEffectApplyBehavior id="XalatathVoidVolleyLockFacingPointApplyBehavior">
+    <WhichUnit Value="Caster" />
+    <Behavior value="XalatathLockFacingPoint" />
+  </CEffectApplyBehavior>
   <CEffectSet id="XalatathVoidVolley2InitialSet">
     <TargetLocationType value="Point" />
     <EffectArray value="XalatathVoidVolleyChargeRemoveStackSet" />
@@ -229,7 +248,6 @@
     <MaxTrackedUnits value="30" />
   </CBehaviorUnitTracker>
   <CBehaviorBuff id="XalatathVoidVolley2CasterBehavior">
-    <InitialEffect value="XalatathDisableXalatathWeaponFacingPlayer" />
     <Duration value="$XalatathVoidVolleyCastTime" />
     <RemoveValidatorArray value="CasterNotDazedOrDeadOrSilencedOrStasisOrStunnedExceptTimeStop" />
     <Modification>
@@ -241,7 +259,12 @@
       <AbilClassDisableArray index="CAbilEffectTarget" value="1" />
       <AbilLinkEnableArray value="XalatathVoidVolley" />
     </Modification>
+  </CBehaviorBuff>
+  <CBehaviorBuff id="XalatathLockFacingPoint" parent="LockFacingParent">
+    <Duration value="$XalatathVoidVolleyHoldFireDuration" />
+    <InitialEffect value="XalatathDisableXalatathWeaponFacingPlayer" />
     <FinalEffect value="XalatathEnableXalatathWeaponFacingPlayer" />
+    <PeriodicEffect value="XalatathLockFacingPointSetFacing" />
   </CBehaviorBuff>
   <CBehaviorBuff id="XalatathVoidVolleyCommittedBehavior">
     <Duration value="$XalatathVoidVolleyCastTime" />
