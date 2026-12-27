@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "genKey": "230ea10880523f4d21fb0cf066014ddf4d085d855757033d39f19a20b3f20833",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "7fdf7d8c3bb222e43c4fb417ffa01b84341699edabdba882c01471a015909734",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "Constants resolve to the same values: ManaCost 100, Cooldown 80, StackCountBase floor(6/0.125)=48, BossaNova floor(4/0.125)=32, difference -(48 32)=-16 so the Bossa Nova modification value -(-16)... evaluates to -16 as before, and decay period 0.125 is unchanged."
+      },
+      {
+        "item": "V2",
+        "verdict": "gameplay",
+        "text": "Push Off's scan-marker removal effect no longer has an explicit location and so no longer defaults to the caster's position, which could change where it searches if it is ever invoked.",
+        "basis": "The WhichLocation CasterUnit field was removed from CEffectDestroyPersistent LucioPushOffHeavyCastersDestroySearchPersistent, which still has Radius 1.25 and a search Effect, so the search origin changes."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "No gameplay effect.",
+        "basis": "SearchFilters in LucioCrossfadeSearchArea lists the same flags (Neutral, Enemy, Structure, ImmuneToFriendlyAbilities, Missile, Hidden, Stasis, Dead) in a different order; the exclusion set is identical."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3855,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 449,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.012256,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT88AhjC6LSSKMW8hHV",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

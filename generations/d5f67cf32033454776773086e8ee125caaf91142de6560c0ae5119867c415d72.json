@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d5f67cf32033454776773086e8ee125caaf91142de6560c0ae5119867c415d72",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "bbc327c32494cab34c49f7bf2eae4f41ad57e531c9207260cae924822b0759c5",
+  "output": {
+    "items": [
+      {
+        "subject": "Shadow Mark",
+        "kind": "unclear",
+        "text": "The effect set that makes the Dark Heart chase Shadow Marked targets no longer runs the 1-range detonation search that triggered the Dark Heart's detonation on a marked target. The same search still exists in a separate Void Minion version, which was not changed. Whether the Dark Heart now detonates on marked targets through some other mechanism is not shown by the data seen so far.",
+        "basis": "XalatathShadowMarkUnitTrackerDetonationSearch was removed from the EffectArray of CEffectSet XalatathChaseMarkedTargetSet, which now holds only XalatathShadowMarkUnitTrackerEnum. The removed effect is a CEffectEnumArea (SourceUnit, Radius 1, MaxCount 1, AreaArray Effect XalatathDarkHeartRitualDetonateOnMarkedSet). The set is used only by the CEffectSwitch XalatathChaseTargetSwitch (case XalatathHasShadowMarkedTargetsTracked). The Void Minion search XalatathVoidMinionShadowMarkUnitTrackerDetonationSearch is a copy without MaxCount. It also refers to the detonate set and was not changed. Still unknown: what XalatathShadowMarkUnitTrackerEnum does, and whether the old search is referenced by a behavior or script.",
+        "entries": [
+          "E257544"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathShadowMarkUnitTrackerEnum",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathShadowMarkUnitTrackerDetonationSearch",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathDarkHeartRitualDetonateOnMarkedSet",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5680,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1161,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 537
+    }
+  },
+  "usd": 0.023148,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT63pCwKzYWBusfjXNM",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

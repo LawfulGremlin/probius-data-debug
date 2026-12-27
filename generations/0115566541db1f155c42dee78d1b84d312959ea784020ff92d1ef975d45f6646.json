@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0115566541db1f155c42dee78d1b84d312959ea784020ff92d1ef975d45f6646",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "cc39e068bb4d03edc9ced496ebbda2aa25039eaa5f549390cb0d42d4ab957a25",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect: the added Visibility=Hidden on the damage effect only controls whether the effect's visual and actor messages are shown, and the damage stays 80.",
+        "basis": "The only change in CEffectDamage#NecromancerBonePrisonDamage is the added <Visibility value=\"Hidden\" />; <Amount value=\"80\" /> is unchanged."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 224,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 384,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 228
+    }
+  },
+  "usd": 0.004344,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT8TcVaGgaixk7YamQ4",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

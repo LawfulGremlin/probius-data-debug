@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "18cba5728b4940c4745992bcecfe7d7226f63e7cd2a36e4b41077c41519e615f",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "d4ab10f4b45d329a2a106959f03cb43294b1b4513c125eaaf5dfe67a88ab2044",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The changes add a bundle entry with a product ID, tile texture and release date, and swap the home screen hero and intro music. None of these touches game rules."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The entries are a CPortraitPack and a CRewardPortrait with a product ID, icon and license. These are cosmetic collection items only."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The warning CreatePersistent effects have no periodic effect, only a validator, so they do nothing beyond driving the warning actor. The missile and damage effects (ImpactEffect, movers, AmmoUnit) are unchanged. The launch set now points at a WeaponLaunchMissileSwitch whose definition is not in this diff, so this verdict assumes that switch already launches the same missile as before."
+      },
+      {
+        "item": "V4",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The two CTalent definitions (Face and Abil only) were removed from talentdata.xml, and the description says they were re-added unchanged in Tyrande's hero data file. The contents are identical, so nothing changes in behavior."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6365,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 964,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 556
+    }
+  },
+  "usd": 0.022426,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT8TxaRD2pnkS2v4vtG",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

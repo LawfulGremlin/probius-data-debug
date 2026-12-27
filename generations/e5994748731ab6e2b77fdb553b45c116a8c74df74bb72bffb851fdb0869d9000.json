@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e5994748731ab6e2b77fdb553b45c116a8c74df74bb72bffb851fdb0869d9000",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "56a2523033c47995072398581be637fbffe0aa1ddcbdaa28fff9f18a25125163",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Enemies damaged through the Dark Heart's damage link are now also registered in the shared summoned-unit damaged-unit tracker, the same mechanism used for other summons such as Jaina's Water Elemental and Anub'arak's beetles. What the tracker is used for here is not visible in the given data, so the gameplay effect is unknown.",
+        "basis": "CEffectSet XalatathDarkHeartRitualDamageLinkImpactSet gains EffectArray XalatathDarkHeartRitualDamagedUnitTrackedAdd. That is a new CEffectAddTrackedUnit with parent StormSummonedUnitDamagedUnitTrackerAdd, which adds TrackedUnit=Target to behavior StormSummonedUnitDamagedUnitTracker. TrackerUnit is the Target of effect XalatathDarkHeartRitualApplyDamageLinkBuff. Seven other heroes' summons use the same parent. Nothing seen so far reads the tracker.",
+        "entries": [
+          "E141983",
+          "E163751"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitDamagedUnitTracker",
+            "mode": "entry"
+          },
+          {
+            "id": "StormSummonedUnitDamagedUnitTracker",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6900,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1005,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 531
+    }
+  },
+  "usd": 0.024028,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT6N5od3d1fLPsMptqV",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

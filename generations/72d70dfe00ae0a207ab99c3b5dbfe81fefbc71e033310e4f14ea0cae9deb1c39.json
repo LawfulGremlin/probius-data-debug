@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "genKey": "72d70dfe00ae0a207ab99c3b5dbfe81fefbc71e033310e4f14ea0cae9deb1c39",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "f1af440a7f9d35dbd270e162498fdf3aab48cd49339a3c1dea542c7896bbdf4f",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "No gameplay effect: Disengage still goes on its full cooldown when Go for the Throat is cast, and only outside Worgen form.",
+        "basis": "The new GreymaneDisengageHeroicUseModifyCooldown keeps the GreymaneNotInWorgenForm validator, the Caster impact and the Set operation on GreymaneDisengage,Execute. It uses Fraction Cooldown=1, which sets the ability's own full cooldown. The old hard-coded 5 and the Running Wild 4 are not visible as a change in these entries, so I am assuming the ability's own cooldown already reflects Running Wild."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1549,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 851,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 612
+    }
+  },
+  "usd": 0.011664,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT7vZCftQDwfRVY5f7H",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "genKey": "24dab0fc152c2e1b0b2373b5892f64432c2cf6fc2a722c6e1ae2091c2d8c4dea",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "64f3314918f455c95b0093e27ff32e4380853412fa5f6e665c4ff690e2492d60",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Enemies damaged through the Dark Heart's damage link are now also added to the Dark Heart's list of damaged units, which holds up to 15 units and replaces the oldest when full. The Dark Heart already carried this tracker, as do Xal'atath's Void Minions, Anub'arak's beetles and Arthas' ghouls. The tracker can be used to apply a physical-damage effect or a reveal effect to the tracked units, or to clear the list. The data shown does not say which mechanic calls those effects for the Dark Heart, so the gameplay effect is still unknown.",
+        "basis": "E141983 adds EffectArray XalatathDarkHeartRitualDamagedUnitTrackedAdd to XalatathDarkHeartRitualDamageLinkImpactSet. E163751 is a CEffectAddTrackedUnit with parent StormSummonedUnitDamagedUnitTrackerAdd, which adds TrackedUnit=Target to behavior StormSummonedUnitDamagedUnitTracker. Here TrackerUnit is the Target of XalatathDarkHeartRitualApplyDamageLinkBuff. The tracker has MaxTrackedUnits=15 and UnitAddedAtMaxRule=ReplaceOldest, and is Permanent and EnabledWhileDead. CUnit XalatathDarkHeartRitual already has the behavior. Readers of the tracker seen so far are StormSummonedUnitEnumDamagedUnitsPhysical (applies StormSummonedUnitDamageImpactSetPhysical), StormSummonedUnitEnumDamagedUnitsSpell (applies AbilityImpactRevealDummyDamage) and StormSummonedUnitClearDamagedUnit. Who fires them is not shown.",
+        "entries": [
+          "E141983",
+          "E163751"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitEnumDamagedUnitsPhysical",
+            "mode": "references"
+          },
+          {
+            "id": "StormSummonedUnitEnumDamagedUnitsSpell",
+            "mode": "references"
+          },
+          {
+            "id": "StormSummonedUnitClearDamagedUnit",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 9547,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1326,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 547
+    }
+  },
+  "usd": 0.032532,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT6znuzcQS1XJ9VGN4f",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

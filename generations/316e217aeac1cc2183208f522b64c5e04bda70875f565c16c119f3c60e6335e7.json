@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "genKey": "316e217aeac1cc2183208f522b64c5e04bda70875f565c16c119f3c60e6335e7",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "31241bb8f31c05c55a58053219c50b5166314c41cb3926f4a622b923ff620e0e",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "Void Eruption's damage and impact handling is set up in a new group of data entries. Contact damage along the orb's path and the explosion damage both scale with charge, and critical hits only apply once the orb is at maximum charge. The explosion also still reduces Harbinger's Consumption's cooldown for each enemy Hero hit. The path search runs every 0.0625 seconds, with a per-target cooldown tied to a constant, so this does not show how often damage is dealt. The current tooltip says every 0.25 seconds. The new entries are added only, with no old entries or constant values shown. It is therefore unknown whether any damage, radius, timing or behavior differs from before, or whether this is only a rebuild with the same result.",
+        "basis": "All entries are new in xalatathvoideruptionv2data.xml. Token counters ScaleTokenCounter (max $XalatathVoidEruptionV2TokenMaxCount) and ExplosionScaleTokenCounter (max $...ExplosionTokenMaxCount) drive the crit validators XalatathVoidEruptionHasMaxTokens and ...HasMaxExplosionTokens (token count GE max), combined with CritAliasSpellPower. FlightDamage uses FlightDamageAccumulator and ExplosionDamage uses ExplosionDamageAccumulator. FlightDamageController has Period 0.0625 and runs FlightSearchArea, whose radius is $...FlightMinRadius plus RadiusAccumulator. ApplyFlightController has a Marker with Duration $...FlightDamageCooldown. MissileImpactSet runs SetImpactScale and MissileImpactSwitch, which chooses between the Harbinger's Consumption orbit search and MissileImpactSearch. MissileImpactSearch has radius $...ExplosionMinRadius plus ExplosionRadiusAccumulator. LaunchMissile references MissileImpactSet. ExplosionImpactSet includes XalatathOrbitalEruptionHeroHitCooldownReduction. The old entries, the constant values and the link from the ability to these entries are not shown.",
+        "entries": [
+          "E300805",
+          "E881516",
+          "E529817",
+          "E20304",
+          "E313828",
+          "E773422",
+          "E635194",
+          "E129645",
+          "E506395",
+          "E40278",
+          "E721475",
+          "E24806",
+          "E261947",
+          "E995664",
+          "E540697",
+          "E418133",
+          "E921735",
+          "E91138",
+          "E192416"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2LaunchMissile",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidEruptionV2CreateUnitSpawnSetSwitch",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 11079,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2006,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1086
+    }
+  },
+  "usd": 0.042396,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT4ejcYprCahLWrMc1m",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

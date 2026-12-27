@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "83f4b56786fed2ccd709963e1eb78a62e7d7821d4dec96dfa1bed2f00163ffbd",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "ab7c5ea059fc4a42246b6c009eff8c90d143490d46f6b30cf136e15990fcd07f",
+  "output": {
+    "items": [
+      {
+        "subject": "Shadow Mark",
+        "kind": "unclear",
+        "text": "The effect set that makes the Dark Heart chase Shadow Marked targets no longer runs the detonation search. That search checked for a target within 1 range of the Dark Heart and applied the detonate-on-marked effect. No other game data refers to the search any more, so this path no longer triggers the Dark Heart detonation on marked targets. Whether the detonation is now triggered by another mechanism is not visible in the given data.",
+        "basis": "XalatathShadowMarkUnitTrackerDetonationSearch was removed from the EffectArray of CEffectSet XalatathChaseMarkedTargetSet. The effect still exists as a CEffectEnumArea (SourceUnit, Radius 1, MaxCount 1, AreaArray Effect XalatathDarkHeartRitualDetonateOnMarkedSet) but has no references in the new build's catalog. A Galaxy script reference is not excluded.",
+        "entries": [
+          "E257544"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartRitualDetonateOnMarkedSet",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathChaseMarkedTargetSet",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4948,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1097,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 662
+    }
+  },
+  "usd": 0.021044,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT5Naneo5LceeA1zxiP",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

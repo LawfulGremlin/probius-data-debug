@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "genKey": "3a06bd517386ae2bbf8610bf3eb2fba558085dddb7dff4fd51cb030f713848de",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "b7c1069cb84d8ec4be4a00846f33131f65cb1e62ce8295609b99541f25769d02",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "Void Eruption has been rebuilt as a new version of the ability, and the hero now uses it instead of the old one. It keeps the 80 Mana cost, 75 second cooldown and 500 range shown in the tooltip. The old Cancel button was an instant ability with a 1.5 second cooldown. The new Cancel button is a quick-cast targeted ability with a 0.5 second base cooldown. On cast, that cooldown is set to a minimum channel time, so Cancel cannot be used before then. The value of that minimum channel time and the old ability's launch behaviour are not shown. Being Dazed during the channel now interrupts it. The data does not show how this differs from the old behaviour, so no player-visible change can be stated.",
+        "basis": "CUnit HeroXalatath AbilArray and CHero HeroAbilArray now use XalatathVoidEruptionV2 and XalatathVoidEruptionV2Cancel. Both are in the new xalatathvoideruptionv2data.xml. The old CAbilEffectInstant XalatathVoidEruptionCancel has Cooldown TimeStart/TimeUse 1.5, and the new CAbilEffectTarget XalatathVoidEruptionV2Cancel has Cooldown TimeUse 0.5, Range 500 and ForceQuickCast. XalatathVoidEruptionV2ModifyCooldown sets the Cancel cooldown to $XalatathVoidEruptionV2MinChannelTime, and CancelNotAvailable lasts for that time. The constant values and the old ability's own data are not shown. The Daze interrupt is XalatathVoidEruptionV2DazeInterrupted with a 0.125 s duration, which removes Active with a cancel.",
+        "entries": [
+          "E402674",
+          "E104270",
+          "E5071",
+          "E149139",
+          "E824199",
+          "E774174",
+          "E364797",
+          "E330239",
+          "E956573",
+          "E622698",
+          "E443297",
+          "E68833",
+          "E50589",
+          "E879849",
+          "E469408",
+          "E447369",
+          "E581847",
+          "E586559",
+          "E595286",
+          "E223224",
+          "E876448",
+          "E306284",
+          "E252879",
+          "E530905",
+          "E105441",
+          "E661664",
+          "E645194",
+          "E829605",
+          "E897438",
+          "E908831",
+          "E182910",
+          "E575967",
+          "E688241",
+          "E788392",
+          "E445259",
+          "E529800",
+          "E144524",
+          "E304442",
+          "E320979"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruption",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruptionV2",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 18879,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1631,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 781
+    }
+  },
+  "usd": 0.054246,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT4EmTmTxqKGmuW7yWP",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

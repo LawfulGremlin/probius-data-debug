@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ae0eda28a6f775e56ac77bc26e8841138dc483eef72bb860dce28ce05c9a2a5e",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "2693cfa9cf87ef747f60a4a3559a03339150c49e1749000a4fcee000e85d07f5",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Skin registration, sound/model replacements, texture macros, portrait lighting, reward licenses, release date and cutscene entries are all presentation or catalog data. The new skin's ModelMacroRun entries only run actor macros, and no abilities, effects or behaviours change."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The added CSound entries only define audio assets, volume, pitch and stop actions. They are swapped in through skin sound replacements and do not touch any ability, effect or behaviour."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The changes are model animation files, actor events, an actor sound, a crown model and actor site-ops (offset and spring). The Hearthstone listener only sends HostSiteOpsSet to the actor (a visual host-site change) and does not alter the Hearthstone ability. None of it affects game rules."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 20930,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 329,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.045206,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT8Sbiao26MWRZ2Rb2u",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

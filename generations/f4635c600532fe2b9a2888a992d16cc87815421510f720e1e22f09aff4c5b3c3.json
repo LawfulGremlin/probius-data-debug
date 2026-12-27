@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f4635c600532fe2b9a2888a992d16cc87815421510f720e1e22f09aff4c5b3c3",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "e1f6a217650d974f99dc7d1aa0a67988a86a947adced8a4d7fb3ba95db21c4b5",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Cho'gall's inner collision radius after Surging Fist now resets to 0.9375 instead of 1.",
+        "basis": "In CEffectModifyPlayer#ChoSurgingFistResetUnitRadius, the InnerRadius Set value changed from the literal 1 to $ChoUnitInnerRadius, which is a const of 0.9375. The Radius change (1.1875 to $ChoUnitRadius = 1.1875) and the HeroCho unit values are unchanged."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1877,
+    "cache_creation_input_tokens": 560,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 560,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 329,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 133
+    }
+  },
+  "usd": 0.008444,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT7i7bKHeTX8L2eNP5u",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

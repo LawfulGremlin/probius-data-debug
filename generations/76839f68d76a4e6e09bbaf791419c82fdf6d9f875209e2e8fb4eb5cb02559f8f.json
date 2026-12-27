@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "genKey": "76839f68d76a4e6e09bbaf791419c82fdf6d9f875209e2e8fb4eb5cb02559f8f",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "7bdddbeaddf28597c47440fc6d57f7d6819bc3abbaace1b0b010c40ebf102ef8",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Basic Attacks against non-Heroes now start the Void Volley charge decay timer on every hit that adds charge. Previously the timer started only when a charge was completed. Basic Attacks also no longer add Void Volley charge while Xal'atath is Blinded or when the target is evading. A partial charge from non-Hero attacks is now also cleared when the charge expires.",
+        "basis": "New XalatathWeaponPreImpactSet runs XalatathVoidVolleyChargeApplyStackSet before the Basic Attack impact. That set has validator CasterNotBlindedAndTargetNotEvading (CasterNotBlinded AND TargetNotEvading). It applies XalatathVoidVolleyChargeDurationController to the Caster, then XalatathVoidVolleyChargeIncrementGainSwitch (TargetIsHero -> IncrementTokenCount, default -> NonHeroChargeSwitch), then XalatathVoidVolleyChargePrimedBehavior to the Caster (gated by XalatathVoidVolleyChargeValidator). The DurationController and Primed applications were removed from XalatathVoidVolleyNonHeroChargeCompleteSet, which now only increments the token count and removes the non-hero marker. XalatathVoidVolleyChargeExpireSet now also runs XalatathVoidVolleyRemoveNonHeroChargeMarker. The old Hero-hit flow and the weapon that calls the new set are not in the data, so whether Hero hits or the blind/evade check changed is a best reading.",
+        "entries": [
+          "E583904",
+          "E520455",
+          "E672590",
+          "E592887",
+          "E772634"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6433,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1760,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1157
+    }
+  },
+  "usd": 0.030644,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT5kJ13ZtRWqFAJ3hdy",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

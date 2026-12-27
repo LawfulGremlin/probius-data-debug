@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d6a62e5956e79cfb9281352f70fdec64607e61331b267e0e8cf9e7eb855b2bc5",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "a8ac1abda7ef947039b7483ccd8be3ffb21419f8d4edae99e3d93bb3fa0dfdc5",
+  "output": {
+    "items": [
+      {
+        "subject": "Shadow Mark",
+        "kind": "internal",
+        "text": "No change to Shadow Mark's gameplay. The impact search was reorganized so the inner and outer areas are searched directly instead of through a switch that picks between them. Targets in the center still take the center impact, and all other targets hit still take the outer impact.",
+        "basis": "Old: XalatathShadowMarkTargetSearch had one AreaArray (outer radius) running XalatathShadowMarkImpactSwitch, which used validator XalatathShadowMarkTargetIsInInnerArea to pick XalatathShadowMarkInnerImpactSet, otherwise (CaseDefault) XalatathShadowMarkOuterImpactSet. New: two AreaArrays, the inner radius ($XalatathShadowMarkInnerImpactRange) running InnerImpactSet and the outer radius running OuterImpactSet. The set contents are unchanged. This assumes a target found in several overlapping areas is only affected by the first one, as I recall the engine doing for tiered splash, and that the inner radius constant matches the old validator's range (the validator was not checked).",
+        "entries": [
+          "E942580"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5541,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1005,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 585
+    }
+  },
+  "usd": 0.02131,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT5NMtzsj9oDvhEZ8PZ",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

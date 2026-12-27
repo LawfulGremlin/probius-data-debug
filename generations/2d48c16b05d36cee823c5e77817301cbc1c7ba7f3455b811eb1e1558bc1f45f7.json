@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "genKey": "2d48c16b05d36cee823c5e77817301cbc1c7ba7f3455b811eb1e1558bc1f45f7",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "1f21ea5005ceae055435d638ee03f2ebdbd9349dd3802a1027c8d793bf357b75",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Portal's cooldown is now read from $MedivhPortalCooldown instead of a fixed 16 seconds, so it changes if that constant's value is not 16.",
+        "basis": "E550842 changes CAbilEffectTarget#MedivhPortalInstant Cooldown TimeUse from 16 to $MedivhPortalCooldown. No const for it is added in this change set, so its value can't be confirmed as 16. The mana cost edits (65 to $MedivhPortalManaCost) are equivalent."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only the TooltipVitalOverrideText string on the CButton changes, which is display text."
+      },
+      {
+        "item": "V3",
+        "verdict": "agree",
+        "text": "",
+        "basis": "$MedivhRavenSightRadius is 7, the same as the old Sight value. $MedivhDustOfAppearanceSightBonus is 7*0.25 = 1.75, the same as the old SightBonus."
+      },
+      {
+        "item": "V4",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The change adds a CActorSplat and a CModel for a targeting circle. Both are visual actor and model data with no gameplay fields."
+      },
+      {
+        "item": "V5",
+        "verdict": "gameplay",
+        "text": "AI-controlled Medivh now picks different talents in several of its preset builds, including Stable Portal, Temporal Flux and Arcane Charge.",
+        "basis": "E63253 changes TalentsArray entries within CHero#Medivh TalentAIBuildsArray, which determine the talents bots choose."
+      },
+      {
+        "item": "V6",
+        "verdict": "agree",
+        "text": "",
+        "basis": "E160403 adds a CValidatorPlayerTalent that no other entry in this change set references, so it has no effect."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5482,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1234,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 630
+    }
+  },
+  "usd": 0.02336,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT8PgbkvWDk1ukXwRoC",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

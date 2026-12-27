@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "genKey": "1a57b7243587b085d20c0be37c7961dfed81e25f67f7a5e97bf41eb36543b716",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "8a79e35769baf73d4b0515b6e1b7ab00dd78e08aeaabf2f70b4b32cfc586be7d",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "Void Eruption's orb handling has been reworked: the orb is now a dedicated untargetable, unselectable unit that is created, moved to Xal'atath, and launched along a fixed-length path at a fixed speed, with its own cancel handling and a separate path for Harbinger's Consumption's orbiting orbs. Launch is blocked while Xal'atath is dazed, dead, silenced, stunned or in stasis. The ability itself is unchanged in the data (80 Mana, 75 second cooldown, 500 range, matching its tooltip), and the older orb actor still exists. The added entries do not show whether damage, speed, range or timing differ from before, because no old values or constants are visible.",
+        "basis": "The added entries are in xalatathvoideruptionv2data.xml, in which CAbilEffectTarget XalatathVoidEruptionV2 already exists unchanged (Energy 80, Cooldown TimeUse 75, Range 500, button XalatathVoidEruption). The new unit XalatathVoidEruptionV2Missile, its spawn, launch, cancel and mover use $XalatathVoidEruptionV2MissileSpeed and $XalatathVoidEruptionV2MissileTravelDistance, whose values are not shown. The old actor XalatathVoidEruptionMissile in xalatathvoideruptiondata.xml is still present. It is unclear whether the added entries replace an earlier handling or are a new addition, and no damage or timing fields are among them.",
+        "entries": [
+          "E655553",
+          "E213955",
+          "E176442",
+          "E524961",
+          "E82269",
+          "E224780",
+          "E637693",
+          "E104015",
+          "E187991",
+          "E981032",
+          "E349423",
+          "E717726",
+          "E808619",
+          "E167255",
+          "E620032",
+          "E563324",
+          "E285467",
+          "E193702",
+          "E446719",
+          "E628756",
+          "E275412",
+          "E444882",
+          "E475864",
+          "E101932",
+          "E229044",
+          "E552703",
+          "E775553",
+          "E858533",
+          "E809967",
+          "E122065",
+          "E258195",
+          "E486307",
+          "E810180",
+          "E694386"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2StartCastSet",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruptionV2FireMissileSet",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidEruptionV2PersistentsSet",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 15553,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1720,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 929
+    }
+  },
+  "usd": 0.048484,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT4CqdMJKrEMJ2sXbKD",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

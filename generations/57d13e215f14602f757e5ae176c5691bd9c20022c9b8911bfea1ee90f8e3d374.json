@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "genKey": "57d13e215f14602f757e5ae176c5691bd9c20022c9b8911bfea1ee90f8e3d374",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "376445027baad4301b640e8537b5654f5be549cadcedcda76dc8d015c0f32e29",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloak of Shadows",
+        "kind": "gameplay",
+        "text": "The Movement Speed effect after Void Step no longer also grants Spell Armor. Spell Armor is still granted while Xal'atath is teleporting.",
+        "basis": "The apply/remove behavior now points to the new XalatathCloakOfShadowsMoveSpeed buff, which has only UnifiedMoveSpeedFactor ($XalatathCloakOfShadowsSpeedBonus) and Duration $XalatathCloakOfShadowsSpellArmorAndMoveSpeedDuration. The removed XalatathCloakOfShadowsSpellArmorAndMoveSpeed buff also had ArmorModification Ability = $XalatathCloakOfShadowsSpellArmorBonus for all armor sets. The only remaining user of $XalatathCloakOfShadowsSpellArmorBonus is the CTalent XalatathCloakOfShadows, which sets it on XalatathVoidStepCasterBehavior, the buff active during the teleport. So Spell Armor remains during teleporting and is gone from the post-teleport buff.",
+        "entries": [
+          "E98118",
+          "E205738",
+          "E467134",
+          "E444139"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6944,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 999,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 560
+    }
+  },
+  "usd": 0.024056,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT61nv1AW1wZLLAUv4g",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
