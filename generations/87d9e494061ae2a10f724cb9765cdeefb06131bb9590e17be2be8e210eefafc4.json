@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "genKey": "87d9e494061ae2a10f724cb9765cdeefb06131bb9590e17be2be8e210eefafc4",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "d47c638929dbcb7fa8173cab112f473494245ac2da672da4f430494fb0a06845",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only SimpleDisplayText (button display text) lines were removed from CButton entries; no rules data changed."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Changes are actor events, animations, sounds, tint colors, scale, opacity and offset constants, guide actors and regions, and a token accumulator used only to scale an actor; none alter ability rules."
+      },
+      {
+        "item": "V3",
+        "verdict": "gameplay",
+        "text": "Anchored Core no longer increases Dark Heart's duration or its self-reveal radius by 25%, Xal'atath's life regeneration no longer scales with level through the old entry, and Void Eruption's damage scaling now targets the new Void Eruption flight and explosion damage effects.",
+        "basis": "AnchoredCore drops the MultiplyLevelModification on XalatathDarkHeartRitualTimedLife Duration and on SelfRevealSearchArea Radius. The LifeRegenRate level-scaling entry is removed, and HeroXalatath LifeRegenRate changes from 2.6484 to $XalatathLifeRegen. XalatathVoidStepCasterBehavior gains parent StormArmor. The Void Eruption level-scaling list is replaced with V2 damage effects."
+      },
+      {
+        "item": "V4",
+        "verdict": "gameplay",
+        "text": "Dark Heart's detonation now also hits the Marked target in its area, the detonation reveal lasts 0.75 seconds instead of 0.5, and the separate bonus damage effect no longer scales with level.",
+        "basis": "The CEffectEnumArea XalatathDarkHeartRitualDetonateSearchArea drops ExcludeArray Target and changes RevealerParams Duration from 0.5 to 0.75. The XalatathDarkHeartDetonateBonusDamage level-scaling entry is removed."
+      },
+      {
+        "item": "V5",
+        "verdict": "agree",
+        "text": "",
+        "basis": "A new validator is added but nothing in the item references it, so no behaviour changes."
+      },
+      {
+        "item": "V6",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only actor splat filters and fog visibility change, and a model actor's creation trigger moves to a different effect; these are visuals."
+      },
+      {
+        "item": "V7",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Actor scale text changes from .550000 to 0.550000, which is the same value."
+      },
+      {
+        "item": "V8",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The talent applies the Spell Armor bonus constant to the Void Step caster behavior's armor table, which now inherits StormArmor. The item states the value is still 25, and no removal of an old source is shown that would change it."
+      },
+      {
+        "item": "V9",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only the Hidden info flag on a decay buff is removed, which affects UI display of the buff; the Modification and validator are unchanged."
+      },
+      {
+        "item": "V10",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The validator's Vital field is removed; this validator was explicit about Life, and the default vital for this compare is Life."
+      },
+      {
+        "item": "V11",
+        "verdict": "agree",
+        "text": "",
+        "basis": "All added entries are actors, models, site ops and a catalog modification of an actor's scale; none carry damage, targeting or ability rules."
+      },
+      {
+        "item": "V12",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The area search now lists the inner and outer impact sets directly instead of the switch; the item states the same target-to-impact mapping is kept."
+      },
+      {
+        "item": "V13",
+        "verdict": "gameplay",
+        "text": "Basic Attacks no longer apply Void Volley charge gain or Marked Resilience through the impact path as before, because the impact now uses a restructured set.",
+        "basis": "The XalatathWeaponMissilesHeroImpactSet and NonHeroImpactSet switch are removed along with VoidVolleyChargeIncrementTokenCount, ChargeDurationController, ChargePrimed and NonHeroChargeSwitch. XalatathMarkedResilienceImpactSet is replaced by an empty dummy modify-unit effect, XalatathWeaponPostImpactSet is added as an empty set, and the pre-impact set is not shown to receive the removed effects."
+      },
+      {
+        "item": "V14",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only the Hidden info flag on a marker buff is removed, which affects its UI display."
+      },
+      {
+        "item": "V15",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The same reset effect moves from the initial set to the InitialEffect of the periodic persistent created by that set, which has the same validator, so the reset still runs when Void Step starts."
+      },
+      {
+        "item": "V16",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only an actor model's creation trigger is changed to a different effect."
+      },
+      {
+        "item": "V17",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only actor units, models and sounds and their triggers are removed or added; no effect or behavior data changes."
+      },
+      {
+        "item": "V18",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The entries are actors, sounds, site ops, a query response and an AOE filter validator used only by guide actors; the one constant added is a radius used by guide visuals here."
+      },
+      {
+        "item": "V19",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Mastery ring definitions and rewards (product IDs and licenses) are cosmetic and do not affect gameplay."
+      },
+      {
+        "item": "V20",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Changes are fog visibility on actor splats, AlwaysVisibleToCreator model flags, scale and offset reformatting, and actor creation events; none touch gameplay rules."
+      },
+      {
+        "item": "V21",
+        "verdict": "agree",
+        "text": "",
+        "basis": "Only SimpleDisplayText lines are removed from button entries."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 68295,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5319,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 3390
+    }
+  },
+  "usd": 0.189836,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT959Qk79whsB6axk4w",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
