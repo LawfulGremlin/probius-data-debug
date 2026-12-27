@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "genKey": "060ab1964119199ee89c8174009df927e0c57e0c3e742146e368452be28d7994",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "d8a839ba9226316ca987d0ff5cba5687993277964a6a3a850f40ca60400903d3",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Adept",
+        "kind": "gameplay",
+        "text": "Reworked how Void Adept quest progress is counted. A Dark Heart detonation that hits an enemy Hero afflicted by Shadow Mark now tags the Dark Heart, and the quest progress is granted from that tag instead of from a direct check on the target. The quest still requires detonating the Dark Heart on a Shadow Marked Hero. Quest progress may now be granted once per detonation rather than once per marked Hero hit.",
+        "basis": "E475556: the token effect XalatathVoidAdeptTalentModifyToken drops validators XalatathShadowMarkTargetHasDebuff and TargetIsHero and now uses XalatathDarkHeartRitualHasMarkedHeroHitMarker (E950879), which requires at least 1 XalatathVoidAdeptMarkedHeroHitMarker behavior (E938787). E690780 applies that marker to the unit from effect XalatathDarkHeartRitualDetonateSet when the target has the Shadow Mark debuff and is a Hero. E643099 runs this effect first in XalatathDarkHeartRitualDetonationImpactSet. The once-per-detonation reading is inferred from the marker design, since the call site of the token effect is not shown.",
+        "entries": [
+          "E643099",
+          "E475556",
+          "E938787",
+          "E690780",
+          "E950879"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5325,
+    "cache_creation_input_tokens": 1675,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 1675,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 929,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 438
+    }
+  },
+  "usd": 0.024128,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTGzbY4TiMMxMqW1CUK",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
