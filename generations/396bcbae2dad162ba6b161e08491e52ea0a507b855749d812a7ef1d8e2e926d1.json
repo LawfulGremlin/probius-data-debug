@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "genKey": "396bcbae2dad162ba6b161e08491e52ea0a507b855749d812a7ef1d8e2e926d1",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "e59402b7dae79f6ccc6f0052da52044ee476b60a59aa1b88e6d6ee88d87de7c0",
+  "output": {
+    "verdict": "confirmed",
+    "explanation": "The bullet says Spell Armor is granted only while blinking and no longer persists for 2 seconds afterwards. E98118 and E205738 point the apply and remove behaviors at the new XalatathCloakOfShadowsMoveSpeed buff (E444139). That buff has only UnifiedMoveSpeedFactor and a duration, with no ArmorModification. The removed buff (E467134) carried $XalatathCloakOfShadowsSpellArmorBonus for all six armor sets, and it was the lingering post-teleport buff using $XalatathCloakOfShadowsSpellArmorAndMoveSpeedDuration, so the lingering Spell Armor is gone. The talent (E703742) now adds the same 25 Spell Armor to XalatathVoidStepCasterBehavior, which E453478 gives the StormArmor parent. That is the buff active during the teleport, so Spell Armor remains only during the blink. I did not look up the duration constant to check that it is 2 seconds. The bullet's claim holds without it, because the post-teleport armor persistence has been removed.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 4257,
+    "cache_creation_input_tokens": 641,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 641,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 845,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 457
+    }
+  },
+  "usd": 0.018567,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTFZKjEfHA5dcTR8wnA",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

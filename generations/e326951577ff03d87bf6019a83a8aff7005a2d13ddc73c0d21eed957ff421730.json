@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e326951577ff03d87bf6019a83a8aff7005a2d13ddc73c0d21eed957ff421730",
+  "purpose": "resolve",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "9e16d958bc373f163d8f6494c75b7e46921403a8d780820fe0c79eb3875dc108",
+  "output": {
+    "verdict": "conflict",
+    "explanation": "The data changes MedivhPortalRavenFamiliarImpactDamage Amount from 114 to 98. The bullet's new value (98) matches, but its old value (121) does not match the data's 114. No scaling explains the gap, because the new value is exactly 98 in both the data and the bullet, so a multiplier would have to apply to the old value only. The diff shows no other changed entry that could supply 121.",
+    "lookups": []
+  },
+  "usage": {
+    "input_tokens": 326,
+    "cache_creation_input_tokens": 641,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 641,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 616,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 459
+    }
+  },
+  "usd": 0.008415,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTFZGkedD6ho8M7GNPz",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
