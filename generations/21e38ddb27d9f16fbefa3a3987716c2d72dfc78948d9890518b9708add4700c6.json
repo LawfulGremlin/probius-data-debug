@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "genKey": "21e38ddb27d9f16fbefa3a3987716c2d72dfc78948d9890518b9708add4700c6",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "11466f3576fad667a79c29b7b2a46bb82dba34387b1547f214919fd397589149",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "Added a new effect that runs Void Volley's area detonation search from Xal'atath's own location. The search applies the Void Volley impact set to enemies in a radius: Void Volley damage, the Crushing Cascade slow behavior and the Void Volley quest stack, plus a brief 0.75 second reveal. No other game data refers to the new effect, so what triggers it, if anything, is not known. It may be called from script or may be unused, so it is not known whether it changes gameplay.",
+        "basis": "E307303 is a new CEffectCreatePersistent (WhichLocation SourceUnit, InitialEffect XalatathVoidVolley2AoESearch). XalatathVoidVolley2AoESearch is a CEffectEnumArea that uses XalatathVoidVolley2ImpactSet, Radius $XalatathVoidVolley2AoERadius and RevealerParams Duration 0.75. XalatathVoidVolley2ImpactSet runs ApplyAbilityImpactReveal, XalatathVoidVolleyDamageSet, XalatathCrushingCascadeApplySlowBehavior and XalatathVoidVolleyQuestModifyQuestToken. The reference lookup for XalatathVoidVolley2AoESearchAtSourcePersistent returned no entries, so no catalog data calls it.",
+        "entries": [
+          "E307303"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5051,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 888,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 378
+    }
+  },
+  "usd": 0.01916,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSexT3jTdvBLNQcq3mb",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

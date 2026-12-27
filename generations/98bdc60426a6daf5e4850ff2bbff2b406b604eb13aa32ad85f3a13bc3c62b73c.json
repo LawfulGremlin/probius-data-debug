@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "genKey": "98bdc60426a6daf5e4850ff2bbff2b406b604eb13aa32ad85f3a13bc3c62b73c",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "35848326a03750ffa7d7b341d51f992730c97bde8cb67341cea6d0bdf22c37b6",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The Dark Heart now detonates when it comes within range of an enemy afflicted by Shadow Mark. It is checked by a controller that lasts as long as the Dark Heart, instead of by Shadow Mark's tracking effect.",
+        "basis": "XalatathDarkHeartRitualSpawnSet now also fires XalatathDarkHeartRitualControllerPersistent (ExpireDelay $XalatathDarkHeartRitualLifetime, CancelEffect XalatathDarkHeartRitualDetonateSet). Its PeriodicValidator XalatathDarkHeartRitualNoMarkedTargetsInRange passes only when 0 enemies with the Shadow Mark debuff are within radius 1 of the Dark Heart. Once such a target is in range the validator fails, which I read as cancelling the persistent and firing the detonation (engine semantics). XalatathChaseMarkedTargetSet no longer contains XalatathShadowMarkUnitTrackerDetonationSearch, and nothing else refers to it now.",
+        "entries": [
+          "E467362",
+          "E858856",
+          "E558568",
+          "E257544"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The detonation can no longer trigger twice on the same Dark Heart. After it detonates, the Dark Heart is removed after a 0.0625 second delay and cannot move during that time. The detonation also advances Void Adept's quest progress.",
+        "basis": "XalatathDarkHeartRitualDetonateSet gains validators TargetNotDead and XalatathDarkHeartRitualTargetDoesNotHaveSuicideDelay (behavior count of XalatathDarkHeartDetonateMissileSuicideDelay). It also gains XalatathVoidAdeptTalentModifyToken and XalatathDarkHeartApplySuicideDelay. The delay buff has Duration 0.0625, FinalEffect XalatathDarkHeartDetonateMissileSuicide and SuppressMoving. Whether Void Adept's token was previously updated elsewhere is not shown.",
+        "entries": [
+          "E472431",
+          "E803585",
+          "E916267"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The detonation's area damage now also hits the primary target; it was previously excluded from the search. The area reveal on detonation lasts 0.75 seconds, up from 0.5.",
+        "basis": "XalatathDarkHeartRitualDetonateSearchArea: removed ExcludeArray Value=Target. RevealerParams Duration 0.5 -> 0.75. The effect applied to targets is still XalatathDarkHeartRitualDetonationImpactSet, so the primary target's treatment depends on that set, which is not shown.",
+        "entries": [
+          "E172017"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The Dark Heart's detonation no longer creates the pool of void flames directly. Nothing in the data refers to the effect that created the pool any more, so where or whether the pool is still created cannot be determined.",
+        "basis": "XalatathDarkHeartRitualDetonateSet drops the XalatathUnstableCoreCreateUnit effect. A search of the new build finds no entry that refers to XalatathUnstableCoreCreateUnit. The pool may have moved to another mechanism, for example the suicide final effect, or may be gone.",
+        "entries": [
+          "E472431"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartDetonateMissileSuicide",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7368,
+    "cache_creation_input_tokens": 1779,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 1779,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2763,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1423
+    }
+  },
+  "usd": 0.046814,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSeWoCpts72VNrXTRvV",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

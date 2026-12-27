@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "genKey": "cf62ab7a8231351ab09e5218d55f1681c5d0416fa81f00fbdc6857f69c87d8da",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "d6dd72633fda36f25aff4db8a79e0e41995aa16d3b428fea4494061a3bc1c291",
+  "output": {
+    "items": [
+      {
+        "subject": "Cleansing Flame",
+        "kind": "gameplay",
+        "text": "While Alexstrasza is in the air during Cleansing Flame, she can no longer use Cleansing Flame or Dragonqueen's Cleansing Flame. Before, these two abilities stayed usable during that time. Dragonqueen can still be activated during the channel.",
+        "basis": "CBehaviorBuff AlexstraszaCleansingFlameCasterBehavior (parent StormStasisRemoved, a stasis-type behavior that sets Untargetable, SuppressCombat and PlaneDelta Air): removed AbilLinkEnableArray AlexstraszaCleansingFlame and AlexstraszaCleansingFlameDragonqueen; AlexstraszaDragonqueenDragonMorph stays. In this engine, AbilLinkEnableArray in a Modification keeps the listed abilities usable while the behavior is active, so the effect is read from engine semantics. The parent StormStasisIceBlock was not inspected for its ability-disabling flags. The references to this behavior (apply and remove effects, validators, On Ruby Wings heal response) are unchanged.",
+        "entries": [
+          "E95687"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7822,
+    "cache_creation_input_tokens": 1779,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 1779,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 943,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 509
+    }
+  },
+  "usd": 0.029522,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSeWowogVsYX3RVnFmi",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

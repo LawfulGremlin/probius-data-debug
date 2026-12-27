@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7186697016d412ce530cfb5972cc307a6adbfd22ba21cc0f32833d52bd3178f2",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "fdc105708b2068573cbaec0174b947c1ce05eec93a60da47e45b2c70369d90b3",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Needlespine's 20% bonus to Stab and Hivemind Symbiote Stab is now a multiplicative damage modifier that applies to every target when the talent is taken, rather than an additive bonus only against Creep, Merc, Structure, Minion, Summoned and Heroic targets, so damage against targets with several of those attributes or with none can differ.",
+        "basis": "The six AttributeFactor[...] +0.2 modifications on AbathurSymbioteStabDamage and AbathurSymbioteStabDamageHivemind were removed from AbathurMasteryNeedlespine. A MultiplicativeModifierArray entry (Validator HasAbathurMasteryNeedlespine, Modifier 0.2) was added directly to both damage effects, which changes how the bonus is calculated and which targets it covers."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 2229,
+    "cache_creation_input_tokens": 560,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 560,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1403,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1099
+    }
+  },
+  "usd": 0.019888,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSgpojCAJFLjVFogHUw",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

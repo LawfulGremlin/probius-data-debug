@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b5dc078ea2bd4c48144768689a6c9aed5da858bafafebcc65f670c6e40bb2566",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "a2662176cf168d570986fbe1ebc4eb8ef5a606b656b8c23cca8bd4d90375553e",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Tyrant Maw no longer increases the sustained damage of Devouring Maw by 50%; only the initial hit keeps the bonus.",
+        "basis": "E142329 removes the AttributeFactor modifications for both DevouringMawImpactDamage and DevouringMawSustainedDamage from ZagaraMasteryTyrantMaw. E11857 and E692772 add a replacement 0.5 modifier (ZagaraHasTyrantMaw) only to DevouringMawImpactDamage, so DevouringMawSustainedDamage loses its +0.5 bonus."
+      },
+      {
+        "item": "V2",
+        "verdict": "gameplay",
+        "text": "Tyrant Maw's 50% bonus damage to Devouring Maw's initial hit and sustained damage is no longer applied by the talent itself.",
+        "basis": "E142329 removes all twelve AttributeFactor FlatModifications (+0.5 for Creep, Minion, Structure, Summoned, Merc and Heroic) on DevouringMawImpactDamage and DevouringMawSustainedDamage from ZagaraMasteryTyrantMaw. These entries show no replacement, and the sustained damage bonus is removed outright."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3689,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1283,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 854
+    }
+  },
+  "usd": 0.020264,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRShQjA1kAPTgsdUbuc4",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

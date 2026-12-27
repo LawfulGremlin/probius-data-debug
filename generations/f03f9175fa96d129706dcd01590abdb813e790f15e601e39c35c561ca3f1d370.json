@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f03f9175fa96d129706dcd01590abdb813e790f15e601e39c35c561ca3f1d370",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "d7d190320ad8a145df842a931e6918112aee51969e33815a60f1f68f3a897dc0",
+  "output": {
+    "items": [
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The Dark Heart's detonation no longer directly creates the pool of void flames. The effect that created the pool has been removed from the game data entirely. Whether the pool is now created by another mechanism, such as the effect that removes the Dark Heart after detonating, or is gone, is not shown by the data seen so far.",
+        "basis": "XalatathDarkHeartRitualDetonateSet drops the EffectArray XalatathUnstableCoreCreateUnit. A lookup finds no entry with that id in the new build. The only entry referring to XalatathDarkHeartDetonateMissileSuicide is the buff XalatathDarkHeartDetonateMissileSuicideDelay, whose FinalEffect that is. The content of that final effect is not yet seen.",
+        "entries": [
+          "E472431"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartDetonateMissileSuicide",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathUnstableCore",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "Detonating the Dark Heart now applies a short 0.0625 second delay before the Dark Heart is removed. It no longer detonates on a target that is dead or that already carries this delay, so it cannot detonate repeatedly. The Void Adept quest progress is now updated as part of the detonation.",
+        "basis": "XalatathDarkHeartRitualDetonateSet gains ValidatorArray TargetNotDead and XalatathDarkHeartRitualTargetDoesNotHaveSuicideDelay, and EffectArray XalatathVoidAdeptTalentModifyToken and XalatathDarkHeartApplySuicideDelay. TargetLocationType UnitOrPoint is removed. The delay buff XalatathDarkHeartDetonateMissileSuicideDelay has Duration 0.0625 and FinalEffect XalatathDarkHeartDetonateMissileSuicide. The Void Adept effect may have been moved here from elsewhere, which the given lines do not show.",
+        "entries": [
+          "E472431"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5019,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1497,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 726
+    }
+  },
+  "usd": 0.025186,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSg14qnaPgdmgEhZgv5",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

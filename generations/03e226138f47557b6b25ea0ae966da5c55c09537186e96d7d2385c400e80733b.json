@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "03e226138f47557b6b25ea0ae966da5c55c09537186e96d7d2385c400e80733b",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "7c49a9dcc77493519d7a950f0cfce51ebc98d5d54d549baa4d8380e67b69b69b",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "Added a new effect that runs Void Volley's area detonation search from Xal'atath's own location. The search is the same one the Void Volley detonation sets already use. It hits enemies in a radius and applies the Void Volley impact effects. It also briefly reveals the area for 0.75 seconds. Nothing in the data shows what triggers the new effect, so it is not known whether it changes gameplay.",
+        "basis": "E307303 is a new CEffectCreatePersistent (WhichLocation SourceUnit, InitialEffect XalatathVoidVolley2AoESearch). XalatathVoidVolley2AoESearch is a CEffectEnumArea (AreaArray -> XalatathVoidVolley2ImpactSet, Radius $XalatathVoidVolley2AoERadius, RevealerParams Duration 0.75). It is already referenced by XalatathVoidVolley2DetonateSet and XalatathVoidVolley2ContactDetonateSet. The new persistent entry is not among those referrers, so its caller is still unknown.",
+        "entries": [
+          "E307303"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidVolley2AoESearchAtSourcePersistent",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidVolley2ImpactSet",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5451,
+    "cache_creation_input_tokens": 1779,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 1779,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 844,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 361
+    }
+  },
+  "usd": 0.02379,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSeWtAMoLNqqae9dz3d",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
