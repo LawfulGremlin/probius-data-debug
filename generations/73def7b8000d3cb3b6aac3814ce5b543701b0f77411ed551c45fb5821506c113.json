@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "genKey": "73def7b8000d3cb3b6aac3814ce5b543701b0f77411ed551c45fb5821506c113",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "8607032747e21108d4c2005332e921dc834fd412b8fede8fee47bde7d8c058a0",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "gameplay",
+        "text": "Graviton Surge's gravity field is now explicitly destroyed when Zarya's Graviton Surge caster timer expires, instead of relying only on its own duration.",
+        "basis": "ZaryaGravitonSurgeCasterDuration gains ExpireEffect ZaryaGravitonSurgeDestroySearchPersistent, a new CEffectDestroyPersistent that destroys one ZaryaGravitonSurgeCreatePersistent within radius 1.25 of the missile impact point, which is new behaviour on expiry."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 594,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 212,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.003364,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTMv9XppLmHBnrqzzY7",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

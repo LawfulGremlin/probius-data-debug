@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "genKey": "3738fe8732cb108a64216189f6e8a6efe0011c84df374853428cf46cdd78f038",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "2631f9b8385db17923f2d82620edf8673bf48f44b008e82ee5c628ae2794ba0a",
+  "output": {
+    "items": [
+      {
+        "subject": "Unbridled Energy",
+        "kind": "gameplay",
+        "text": "The Ultralisk's charge impact now also triggers Unbridled Energy's Spell Power bonus for Kerrigan.",
+        "basis": "KerriganUltraliskChargeDamageImpactSet gains the effect KerriganUnbridledEnergyApplySpellpowerBehavior right after KerriganUltraliskChargeDamage. The charge is a Heroic Ability hit, so this fits the tooltip's 'Damaging a Hero with a Heroic Ability grants 35% Spell Power for 4 seconds'. Validators on the applied behavior are not shown.",
+        "entries": [
+          "E868244"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unbridled Energy",
+        "kind": "gameplay",
+        "text": "The Ultralisk's Basic Attacks, including their splash damage, now also trigger Unbridled Energy's Spell Power bonus for Kerrigan.",
+        "basis": "KerriganUltraliskWeaponDamageSet and KerriganUltraliskWeaponSplashDamageSet each gain the effect KerriganUnbridledEnergyApplySpellpowerBehavior next to the weapon damage effects. The applied behavior's validators are not visible, so it is unclear whether it fires on every attack or only on Heroes. The tooltip names Heroic Ability damage only.",
+        "entries": [
+          "E8748",
+          "E849549"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "KerriganUnbridledEnergyApplySpellpowerBehavior",
+            "mode": "entry"
+          },
+          {
+            "id": "KerriganUnbridledEnergyApplySpellpowerBehavior",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3986,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1093,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 491
+    }
+  },
+  "usd": 0.01907,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTJpT9gKhACDPG1LLvN",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

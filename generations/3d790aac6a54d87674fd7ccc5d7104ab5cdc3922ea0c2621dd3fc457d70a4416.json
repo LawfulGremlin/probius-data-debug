@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "genKey": "3d790aac6a54d87674fd7ccc5d7104ab5cdc3922ea0c2621dd3fc457d70a4416",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "c7d0bf16611a61a522f11d835934c2e86a24fe820a80aca2a67f71a35ba15c16",
+  "output": {
+    "items": [
+      {
+        "subject": "Unbridled Energy",
+        "kind": "gameplay",
+        "text": "The Ultralisk's Basic Attacks, including their splash damage, now also grant Kerrigan Unbridled Energy's Spell Power bonus when they damage a Hero. Previously only the Ultralisk's charge (and Maelstrom) did so.",
+        "basis": "KerriganUltraliskWeaponDamageSet and KerriganUltraliskWeaponSplashDamageSet each gain the effect KerriganUnbridledEnergyApplySpellpowerBehavior. That effect has validator TargetIsHero, Chance 0, WhichUnit Caster, and applies behavior KerriganUnbridledEnergyIncreasedDamage. The talent KerriganUnbridledEnergy sets its Chance to 1.0, so it only fires with the talent taken. KerriganUltraliskChargeDamageImpactSet and KerriganMaelstromSet already contained the same effect. The Spell Power amount and duration come from the behavior, which was not requested, so no number is stated. The talent tooltip says 35% for 4 seconds.",
+        "entries": [
+          "E8748",
+          "E849549"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5715,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1002,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 576
+    }
+  },
+  "usd": 0.021628,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTLPxoM3kRppA45haJp",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

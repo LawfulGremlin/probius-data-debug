@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0c0ea50e7bd80ec299a0253f4080f7bd6c9bddd2781280bd4e5fbac0bff1d000",
+  "purpose": "verify",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "0a6e250a91f621e595d0de684bda05fadc001e4c7613e36303808aaafb0296d7",
+  "output": {
+    "verdicts": [
+      {
+        "item": "V1",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The only change is an actor event on a CActorModel (the crown model) that sends Destroy Immediate on UnitDeath. This is purely visual and does not affect any game rules."
+      },
+      {
+        "item": "V2",
+        "verdict": "agree",
+        "text": "",
+        "basis": "The change adds DraftPickCutsceneFile and DraftCutsceneFile to a CSkin. These are cutscene file references for the draft screens and have no effect on gameplay."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1772,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 560,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 177,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.00537,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTMv9nV1KAPVHFMgT1e",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

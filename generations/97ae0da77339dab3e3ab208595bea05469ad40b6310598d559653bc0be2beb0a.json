@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "genKey": "97ae0da77339dab3e3ab208595bea05469ad40b6310598d559653bc0be2beb0a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "464e9f693cb56ad472b4489610eec04ab82abec80d32e892e271c96c7101465b",
+  "output": {
+    "items": [
+      {
+        "subject": "Graviton Surge",
+        "kind": "unclear",
+        "text": "Graviton Surge's gravity field is now also explicitly removed when Zarya's Graviton Surge timer ends. The field already lasts 2.5 seconds on its own, or 3.5 seconds with Gravity Kills, and the timer has the same length. So the removal probably coincides with the field's normal end and the duration is probably unchanged. If the timer starts at a different moment than the field, the field could end earlier or later.",
+        "basis": "E974327 adds ExpireEffect=ZaryaGravitonSurgeDestroySearchPersistent to ZaryaGravitonSurgeCasterDuration (Duration 2.5). E4568 is a CEffectDestroyPersistent that destroys 1 ZaryaGravitonSurgeCreatePersistent within radius 1.25 of the ZaryaGravitonSurgeMissileImpactSet target point, caster-owned only. ZaryaGravitonSurgeCreatePersistent has PeriodCount 40 x PeriodicPeriodArray 0.0625 = 2.5 s, equal to the buff Duration. Gravity Kills adds PeriodCount +16 (56 x 0.0625 = 3.5 s) and buff Duration +1 (3.5 s), so they stay equal. Not shown is when ZaryaGravitonSurgeDurationApplyBehavior applies the buff relative to the impact that creates the persistent, and whether destroying the persistent skips its FinalEffect ZaryaGravitonSurgeFinalSearchArea.",
+        "entries": [
+          "E974327",
+          "E4568"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "ZaryaGravitonSurgeDurationApplyBehavior",
+            "mode": "references"
+          },
+          {
+            "id": "ZaryaGravitonSurgeFinalSearchArea",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5819,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1296,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 644
+    }
+  },
+  "usd": 0.024776,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTLPx4WtZt2P79xUEhB",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

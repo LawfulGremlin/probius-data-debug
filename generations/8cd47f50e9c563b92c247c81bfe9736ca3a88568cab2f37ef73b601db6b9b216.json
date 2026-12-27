@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "genKey": "8cd47f50e9c563b92c247c81bfe9736ca3a88568cab2f37ef73b601db6b9b216",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "8c7db80f30a9dea4686af64c1822613de75c24614de74b15701c27c364f3280c",
+  "output": {
+    "items": [
+      {
+        "subject": "Graviton Surge",
+        "kind": "gameplay",
+        "text": "Graviton Surge's gravity field is now explicitly removed when its 2.5 second duration timer on Zarya expires.",
+        "basis": "E974327 adds ExpireEffect=ZaryaGravitonSurgeDestroySearchPersistent to the ZaryaGravitonSurgeCasterDuration buff (Duration 2.5). E4568 adds that CEffectDestroyPersistent, which destroys 1 persistent created by ZaryaGravitonSurgeCreatePersistent. It searches at the TargetPoint of ZaryaGravitonSurgeMissileImpactSet within radius 1.25 and requires the Caster. The persistent's own duration is not shown, so whether this shortens the field is not known.",
+        "entries": [
+          "E974327",
+          "E4568"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "ZaryaGravitonSurgeCreatePersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "ZaryaGravitonSurgeCasterDuration",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3949,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 711,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 329
+    }
+  },
+  "usd": 0.015176,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTK2gcAkcQpGwAc4x5o",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "genKey": "04b3af9c5d704048324bf956e49e159a5d9b9638c04853027d35dffa1c061911",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "bb5c1fe55c7f655ef5fd96743af6f3f05e1ce2a54486836732e51c63fd37737e",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Casting Dark Heart Ritual no longer applies a hold-fire effect to Xal'atath. The effect is the same one Void Volley uses, so she is probably no longer stopped from Basic Attacking for a short time after casting. The duration and exact effect are not shown in the given data.",
+        "basis": "XalatathDarkHeartRitualPrepSet: EffectArray XalatathWeaponDisablerHoldFireApplyBehavior removed. That effect applies behavior XalatathHeroWeaponDisablerHoldFire to the Caster for $XalatathVoidVolleyHoldFireDuration. The behavior's contents and the constant's value are not shown.",
+        "entries": [
+          "E389282"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathHeroWeaponDisablerHoldFire",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4790,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 740,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 412
+    }
+  },
+  "usd": 0.017158,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTLPzYAs1xhF8VXsi31",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

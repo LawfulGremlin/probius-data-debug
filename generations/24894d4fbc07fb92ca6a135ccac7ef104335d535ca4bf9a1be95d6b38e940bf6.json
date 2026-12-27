@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "genKey": "24894d4fbc07fb92ca6a135ccac7ef104335d535ca4bf9a1be95d6b38e940bf6",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "a632df6f07a5181f09299938fc1c58e87c4d2587798616aac0c65e2c43713138",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Xal'atath now turns to face the target location when casting Void Volley and stays locked facing it for the duration of the cast. Her basic attack is held back after casting by a weapon cooldown instead of the previous hold-fire effect.",
+        "basis": "XalatathVoidVolley2PrepSet: XalatathWeaponDisablerHoldFireApplyBehavior replaced by XalatathVoidVolleyWeaponCooldownApply (weapon cooldown Max of $XalatathVoidVolleyHoldFireDuration); added XalatathVoidVolleyLockFacingToPoint, which sets facing to the target point and applies the XalatathLockFacingPoint buff (Duration $XalatathVoidVolleyHoldFireDuration, periodic set facing). XalatathVoidVolley2CasterBehavior no longer disables or re-enables weapon facing itself (InitialEffect/FinalEffect removed); the new buff does it. Exact gameplay effect of the old and new hold-fire is read from engine semantics.",
+        "entries": [
+          "E852784",
+          "E216843",
+          "E673023",
+          "E184221",
+          "E439275",
+          "E279745",
+          "E961114",
+          "E593312"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Shadow Mark",
+        "kind": "gameplay",
+        "text": "After Shadow Mark is cast, Xal'atath's weapon only resumes continuously facing its target if she is not currently locked to face a Void Volley target point.",
+        "basis": "XalatathShadowMarkCasterBehavior FinalEffect changed from XalatathEnableXalatathWeaponFacingPlayer to the new XalatathEnableXalatathWeaponFacingPlayerShadowMark, which sets the weapon option ContinuouslyFaceTarget=1 only if validator XalatathDoesNotHaveVoidVolleyLockFacing passes (caster lacks behavior XalatathLockFacingPoint, Negate=1).",
+        "entries": [
+          "E837062",
+          "E981093",
+          "E105630"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Casting Dark Heart Ritual no longer applies the weapon hold-fire effect to Xal'atath.",
+        "basis": "XalatathDarkHeartRitualPrepSet: EffectArray XalatathWeaponDisablerHoldFireApplyBehavior removed; what that behavior did is not shown in the given lines.",
+        "entries": [
+          "E389282"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathWeaponDisablerHoldFireApplyBehavior",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Void Eruption orbs now have a maximum lifetime. Once the channel has ended and the orb has no flight movement, it is removed. After launch, the orb is removed shortly after the time it needs to reach its destination.",
+        "basis": "New buff XalatathVoidEruptionV2MissileTimedLife (parent StormTimedLife, FinalEffect TimedLifeFate) applied in the CreateUnitSpawnSet, HarbingersConsumptionCreateUnitSpawnSet and ChargeSpawnEffectSet. Duration $XalatathVoidEruptionV2MaxOrbDurationPlusSlop = (MaxActualChannelTime + MissileTimeToReachDestination) + 0.125. Removed while XalatathVoidEruptionV2CasterHasChannelOrMissileHasMover (caster has the channel behavior or the spawn unit has XalatathVoidEruptionV2MissileMover). On launch (MissileLaunchSet) the duration is set to $XalatathVoidEruptionV2TimeToReachDestinationPlusSlop = MissileTimeToReachDestination + 0.125. Numeric values of the underlying constants are not shown.",
+        "entries": [
+          "E440336",
+          "E392323",
+          "E513154",
+          "E329943",
+          "E88937",
+          "E532426",
+          "E926424",
+          "E575060",
+          "E122307",
+          "E711534",
+          "E345979"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "The orbiting Void Orbs now use their own time stop handling instead of the generic hero time stop. They stop moving only while the core Void Eruption missile is time stopped, and their lifetime is set to the flight time when they are released.",
+        "basis": "HeroGenericTimeStopListenerApplyBehavior/RemoveBehavior replaced by XalatathVoidEruptionV2OrbitApplyUnitTimestopBehavior/RemoveUnitTimestopBehavior (new buff XalatathVoidEruptionV2OrbitTimestopBehavior, parent StormTimeStopParent, disabled when validator XalatathVoidEruptionV2CoreMissileIsTimeStopped fails, enabling/disabling the kinetic via the new XalatathVoidEruptionV2HarbingersConsumptionRemoveKineticSet/ApplyKineticSet). Orbit release (XalatathHarbingersConsumptionRemoveListenersSet) also sets the timed life duration to flight time on the orbit.",
+        "entries": [
+          "E315650",
+          "E350961",
+          "E254474",
+          "E709971",
+          "E121938",
+          "E426862",
+          "E508430",
+          "E565214"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "cosmetic",
+        "text": "Fixed visual issues where the Void Eruption orb and its flight area warning could keep a paused scale after launch following a time stop.",
+        "basis": "Actors for the orb, orbit orbs and flight warning: new StatusSet Launched 1 on LaunchDummy/LaunchDummyTarget start, and the PauseScale 0 reset on TimeStopPaused status off now requires !IsStatus Launched 1. Actor-only changes.",
+        "entries": [
+          "E338446",
+          "E756238",
+          "E402347",
+          "E307249",
+          "E393640",
+          "E608375",
+          "E154440"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 17743,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3163,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1053
+    }
+  },
+  "usd": 0.067284,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTJy1LoVs5PgzC2jXrY",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "eec249d83579740c15da008ef9a6e2aa134ae32c8508bd93ea1e6f13cba96091",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "e70741168bfc7ef1807f4c8f0a68c68279ff4e814db27165f24c140f88fe0b70",
+  "output": {
+    "items": [
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Moophisto skin: the crown model is now destroyed immediately when the unit dies.",
+        "basis": "CActorModel MephistoSkinMoophistoCrownActor gains <On Terms=\"UnitDeath\" Send=\"Destroy Immediate\" />; actor event only.",
+        "entries": [
+          "E487614"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Moophisto skin: added draft pick and draft cutscenes.",
+        "basis": "CSkin MephistoMoophistoCommon gains DraftPickCutsceneFile and DraftCutsceneFile values; cutscene references only.",
+        "entries": [
+          "E33383"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5050,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 301,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.013278,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRTJpNwD7nEraeSnA4DG",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
