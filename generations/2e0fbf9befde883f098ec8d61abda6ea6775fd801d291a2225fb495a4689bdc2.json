@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "genKey": "2e0fbf9befde883f098ec8d61abda6ea6775fd801d291a2225fb495a4689bdc2",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "385361de9e508b80c61367dcac32ab1ab0bb6c6f4e21b1e61dc191c2c22d60a3",
+  "output": {
+    "items": [
+      {
+        "subject": "Tyrant Maw",
+        "kind": "internal",
+        "text": "Tyrant Maw's 50% bonus damage to Devouring Maw is now applied through a damage modifier that checks for the talent, instead of per-target-type damage factors. The listed bonus is unchanged at 50%.",
+        "basis": "The talent no longer sets AttributeFactor[Creep/Minion/Structure/Summoned/Merc/Heroic]=0.5 on DevouringMawImpactDamage and DevouringMawSustainedDamage. Both effects gain MultiplicativeModifierArray index TyrantMaw, validator ZagaraHasTyrantMaw, Modifier $ZagaraTyrantMawModifier, a new const of 0.5. The value is the same, 0.5 (+50%). The old factors covered six attribute types, so a target without any of them would now also be affected. The data does not show whether that case occurs. The tooltip's 50% still matches.",
+        "entries": [
+          "E11857",
+          "E788254",
+          "E142329",
+          "E692772"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5671,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1023,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 647
+    }
+  },
+  "usd": 0.02174,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSpDomtGxie68e1FMcX",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

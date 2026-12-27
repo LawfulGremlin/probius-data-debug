@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a4608eaec4b75f9ea40317453f3d0cb4ae036eed1d09fe8e313a2c8ca0cdfb35",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "32a011f206564f83b9bda986387ec7c86b0fab0a3a45bfbb3a60f60205aa509c",
+  "output": {
+    "items": [
+      {
+        "subject": "Moophisto",
+        "kind": "cosmetic",
+        "text": "Added the Moophisto Launch Bundle and set the Moophisto home screen with its own background, intro music and a debug button. The bundle is listed for release on 23 November 2026.",
+        "basis": "Config gains BundleArray MoophistoLaunchBundle and HomeScreenHeroArray changes from Xalatath to MephistoMoophisto. New CBundle MoophistoLaunchBundle (ReleaseDate 11/23/2026). CGameUI MusicArray and IntroMusic change from MX_Heroes_Xalatath to MX_Heroes_Mephisto. New home57-1.stormlayout, plus descindex and homescreenherohomeinfopanel layout changes.",
+        "entries": [
+          "E786771",
+          "E647407",
+          "E477843"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "The Gold Sink",
+        "kind": "cosmetic",
+        "text": "Added the new portrait \"The Gold Sink\".",
+        "basis": "New CPortraitPack TheGoldSink (ProductId 2162044) and CRewardPortrait TheGoldSink (License 1230374, collection category PortraitsNexusEmblems1).",
+        "entries": [
+          "E834558",
+          "E68610"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Hearthstone",
+        "kind": "gameplay",
+        "text": "Hearthstone's healing is no longer modified by the caster's healing-dealt modifiers.",
+        "basis": "CEffectCreateHealer HearthstoneHealthCreateHealer gains Flags IgnoreBehaviorDealtMultipliers=1. RechargeVitalRate stays 1125.",
+        "entries": [
+          "E900358"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Goblin Sapper",
+        "kind": "cosmetic",
+        "text": "The Goblin Sapper's attack warning indicator is now created when the attack launches and lasts 1.125 seconds, down from 1.25 seconds. It is removed when the warning ends instead of when the damage lands.",
+        "basis": "For Laner and Defender: RangedWarningCreatePersistent ExpireDelay 1.25 -> 1.125, now has PersistUntilDestroyed, PeriodicPeriodArray 0.0625, PeriodicValidator SourceNotDead and a WhichLocation on the LaunchSet. It is triggered via LaunchEffect on the WeaponLaunchMissile instead of the LaunchSet EffectArray. The warning actor now destroys on the persistent's Stop instead of the Damage Start.",
+        "entries": [
+          "E701556",
+          "E20827",
+          "E379097",
+          "E585128",
+          "E358139",
+          "E52016",
+          "E758342",
+          "E187506"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Goblin Sapper",
+        "kind": "gameplay",
+        "text": "When the Goblin Sapper attacks a target less than 0.5 range away, its missile now launches from a position offset 0.5 forward.",
+        "basis": "New CEffectSwitch (Laner and Defender) with validator MercSapperWeaponMinimumDistanceCast (CValidatorLocationCompareRange, LT 0.5) selects a new WeaponLaunchMissileOffset (LaunchOffset Y=0.5) instead of the default WeaponLaunchMissile. The LaunchSet now calls the switch. Actor actions send Create on the Offset launch start.",
+        "entries": [
+          "E171766",
+          "E688470",
+          "E580455",
+          "E105213",
+          "E597824",
+          "E420710",
+          "E890052"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Tyrande",
+        "kind": "unclear",
+        "text": "Removed the talent entries TyrandeHarshMoonlight (Sentinel Shot) and TyrandeMoonlitArrows (Light of Elune). The given data does not show whether the talents are gone or only these entries.",
+        "basis": "Removed CTalent entries TyrandeHarshMoonlight (Face, Abil TyrandeSentinelShot) and TyrandeMoonlitArrows (Face, Abil TyrandeLightofElune). They contain only a face and an ability link.",
+        "entries": [
+          "E32727",
+          "E567542"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "TyrandeHarshMoonlight",
+            "mode": "references"
+          },
+          {
+            "id": "TyrandeMoonlitArrows",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "",
+        "kind": "cosmetic",
+        "text": "Interface tweaks: the unranked draft button in the play screen is repositioned. The stun icon in the death-stun channel bar is rendered with subpixel rendering. Ally ping on party frames is now blocked while the target is in a special death state instead of while slowed.",
+        "basis": "screenplay.stormlayout: UnrankedDraftButton anchors. channelbars.stormlayout: SubpixelRendering=true. uilib.galaxy libUIUI_gf_PartyFrameAllyPing: check changes from c_behaviorCategorySlow to c_behaviorCategorySpecialDeathState.",
+        "entries": [],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 12179,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2893,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1118
+    }
+  },
+  "usd": 0.053456,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSn7ZBcG4GN9M6MdjWK",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

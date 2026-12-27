@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "genKey": "6236f8fe12148f9e92c439afe3dd03b436fc4c3f077a4ac45e0390163561bd86",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "a59a3847d5aeee55e422bbc53fa259852aa75796560a391df761b179e3d53a6e",
+  "output": {
+    "items": [
+      {
+        "subject": "Spirit Shield",
+        "kind": "gameplay",
+        "text": "Spell Armor granted by Spirit Shield reduced from 70 to 50, both for the primed shield against the next enemy Ability and for the 4 seconds of subsequent Abilities.",
+        "basis": "ArmorMitigationTable index Ability changed 70 -> 50 in all six ArmorSets (Hero, Merc, Monster, Summon, Structure, Minion) of both ThrallSpiritShieldPrimed and ThrallSpiritShieldActive (Duration 4).",
+        "entries": [
+          "E934103",
+          "E240843"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "gameplay",
+        "text": "Dying now removes 5 quest stacks, but never drops Thrall below a reward milestone he has already reached (20 or 50 kills). Previously dying did not reduce quest progress.",
+        "basis": "ThrallHeroDeathSet now includes ThrallEchooftheElementsDeathReductionSwitch. It applies if Thrall has the talent and his count is not 0, exactly 20, exactly 50 or at least 125. Count in 21..25 -> Set to 20. Count in 51..55 -> Set to 50. Otherwise ModifyTokenCount -5 (constant StackLossOnDeath = 5). The lower bound of the default case is not shown.",
+        "entries": [
+          "E552244",
+          "E793173",
+          "E135626",
+          "E482664",
+          "E210000",
+          "E98215",
+          "E717080",
+          "E662290",
+          "E639302",
+          "E698641",
+          "E759547",
+          "E305673",
+          "E225840",
+          "E104822",
+          "E800987",
+          "E281383",
+          "E266165",
+          "E750883"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "cosmetic",
+        "text": "The quest's displayed target count changed from 100 to 125 kills, matching the Mythic Reward threshold.",
+        "basis": "CTalent ThrallEchooftheElements QuestData TargetCount 100 -> $ThrallEchooftheElementsMilestoneMaxStacks (125). The token counter Max was already 125, so only the quest target value changes.",
+        "entries": [
+          "E254834"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "internal",
+        "text": "Quest milestone thresholds (20, 50, 125 kills) were moved into shared constants with unchanged values.",
+        "basis": "Literals 20, 50, 125 in ThrallEchooftheElementsTokenCounter (ConditionalEvents CompareValue, Max) and in HasEchooftheElementsFinalComplete replaced by constants Milestone1Stacks=20, Milestone2Stacks=50, MilestoneMaxStacks=125.",
+        "entries": [
+          "E608930",
+          "E551763",
+          "E444924",
+          "E157560",
+          "E383176"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 13012,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2009,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1010
+    }
+  },
+  "usd": 0.046282,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSoDKEQdaV1gBPfzszk",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

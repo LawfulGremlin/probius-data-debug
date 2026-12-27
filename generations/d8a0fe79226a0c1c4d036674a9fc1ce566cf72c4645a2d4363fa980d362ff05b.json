@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d8a0fe79226a0c1c4d036674a9fc1ce566cf72c4645a2d4363fa980d362ff05b",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "af64cdd618bffe0b04f7f6e0e5b6e10bee55ce0e1bd15b62efac024f1a114499",
+  "output": {
+    "items": [
+      {
+        "subject": "Engulfing Flame",
+        "kind": "internal",
+        "text": "Engulfing Flame's +50% Blast Wave damage is now applied as a damage modifier on Blast Wave that checks whether the caster has the talent. It was previously applied as a per-target-type bonus added by the talent. The talent's stated value of 50% is unchanged.",
+        "basis": "E904461 removes the 7 FlatModification entries setting RagnarosBlastWaveDamage AttributeFactor[Creep/Tower/Minion/Merc/Structure/Heroic/Summoned] to 0.5. E9625 adds MultiplicativeModifierArray 'EngulfingFlame' with Modifier 0.5 and validator RagnarosBlastWaveEngulfingFlameCasterHasTalent, which E311945 adds (Caster has talent RagnarosBlastWaveEngulfingFlame). The 0.5 value is the same, so this is read as the same +50%. Whether the engine treats the modifier as additive or as a plain multiplier was not checked.",
+        "entries": [
+          "E9625",
+          "E904461",
+          "E311945"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Molten Power",
+        "kind": "cosmetic",
+        "text": "The tooltip on the Molten Power stack counter in the interface now uses the talent's own tooltip text.",
+        "basis": "thefirelords.stormlayout: Tooltip changed from @Button/Tooltip/RagnarosLivingMeteorMoltenPowerTalentTokenCounter to @Button/Tooltip/RagnarosLivingMeteorMoltenPower. This is a UI-only change with no E id.",
+        "entries": [],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6545,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1356,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 755
+    }
+  },
+  "usd": 0.026818,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSo5AM2GfQu2WWxbjcx",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

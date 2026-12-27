@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7a648fd4664f3a06d1405a6f9591ddeab80ffea9ca933cc2991a329ce9ed9bcc",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "e79579cb54179c4e1c5a842bb934caf5b8e58e2d2220c02e42ef11d9c88c8200",
+  "output": {
+    "items": [
+      {
+        "subject": "Shadow Walk",
+        "kind": "gameplay",
+        "text": "When Shadow Walk ends, Tassadar's Hold Fire state is now removed, provided he is no longer cloaked.",
+        "basis": "CBehaviorBuff TassadarShadowWalk gains FinalEffect TassadarShadowWalkHoldFireRemoveSet. That set runs two CEffectRemoveBehavior effects on the Caster, each with Count 1: one removes HoldFire (validator CasterIsNotCloaked) and one removes HoldFireInitial (validator HoldFireRemovalValidatorCombine). The reading of what Hold Fire does is from engine semantics, so confidence is medium.",
+        "entries": [
+          "E428768",
+          "E389566",
+          "E449980",
+          "E364510"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4367,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 450,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 157
+    }
+  },
+  "usd": 0.013402,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSo5CpjUkh2kPsTk5Pm",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

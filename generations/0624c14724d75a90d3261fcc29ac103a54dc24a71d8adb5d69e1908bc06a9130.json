@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "genKey": "0624c14724d75a90d3261fcc29ac103a54dc24a71d8adb5d69e1908bc06a9130",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "526d2a359037da4267bbccb060fb1f26a7b240917cd91ad60c335c913fa2ddab",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "Dark Heart detonation damage increased from 245 to 260.",
+        "basis": "const $XalatathDarkHeartRitualDetonationDamage 245 -> 260, used as the Amount of CEffectDamage XalatathDarkHeartRitualDetonationDamage.",
+        "entries": [
+          "E770577"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "gameplay",
+        "text": "Basic Attack damage bonus per teleport increased from 10% to 15%.",
+        "basis": "const $XalatathVoidStepWeaponBonus 0.10 -> 0.15, used as DamageDealtFraction (Basic) of XalatathVoidStepChargeWeaponBehaviorBuff.",
+        "entries": [
+          "E880450"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Relentless Whispers",
+        "kind": "gameplay",
+        "text": "No longer grants bonus Attack Speed (previously +150%).",
+        "basis": "const $XalatathPummelingStepAttackSpeedModifer 1.5 -> 0, and the AdditiveAttackSpeedFactor modification was removed from XalatathPummelingStepCasterBehavior. The factor is read as +150%, which is medium confidence.",
+        "entries": [
+          "E255932",
+          "E683013"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Shadow Mark",
+        "kind": "gameplay",
+        "text": "Cast range increased from 8 to 9.",
+        "basis": "const $XalatathShadowMarkRange 8 -> 9, used as Range of CAbilEffectTarget XalatathShadowMark and as the Scale of the range indicator XalatathShadowMarkRangeSplat.",
+        "entries": [
+          "E924435",
+          "E669255"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Shadow Mark",
+        "kind": "gameplay",
+        "text": "Center damage increased from 120 to 130. The outer damage is half of this and rises from 60 to 65.",
+        "basis": "const $XalatathShadowMarkInnerDamage 120 -> 130, the Amount of CEffectDamage XalatathShadowMarkInnerDamage. $XalatathShadowMarkOuterDamage = inner / 2, so 60 -> 65.",
+        "entries": [
+          "E21641"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Shadow Mark",
+        "kind": "unclear",
+        "text": "The Shadow Mark impact area search was restructured. Instead of one switch over the outer radius, it now applies separate inner-radius and outer-radius impact sets. The effect on gameplay cannot be determined from these lines.",
+        "basis": "CEffectEnumArea XalatathShadowMarkTargetSearch: the single AreaArray XalatathShadowMarkImpactSwitch (outer radius) was replaced by XalatathShadowMarkInnerImpactSet (radius $XalatathShadowMarkInnerImpactRange) and XalatathShadowMarkOuterImpactSet (outer radius). The contents of these sets are not shown.",
+        "entries": [
+          "E942580"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathShadowMarkImpactSwitch",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathShadowMarkInnerImpactSet",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathShadowMarkOuterImpactSet",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Shadow Mark",
+        "kind": "unclear",
+        "text": "The Shadow Mark chase effect no longer runs the detonation search on marked targets. Whether the detonation (Dark Heart / Void Adept) is now handled elsewhere cannot be determined from these lines.",
+        "basis": "XalatathShadowMarkUnitTrackerDetonationSearch was removed from the EffectArray of CEffectSet XalatathChaseMarkedTargetSet.",
+        "entries": [
+          "E257544"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathShadowMarkUnitTrackerDetonationSearch",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathShadowMarkUnitTrackerDetonationSearch",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "The quest's Void Volley damage bonus per stack reduced from 1% to 0.75%.",
+        "basis": "const $XalatathVoidVolleyTalentQuestDamageBonusPerStack 0.01 -> 0.0075, used as Scale of CAccumulatorToken XalatathVoidVolleyTalentDamageAccumulator.",
+        "entries": [
+          "E19931"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Marked Resilience",
+        "kind": "gameplay",
+        "text": "Maximum Shield granted increased from 160 to 200.",
+        "basis": "const $XalatathMarkedResilienceShieldTotalHealth 160 -> 200. The derived per-stack constants $XalatathMarkedResilienceShieldStackCount and $XalatathMarkedResilienceShieldHealthPerStack scale with it.",
+        "entries": [
+          "E992727"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "gameplay",
+        "text": "Void Volley charge handling was changed. Charge from Basic Attacks is now applied before the attack's damage, through a shared effect that requires Xal'atath not to be Blinded and the target not to be evading. Basic Attacks against non-Heroes now apply the charge decay timer and primed state on every hit instead of only when a charge completes. A partial non-Hero charge marker is now also cleared when the charge expires.",
+        "basis": "New CEffectSet XalatathVoidVolleyChargeApplyStackSet (validator CasterNotBlindedAndTargetNotEvading) applies the DurationController and PrimedApplyBehavior, with a hero/non-hero IncrementGainSwitch. It is called from the new XalatathWeaponPreImpactSet. XalatathVoidVolleyNonHeroChargeCompleteSet no longer applies those two behaviors. XalatathVoidVolleyChargeExpireSet now also runs XalatathVoidVolleyRemoveNonHeroChargeMarker. The exact in-game effect is inferred from engine semantics.",
+        "entries": [
+          "E583904",
+          "E520455",
+          "E672590",
+          "E592887",
+          "E772634"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidVolleyChargeDurationControllerApplyBehavior",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidVolleyChargePrimedApplyBehavior",
+            "mode": "entry"
+          },
+          {
+            "id": "CasterNotBlindedAndTargetNotEvading",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "internal",
+        "text": "Basic Attack impact handling was restructured. The hero/non-hero impact switch was replaced by a single impact set with pre-impact and post-impact hooks.",
+        "basis": "XalatathWeaponMissilesImpactSwitch, XalatathWeaponMissilesHeroImpactSet and XalatathWeaponMissilesNonHeroImpactSet were removed. The missile actions and launch missiles now point at XalatathWeaponMissilesImpactSet, which gained XalatathWeaponImpactDummy, XalatathWeaponPreImpactSet and an empty XalatathWeaponPostImpactSet. Marked Resilience impact moved into the pre-impact set. The behaviour change is covered by the separate charge item.",
+        "entries": [
+          "E315668",
+          "E720575",
+          "E354361",
+          "E831337",
+          "E700868",
+          "E461570",
+          "E412120",
+          "E468700",
+          "E288479",
+          "E523732"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "cosmetic",
+        "text": "The non-Hero charge marker is no longer flagged as hidden.",
+        "basis": "InfoFlags Hidden removed from CBehaviorBuff XalatathVoidVolleyNonHeroChargeMarker.",
+        "entries": [
+          "E254164"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Acolyte",
+        "kind": "internal",
+        "text": "The teleport counter reset was moved from the Void Step initial effect set to the initial effect of the Void Step periodic persistent. The behaviour is otherwise unchanged.",
+        "basis": "XalatathVoidAcolyteResetTeleportCounter was removed from XalatathVoidStepInitialSet and added as InitialEffect of XalatathVoidStepPeriodicPersistent, which carries the validator CheckTeleportActive.",
+        "entries": [
+          "E8541",
+          "E292513"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Cloak of Shadows",
+        "kind": "gameplay",
+        "text": "The Cloak of Shadows buff no longer grants Spell Armor, only the Movement Speed bonus.",
+        "basis": "Applied/removed behavior XalatathCloakOfShadowsSpellArmorAndMoveSpeed (StormArmor parent, ability armor $XalatathCloakOfShadowsSpellArmorBonus plus UnifiedMoveSpeedFactor) was replaced by XalatathCloakOfShadowsMoveSpeed with only UnifiedMoveSpeedFactor. Spell Armor may be granted elsewhere, which is not visible here.",
+        "entries": [
+          "E98118",
+          "E205738",
+          "E467134",
+          "E444139"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$XalatathCloakOfShadowsSpellArmorBonus",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": "The tooltip says Void Step grants 25 Spell Armor while teleporting, but the Cloak of Shadows buff in the new data no longer contains any armor modification."
+      },
+      {
+        "subject": "Void Summoner",
+        "kind": "gameplay",
+        "text": "The Void Minion is now summoned at Void Step's original cast position instead of at Xal'atath's location.",
+        "basis": "CEffectCreateUnit XalatatVoidSummoneCreateUnit WhichLocation CasterUnit -> OriginPoint, with Origin Effect XalatathVoidStep OriginPoint.",
+        "entries": [
+          "E826005"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "Units damaged by the Dark Heart are now added to a damaged-unit tracker. What this tracker affects cannot be determined from these lines.",
+        "basis": "New CEffectAddTrackedUnit XalatathDarkHeartRitualDamagedUnitTrackedAdd (parent StormSummonedUnitDamagedUnitTrackerAdd, tracker unit from XalatathDarkHeartRitualApplyDamageLinkBuff target) was added to XalatathDarkHeartRitualDamageLinkImpactSet.",
+        "entries": [
+          "E141983",
+          "E163751"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitDamagedUnitTrackerAdd",
+            "mode": "entry"
+          },
+          {
+            "id": "StormSummonedUnitDamagedUnitTrackerAdd",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Void Orb travel speed reduced from 7 to 6.3 at all charge levels.",
+        "basis": "consts $XalatathVoidEruptionMissileSpeedTier1-4 7 -> 6.3, used as Speed, MinSpeed and MaxSpeed of CMoverMissile XalatathVoidEruptionMissileMoverTier1-4.",
+        "entries": [
+          "E74085",
+          "E210050",
+          "E605580",
+          "E962782"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Contact damage reduced. Damage per second while in flight, by charge level: 1440 -> 1300, 1700 -> 1530, 2160 -> 1940, 2660 -> 2390.",
+        "basis": "consts $XalatathVoidEruptionFlightDamagePerSecondTier1-4 changed as listed. They feed $XalatathVoidEruptionFlightDamagePerPeriodTier1-4 (per-second value times the damage period).",
+        "entries": [
+          "E229906",
+          "E619738",
+          "E527418",
+          "E887898"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "Orb contact damage reduced. Damage per second while in flight, by charge level: 1440 -> 1300, 1700 -> 1530, 2160 -> 1940, 2660 -> 2390.",
+        "basis": "consts $XalatathOrbitalEruptionFlightDamagePerSecondTier1-4 changed as listed. They feed $XalatathOrbitalEruptionFlightDamagePerPeriodTier1-4.",
+        "entries": [
+          "E545620",
+          "E634991",
+          "E867986",
+          "E544470"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "The orbiting Void Orbs now take 5 seconds per revolution instead of 1.75 seconds.",
+        "basis": "const $XalatathOrbitalEruptionOrbitRevPeriod 1.75 -> 5, used as Duration of CKineticRotate XalatathOrbitalEruptionOrbitKineticRotate.",
+        "entries": [
+          "E487551"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "gameplay",
+        "text": "Cooldown reduction per enemy Hero hit by an explosion reduced from 14 to 10 seconds.",
+        "basis": "const $XalatathOrbitalEruptionCooldownReductionPerHeroHit 14 -> 10, used as the CooldownTimeUse of CEffectModifyUnit XalatathOrbitalEruptionHeroHitCooldownReduction.",
+        "entries": [
+          "E707685"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "unclear",
+        "text": "Added an effect that runs the Void Volley area search at the source unit. Nothing in the shown data uses it, so its effect is unknown.",
+        "basis": "New CEffectCreatePersistent XalatathVoidVolley2AoESearchAtSourcePersistent (WhichLocation SourceUnit, InitialEffect XalatathVoidVolley2AoESearch).",
+        "entries": [
+          "E307303"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidVolley2AoESearchAtSourcePersistent",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidVolley2AoESearch",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Volley",
+        "kind": "cosmetic",
+        "text": "The ground impact visual now triggers from the area search effect instead of the detonate and contact-detonate sets.",
+        "basis": "CActorModel XalatathVoidVolleyGroundImpact: the On terms for XalatathVoidVolley2DetonateSet.Start and XalatathVoidVolley2ContactDetonateSet.Start were replaced by XalatathVoidVolley2AoESearch.Start; At Effect.",
+        "entries": [
+          "E101172"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "cosmetic",
+        "text": "Reworked the visuals and sounds of the Unstable Core flames. The fire unit actor was replaced by a ground model and a looping sound tied to the persistent effect, and the impact sound and Fractured Reality impact visuals changed their triggers.",
+        "basis": "Removed CActorUnit XalatathUnstableCoreFireUnit and CActorSound XalatathUnstableCoreActiveSound. Added CActorModel XalatathUnstableCoreGroundModel with its CModel asset, and CActorSound XalatathUnstableCoreLoopSound. XalatathUnstableCoreImpactSound now triggers on XalatathUnstableCoreDamage.Start. The XalatathUnstableCoreDOTDamage triggers were removed from XalatathFracturedRealityDamageImpact. All are actor, model or sound data.",
+        "entries": [
+          "E838523",
+          "E302841",
+          "E685036",
+          "E333250",
+          "E997207",
+          "E785091",
+          "E107756"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "cosmetic",
+        "text": "Added new targeting indicator, impact visuals and sound effects for Void Eruption (V2 data).",
+        "basis": "New xalatathvoideruptionv2data.xml entries: const $XalatathVoidEruptionV2ExplosionMaxRadius 4 used for visual scale and guide region, guide region quad and query, cursor splat, filters, impact site, missile, cast, launch, detonation and impact sounds, and impact models. No gameplay values are shown.",
+        "entries": [
+          "E875911",
+          "E525084",
+          "E163990",
+          "E74033",
+          "E336691",
+          "E46340",
+          "E716974",
+          "E398053",
+          "E952817",
+          "E236340",
+          "E712813",
+          "E695229",
+          "E579318",
+          "E69304"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "cosmetic",
+        "text": "Added Mastery Rings for Xal'atath.",
+        "basis": "New CHeroMastery XalatathMasteryRing1-3 and CRewardHeroMastery XalatathMasteryRing1-3 with product and license ids.",
+        "entries": [
+          "E470627",
+          "E605572",
+          "E342693",
+          "E468244",
+          "E786797",
+          "E927047"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "cosmetic",
+        "text": "Adjusted ability range and targeting indicators. The range splats no longer hide in fog, the Void Step and Shadow Mark warning visuals are always visible to the caster, and some scales were reformatted. The Void Convergence cursor splat is no longer created by the placement model.",
+        "basis": "FogVisibility Hidden removed from the range/cursor splats of Shadow Mark, Void Step, Void Convergence, Void Volley and Dark Heart Ritual. ModelFlags AlwaysVisibleToCreator added to XalatathVoidStepTargetGuide, XalatathVoidStepTargetSplatFX and XalatathShadowMarkMarkWarning. Scale and offset values were reformatted (.809 -> 0.809000, 0.85 -> 0.850000, -5.10 -> -5.100000, -1.08 -> -1.080000). The XalatathVoidConvergenceCursorSplat Create/Destroy triggers were removed from XalatathVoidConvergencePortalPlacement. All are actor data.",
+        "entries": [
+          "E669255",
+          "E591267",
+          "E750458",
+          "E775034",
+          "E729389",
+          "E842163",
+          "E32922",
+          "E104594",
+          "E175860",
+          "E944632",
+          "E39138",
+          "E550743",
+          "E863531",
+          "E575520",
+          "E669757",
+          "E114181",
+          "E996042"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Xal'atath",
+        "kind": "cosmetic",
+        "text": "Removed the simple display text from the Cold Feet, Relentless Whispers and Harbinger's Consumption buttons.",
+        "basis": "SimpleDisplayText removed from CButton XalatathFrozenMark, XalatathPummelingStep and XalatathOrbitalEruption.",
+        "entries": [
+          "E678541",
+          "E642358",
+          "E816640"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 32073,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 13118,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 6308
+    }
+  },
+  "usd": 0.195494,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSpC2NYDY9omkPHSxo2",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

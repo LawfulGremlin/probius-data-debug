@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "genKey": "8e22ca18c7c0dbff21daaa59fc532b43f49a1c496a178be7cf1fdb7cea62cbba",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "689ca656e114a1530beb582aeafa9ad49bac5fc996e5862787821264d920ca28",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "cosmetic",
+        "text": "Added the visuals for the rebuilt Void Eruption: aim guides and warning lines, impact and flight-area rings, the charging and flying Void Orb models, the orbiting orb visuals for Harbinger's Consumption, and their ally and enemy visibility variants.",
+        "basis": "New CActorQuad, CActorModel, CActorUnit, CActorRegionCircle, CActorSiteOpRotator and CModel entries in xalatathvoideruptionv2data.xml. They only hold models, scales, tints, visibility filters and signals. E26676 only sets the Scale of an actor.",
+        "entries": [
+          "E798433",
+          "E607688",
+          "E702232",
+          "E997571",
+          "E843093",
+          "E177511",
+          "E512002",
+          "E278202",
+          "E977596",
+          "E957089",
+          "E67978",
+          "E709934",
+          "E660793",
+          "E100960",
+          "E14196",
+          "E383969",
+          "E976670",
+          "E16190",
+          "E361890",
+          "E947644",
+          "E536831",
+          "E868423",
+          "E704291",
+          "E46160",
+          "E846591",
+          "E886900",
+          "E331505",
+          "E837574",
+          "E501027",
+          "E591753",
+          "E26676"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "Void Eruption's channel, early recast, cancel and interrupt handling has been rebuilt as a new version. The data shows a channel with a minimum time before an early launch and an interrupt (Daze) handler, but not how this differs from the previous behaviour.",
+        "basis": "New buffs, effects and validators in xalatathvoideruptionv2data.xml: CasterBehavior and Active (Duration $XalatathVoidEruptionV2MaxActualChannelTime, Period 0.0625), CancelNotAvailable (Duration $XalatathVoidEruptionV2MinChannelTime), EarlyFire and DazeInterrupted (0.125 s), SelfCancelSet, ForceLaunchSet, CancelMissileSet, and the cooldown-modify on XalatathVoidEruptionV2Cancel. The constants are not shown and the old data is not in this part.",
+        "entries": [
+          "E402674",
+          "E104270",
+          "E5071",
+          "E149139",
+          "E824199",
+          "E774174",
+          "E364797",
+          "E330239",
+          "E956573",
+          "E622698",
+          "E443297",
+          "E68833",
+          "E50589",
+          "E879849",
+          "E469408",
+          "E447369",
+          "E581847",
+          "E586559",
+          "E595286",
+          "E223224",
+          "E876448",
+          "E306284",
+          "E252879",
+          "E530905",
+          "E105441",
+          "E661664",
+          "E645194",
+          "E829605",
+          "E897438",
+          "E908831",
+          "E182910",
+          "E575967",
+          "E688241",
+          "E788392",
+          "E445259",
+          "E529800",
+          "E144524",
+          "E304442",
+          "E320979"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruptionV2Cancel",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "The Void Eruption orb unit, its spawn, launch and impact handling, and its mover have been rebuilt as new entries. The data does not show what differs from the previous behaviour.",
+        "basis": "New CUnit XalatathVoidEruptionV2Missile, CEffectCreateUnit/CreatePersistent/LaunchMissile/Teleport/Switch/Set effects, CMoverMissile (Speed $XalatathVoidEruptionV2MissileSpeed, travel distance $XalatathVoidEruptionV2MissileTravelDistance) and unit-type validators in xalatathvoideruptionv2data.xml. The constants are not shown and the old entries are not in this part.",
+        "entries": [
+          "E655553",
+          "E213955",
+          "E176442",
+          "E524961",
+          "E82269",
+          "E224780",
+          "E637693",
+          "E104015",
+          "E187991",
+          "E981032",
+          "E349423",
+          "E717726",
+          "E808619",
+          "E167255",
+          "E620032",
+          "E563324",
+          "E285467",
+          "E193702",
+          "E446719",
+          "E628756",
+          "E275412",
+          "E444882",
+          "E475864",
+          "E101932",
+          "E229044",
+          "E552703",
+          "E775553",
+          "E858533",
+          "E809967",
+          "E122065",
+          "E258195",
+          "E486307",
+          "E810180",
+          "E694386"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2Missile",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "The damage, charge scaling and impact search of Void Eruption have been rebuilt as new entries. Contact damage along the flight path and explosion damage both scale with charge, and each critical-hit check depends on reaching maximum charge. The data does not show any old or new damage numbers.",
+        "basis": "New CEffectEnumArea flight search (Period 0.0625 via FlightDamageController, marker Duration $XalatathVoidEruptionV2FlightDamageCooldown), FlightDamage ($XalatathVoidEruptionV2FlightDamage plus accumulator), ExplosionDamage ($XalatathVoidEruptionV2ExplosionDamage plus accumulator), token counters (max $...TokenMaxCount and $...ExplosionTokenMaxCount), crit validators on max tokens, and the XalatathOrbitalEruptionHeroHitCooldownReduction effect in the explosion set. Constants and accumulators are not shown.",
+        "entries": [
+          "E300805",
+          "E881516",
+          "E529817",
+          "E20304",
+          "E313828",
+          "E773422",
+          "E635194",
+          "E129645",
+          "E506395",
+          "E40278",
+          "E721475",
+          "E24806",
+          "E261947",
+          "E995664",
+          "E540697",
+          "E418133",
+          "E921735",
+          "E91138",
+          "E192416"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2ExplosionDamageAccumulator",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruptionV2FlightDamageAccumulator",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Eruption",
+        "kind": "gameplay",
+        "text": "Void Eruption's Blind now comes from new Void Eruption-specific effects. Enemies hit are Blinded for 1 second, and non-Heroes receive a separate 1 second Blind.",
+        "basis": "New CBehaviorBuff XalatathVoidEruptionV2BlindDebuff (parent StormBlind, Duration 1, RefreshStack) and XalatathVoidEruptionV2NonHeroesBuff (parent StormBlindNonHeroes, Duration 1), with apply effects and a validator that prevents stacking. Duration 1 matches the tooltip. The old entries are not shown.",
+        "entries": [
+          "E145825",
+          "E54951",
+          "E120242",
+          "E987126",
+          "E748429"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "The Harbinger's Consumption version of Void Eruption has been rebuilt as new entries. It uses a separate missile that tracks up to 3 orbiting orbs, and the explosions of those orbs are the ones that search for targets. The data does not show what differs from before.",
+        "basis": "New unit XalatathVoidEruptionV2HarbingersConsumptionMissile (DeathTime 0.0625) and OrbitMissile, CBehaviorUnitTracker XalatathHarbingersConsumptionOrbitalTracker (MaxTrackedUnits 3, ReplaceOldest), three orbit CreateUnit effects at angles $OrbitRotationalOffsetA/B/C, kinetics Follow, Rotate (Yaw 360 per $OrbitRevPeriod) and Distance 4.5, and the kill, enum and impact effects. Constants are not shown.",
+        "entries": [
+          "E187257",
+          "E378662",
+          "E235256",
+          "E464575",
+          "E775476",
+          "E413970",
+          "E976038",
+          "E575932",
+          "E252496",
+          "E798503",
+          "E843066",
+          "E797686",
+          "E161246",
+          "E146512",
+          "E236214",
+          "E60032",
+          "E523970",
+          "E503458",
+          "E507522",
+          "E851458",
+          "E587206",
+          "E995410",
+          "E870245",
+          "E72709",
+          "E540946",
+          "E497834",
+          "E292560"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathHarbingersConsumptionOrbitalTracker",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathOrbitalEruption",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 52151,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 5516,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 2784
+    }
+  },
+  "usd": 0.15963,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSow9AxVGhCBUEoC7EG",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "genKey": "053f36f4a5cf1d12b09f0759333ea2f01d13a00dd84853af666607abdf293acc",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "186f07317273435b0370c9931db503414edec36713cdca6ea17d35271af7691b",
+  "output": {
+    "items": [
+      {
+        "subject": "Malicious Intent",
+        "kind": "gameplay",
+        "text": "Spell Power bonus increased from 25% to 30%.",
+        "basis": "DamageDealtFraction[Ability] and HealDealtAdditiveMultiplier[Life]/[Shields] go from 0.25 to 0.3 in the active buff (E203153), the post-teleport buff (E438269) and the improved post-teleport buff (E994343).",
+        "entries": [
+          "E994343",
+          "E203153",
+          "E438269"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Malicious Intent",
+        "kind": "gameplay",
+        "text": "The Spell Power bonus now lasts 3 seconds after Shade of Mephisto ends, up from 2.5 seconds.",
+        "basis": "MephistoShadeOfMephistoMaliciousIntentPostTeleportSpellPowerBuff Duration 2.5 -> 3. The improved buff duration stays at 10.",
+        "entries": [
+          "E438269"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Hateful Mending",
+        "kind": "gameplay",
+        "text": "Mana granted by Skull Missile increased from 10 to 15.",
+        "basis": "MephistoSkullMissileHatefulMendingManaRestoration RechargeVitalRate 10 -> 15.",
+        "entries": [
+          "E721926"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Hateful Mending",
+        "kind": "gameplay",
+        "text": "Healing from Skull Missile damage dealt to Heroes increased from 70% to 85%.",
+        "basis": "MephistoSkullMissileDamage LeechFraction[Life] 0.7 -> 0.85, gated by the HatefulMending validator.",
+        "entries": [
+          "E894775"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Static Barrier",
+        "kind": "gameplay",
+        "text": "Shield granted is now 50% of the damage Lightning Nova dealt to Heroes, up from 40%.",
+        "basis": "MephistoLightningNovaStaticBarrierShieldFractionDummy XP value 0.4 -> 0.5. The dummy modify-unit effect appears to carry the shield fraction, so this is read from engine semantics.",
+        "entries": [
+          "E832635"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Added the Moophisto skin with four variations. Its release date was moved to 23 November 2026, and it gains themed animations and a tile cutscene.",
+        "basis": "New skin entry MephistoMoophistoCommon (E248495) with ReleaseDate 11/01 -> 11/23, ThemedAnimations feature and TileCutsceneFile. Variations Var1-Var4 each add a skin, reward, textures, macro, light and portrait model. Added to the Mephisto SkinArray (E373919).",
+        "entries": [
+          "E373919",
+          "E248495",
+          "E237391",
+          "E423236",
+          "E299871",
+          "E56308",
+          "E164104",
+          "E510650",
+          "E84928",
+          "E418357",
+          "E636709",
+          "E718144",
+          "E590764",
+          "E68041",
+          "E118665",
+          "E629369",
+          "E824504",
+          "E95186",
+          "E928714",
+          "E774932",
+          "E933851",
+          "E182264",
+          "E840943",
+          "E942504",
+          "E170743",
+          "E303891",
+          "E321062",
+          "E895500",
+          "E188977",
+          "E393471",
+          "E119453",
+          "E29205",
+          "E716026",
+          "E142970"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Added Moophisto skin sounds, including moo sounds, replacing the sounds of Skull Missile, Durance of Hate and Lightning Nova and the Consume Souls loop.",
+        "basis": "New CSound entries MoophistoSkullMissileCastSound, MoophistoDuranceOfHateLaunchSound, MoophistoMooSound and MoophistoConsumeSoulsTargetPlayerLoopSound; the sound ReplacementArray entries sit in the skin (E248495).",
+        "entries": [
+          "E957539",
+          "E760823",
+          "E231745",
+          "E697055"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Mephisto",
+        "kind": "cosmetic",
+        "text": "Moophisto skin gets new model animations, a Hearthstone animation and sound, and a floating crown effect.",
+        "basis": "Model changes use a new RequiredAnimsEx and a Hearth event, plus a hearth listener actor and sound, a crown model, actor, macros and site ops, and a shade glaze material. All are visual or audio actor data.",
+        "entries": [
+          "E98157",
+          "E15670",
+          "E331456",
+          "E532935",
+          "E263923",
+          "E551579",
+          "E309893",
+          "E921552",
+          "E60779",
+          "E485541",
+          "E517758",
+          "E855226"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 26559,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2645,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1012
+    }
+  },
+  "usd": 0.079736,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSmkdqt4LKg62mzn2NW",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

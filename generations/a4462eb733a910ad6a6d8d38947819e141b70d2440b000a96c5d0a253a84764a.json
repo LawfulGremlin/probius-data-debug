@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a4462eb733a910ad6a6d8d38947819e141b70d2440b000a96c5d0a253a84764a",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "ae0bf25e82bcddb4038186421fc85514ee8a398473408d027ea180a80418824c",
+  "output": {
+    "items": [
+      {
+        "subject": "Arcane Rift",
+        "kind": "gameplay",
+        "text": "Damage increased from 170 to 185.",
+        "basis": "CEffectDamage MedivhArcaneRiftDamage Amount 170 -> 185.",
+        "entries": [
+          "E831206"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Force of Will",
+        "kind": "gameplay",
+        "text": "Cooldown reduced from 9 to 8 seconds.",
+        "basis": "CAbilEffectTarget MedivhForceOfWill Cost Cooldown TimeUse 9 -> 8.",
+        "entries": [
+          "E788795"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Portal",
+        "kind": "gameplay",
+        "text": "Cooldown increased from 16 to 20 seconds.",
+        "basis": "New const $MedivhPortalCooldown = 20 replaces the literal 16 in MedivhPortalInstant, MedivhPortal2, MedivhPortalCooldown (both Cost lines) and the Portal Mastery player cooldown effect (TimeUse 16 -> 20).",
+        "entries": [
+          "E491222",
+          "E41008",
+          "E550842",
+          "E494038",
+          "E513578"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Stable Portal",
+        "kind": "gameplay",
+        "text": "Portal cooldown reduction increased from 4 to 5 seconds (now 25% of the Portal cooldown).",
+        "basis": "The four modifications changed from -4 to -$MedivhStablePortalCooldownReductionValue = $MedivhPortalCooldown 20 * 0.25 = 5. The reduction is now tied to the cooldown constant.",
+        "entries": [
+          "E893667",
+          "E445804"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Portal",
+        "kind": "internal",
+        "text": "No change to Portal's mana cost; the 65 Mana value is now held in a shared constant.",
+        "basis": "New const $MedivhPortalManaCost = 65 replaces the literal 65 in MedivhPortal1 and MedivhPortalInstant, and -65 in MedivhPortalCancel (refund). Same values.",
+        "entries": [
+          "E26397",
+          "E997620",
+          "E91774",
+          "E550842"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Portal Mastery",
+        "kind": "unclear",
+        "text": "Portal Mastery's mana cost handling was reworked: the manual placement ability now costs 130 Mana (65 plus 100% of Portal's cost), where it cost 65 before, and the talent now applies a +65 Mana cost increase to Portal.",
+        "basis": "MedivhPortalMastery Cost Energy 65 -> $MedivhPortalMasteryTotalManaCost = 65 + (65*1) = 130; the reset effect sets the same value. The talent gains modifications adding $MedivhPortalMasteryManaCostIncrease (65) to MedivhPortal1 and MedivhPortalInstant Energy cost and -65 to MedivhPortalCancel. It is not visible whether the old build applied the +100% elsewhere.",
+        "entries": [
+          "E98148",
+          "E919909",
+          "E687585",
+          "E853339",
+          "E770593",
+          "E956352"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MedivhPortalPortalMasteryCarry",
+            "mode": "entry"
+          },
+          {
+            "id": "MedivhPortalMastery",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Portal Mastery",
+        "kind": "cosmetic",
+        "text": "Changed the tooltip override text for the mana cost to read 'Portal Mastery Mana Cost Override'.",
+        "basis": "CButton MedivhPortalPortalMastery TooltipVitalOverrideText text changed.",
+        "entries": [
+          "E925266"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dust of Appearance",
+        "kind": "gameplay",
+        "text": "Cooldown reduced from 45 to 40 seconds.",
+        "basis": "CAbilEffectInstant MedivhDustOfAppearance Cooldown TimeUse 45 -> 40.",
+        "entries": [
+          "E8251"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dust of Appearance",
+        "kind": "internal",
+        "text": "No change to Raven Form sight range (7) or Dust of Appearance's sight bonus (25%, 1.75); both values are now held in constants.",
+        "basis": "New const $MedivhRavenSightRadius = 7 replaces the Sight literal 7 on HeroMedivhRaven; $MedivhDustOfAppearanceSightBonus = 7 * 0.25 = 1.75 replaces the literal 1.75.",
+        "entries": [
+          "E919232",
+          "E486686",
+          "E729438",
+          "E654711"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Raven's Intellect",
+        "kind": "gameplay",
+        "text": "Raven Form's Mana and Health Regeneration bonus increased from 200% to 400%.",
+        "basis": "MedivhTransformRaven VitalRegenMultiplier[Energy] and [Life] modification values 2.0 -> 4.0.",
+        "entries": [
+          "E495941"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Winds of Celerity",
+        "kind": "gameplay",
+        "text": "Now also reduces Raven Form's cast time by 0.25 seconds.",
+        "basis": "Added modification to MedivhTransformRaven CastIntroTime of -0.25.",
+        "entries": [
+          "E720470"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Raven Familiar",
+        "kind": "gameplay",
+        "text": "Damage reduced from 114 to 98.",
+        "basis": "CEffectDamage MedivhPortalRavenFamiliarImpactDamage Amount 114 -> 98.",
+        "entries": [
+          "E91701"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Raven Familiar",
+        "kind": "gameplay",
+        "text": "Slow reduced from 20% to 15%.",
+        "basis": "CBehaviorBuff MedivhPortalRavenFamiliarTalentSlow UnifiedMoveSpeedFactor -0.2 -> -0.15.",
+        "entries": [
+          "E812237"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dust of Disappearance",
+        "kind": "gameplay",
+        "text": "The hold-fire effect now applies when the stealth is cast (at the start of the Unrevealable period) rather than when the Stealth begins after 0.5 seconds.",
+        "basis": "HoldFireApply moved from InitialEffect of MedivhDustofDisappearanceCloak to InitialEffect of MedivhDustOfDisappearanceUnrevealableCloak (Duration 0.5, FinalEffect applies the cloak).",
+        "entries": [
+          "E888569",
+          "E368305"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Circle of Protection",
+        "kind": "cosmetic",
+        "text": "Added a targeting circle shown while aiming Force of Will with Circle of Protection learned.",
+        "basis": "New CActorSplat MedivhForceOfWillCircleOfProtectionSplat (created on Abil.MedivhForceOfWill.Guide with the talent) and its CModel using the AOE cursor model.",
+        "entries": [
+          "E60274",
+          "E812611"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Medivh",
+        "kind": "internal",
+        "text": "Adjusted the talent builds used by AI-controlled Medivh.",
+        "basis": "CHero Medivh TalentAIBuildsArray entries swapped (Stable Portal, Temporal Flux, Arcane Charge in place of other talents).",
+        "entries": [
+          "E63253"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dust of Appearance",
+        "kind": "internal",
+        "text": "Added an unused player-talent validator for Dust of Appearance.",
+        "basis": "New CValidatorPlayerTalent MedivhNotHasTransformRavenDustOfAppearanceTalent2 checking MedivhDustOfAppearance; no references shown.",
+        "entries": [
+          "E160403"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 16804,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 4848,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 2002
+    }
+  },
+  "usd": 0.082256,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSkvGkEeFQRqLfrJd6K",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
