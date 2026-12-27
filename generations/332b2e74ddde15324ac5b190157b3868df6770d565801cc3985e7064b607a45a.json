@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "genKey": "332b2e74ddde15324ac5b190157b3868df6770d565801cc3985e7064b607a45a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "ff5ca952858354e8d2b7df1166fb0aaba91b230b2b93579103d703442e46c10e",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloud Serpent",
+        "kind": "unclear",
+        "text": "The missile that carries Cloud Serpent onto an allied Hero now has its teleport validation turned off. This applies to both versions of the missile: the normal one and the one used when the target should not be visible to the enemy team. The data does not show the in-game result, for example what happens when the targeted ally teleports while the missile is in flight.",
+        "basis": "LiLiCloudSerpentCastMissileLaunch (E602507) and CloudSerpentCastMissileLaunchInvisibletoOtherTeam (E247809) both gain SharedFlags index=ValidateTeleport value=0. The added lookups show that CloudSerpentSwitchforLaunchMissile chooses between the two launches (the invisible one when TargetShouldNotBeVisibleCombine passes, the normal one otherwise). The two CActorAction cast attacks use these launches as their effectLaunch. The effect of the flag itself is engine behavior that the given data does not show.",
+        "entries": [
+          "E247809",
+          "E602507"
+        ],
+        "confidence": "low",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4918,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1010,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 627
+    }
+  },
+  "usd": 0.020114,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSxq1L5f37A99Z4CEGb",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

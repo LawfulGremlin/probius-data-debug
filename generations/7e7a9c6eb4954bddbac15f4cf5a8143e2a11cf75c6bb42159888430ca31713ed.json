@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7e7a9c6eb4954bddbac15f4cf5a8143e2a11cf75c6bb42159888430ca31713ed",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "8c675a4dff8f2d4f4ce928d584978f0c2bcccf81a3ee0cd2402d99e25aa34eb2",
+  "output": {
+    "items": [
+      {
+        "subject": "Pathfinder",
+        "kind": "gameplay",
+        "text": "When Pathfinder's Stealth ends or is broken, Genji now also loses the brief (1 second) protection against being revealed that comes with it. Previously only the hold-fire restriction was removed at that point, so the protection could outlast the Stealth if it ended early.",
+        "basis": "CBehaviorBuff GenjiCyberAgilityPathfinderCloak FinalEffect changed from RemoveHoldFireBehavior to the new effect set GenjiCyberAgilityPathfinderCloakRemoveSet (E895151). The set runs CEffectRemoveBehavior GenjiCyberAgilityPathfinderCloakRemoveSafetyBehavior (E988550) and then RemoveHoldFireBehavior. The removed behavior GenjiCyberAgilityPathfinderCloakSafety has parent StormUnrevealableCloak, Duration 1 and a RemoveValidatorArray of GenjiCasterHasCyberAgility. An effect applies it to the caster (GenjiCyberAgilityPathfinderApplyCloakSafetyBehavior). The cloak lasts 4 seconds, longer than the 1-second safety buff, so the change matters only when the cloak ends within the first second. This rests on reading the parent as an unrevealable-cloak behavior; what triggers the apply effect was not checked.",
+        "entries": [
+          "E660344",
+          "E895151",
+          "E988550"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4645,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1234,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 708
+    }
+  },
+  "usd": 0.021808,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSxq2a2EhaDgzckRwC4",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

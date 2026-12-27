@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ac089b0e025d85f0c2da09fd613b92a0699b34f241e5ce44387eceeff8859e45",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "9d2561777e494f9bb4f61a5001b00f486e55ecdd60aa745b7c28983121779a76",
+  "output": {
+    "items": [
+      {
+        "subject": "Heavy Casters",
+        "kind": "unclear",
+        "text": "The effect that removes Push Off's slow-scanning marker no longer names Lúcio as the location it searches around. The scan is still created at Lúcio's position and the removal still searches a 1.25 radius for 1 marker owned by the caster. Whether the new default location changes where the marker is found is not shown, and nothing in the unchanged data refers to this removal effect.",
+        "basis": "CEffectDestroyPersistent LucioPushOffHeavyCastersDestroySearchPersistent: removed WhichLocation Value=CasterUnit; Effect=LucioPushOffScanPersistent, Count=1, Radius=1.25 and RequireCaster=Caster are unchanged. LucioPushOffScanPersistent is created at WhichLocation=CasterUnit and runs 6 periods of 0.0625s. The references lookup for the destroy effect returned none, so it may be unused or triggered from a changed file not shown. The default location of CEffectDestroyPersistent is unavailable.",
+        "entries": [
+          "E974121"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "LucioPushOffScanPersistent",
+            "mode": "references"
+          },
+          {
+            "id": "LucioPushOffHeavyCastersRemoveMarker",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4109,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1028,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 571
+    }
+  },
+  "usd": 0.018676,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSyQNmvLerRoJpEXTNA",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

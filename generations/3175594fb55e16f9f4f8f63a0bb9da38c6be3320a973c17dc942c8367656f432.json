@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "genKey": "3175594fb55e16f9f4f8f63a0bb9da38c6be3320a973c17dc942c8367656f432",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "3b42f9d3021dd68953e0117fb82936c5dea8711deef78375fd1a227823d787a4",
+  "output": {
+    "items": [
+      {
+        "subject": "Portal Mastery",
+        "kind": "unclear",
+        "text": "Portal Mastery's mana cost is now defined differently. The manual placement ability now has a base cost of 130 Mana (Portal's 65 plus 100% of it) where it was 65 before, and the talent now adds 65 Mana to Portal's cost and takes 65 Mana off Portal's cancel cost. The data does not show whether the old build already applied the +100% Portal cost through another mechanism, so the net effect on players is not settled.",
+        "basis": "MedivhPortalMastery Cost Energy 65 -> $MedivhPortalMasteryTotalManaCost = $MedivhPortalManaCost + ($MedivhPortalManaCost * $MedivhPortalMasteryManaCostMultipler 1) = 65 + 65 = 130 (65 assumed from the old literal and Portal's listed 65 cost); the reset effect sets the same value. The talent gains FlatModification entries on MedivhPortal1 and MedivhPortalInstant Cost[0].Vital[Energy] of +$MedivhPortalMasteryManaCostIncrease (65) and on MedivhPortalCancel of -65. The old +100% mechanism is not visible, and MedivhPortalMasteryItem and the MedivhPortalCancel cost are still unchecked.",
+        "entries": [
+          "E98148",
+          "E919909",
+          "E687585",
+          "E853339",
+          "E770593",
+          "E956352"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MedivhPortalMasteryItem",
+            "mode": "entry"
+          },
+          {
+            "id": "MedivhPortalMasteryItem",
+            "mode": "references"
+          },
+          {
+            "id": "MedivhPortalCancel",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 8411,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1255,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 665
+    }
+  },
+  "usd": 0.02955,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSyTSa1XkqrwKFSVQaR",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

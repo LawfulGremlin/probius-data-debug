@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "genKey": "479b494815bf179730a7c4d4ca729597a0291970e9089d70b3dcc18ae439b71c",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "1f1bc1b817edb5d7dc1a2dc8c0efc4c9c4d330f530c4d425121103d31b06505c",
+  "output": {
+    "items": [
+      {
+        "subject": "Ice Wall",
+        "kind": "unclear",
+        "text": "Changed how Ice Wall's time-stop effect on targets is handled. The delayed application no longer uses the global time scale. The second application, which previously set an unlimited duration (-1), no longer sets any duration. The time-stop debuff itself has a duration tied to Ice Wall's trap duration (2.5 seconds per the tooltip). Whether trapped Heroes are held for a different time or the effect only behaves differently internally cannot be determined from the data available.",
+        "basis": "E8602: MeiOWIceWallTimeStopPrepPersistentHandler lost TimeScaleSource=Global (ExpireDelay 1.0625 and PeriodicValidator unchanged). E922226: MeiOWIceWallTimeStopDebuffApplyUntimedBehavior lost Duration=-1 while UseDuration=1 stays. The applied buff MeiOWIceWallTimeStopDebuff (parent StormTimeStopParent) has Duration=$MeiOWIceWallDuration and a FinalEffect. Both entries sit in MeiOWIceWallImpactSet. The engine default of the apply Duration and the effect of TimeScaleSource are not shown.",
+        "entries": [
+          "E8602",
+          "E922226"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormTimeStopParent",
+            "mode": "entry"
+          },
+          {
+            "id": "MeiOWIceWallTimeStopDebuff",
+            "mode": "references"
+          },
+          {
+            "id": "MeiOWIceWallTimeStopDebuffFinalSet",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4551,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1381,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 826
+    }
+  },
+  "usd": 0.02309,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSyX5M4mbvVhLEPvMAK",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

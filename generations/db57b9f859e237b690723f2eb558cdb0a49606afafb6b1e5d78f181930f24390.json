@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "db57b9f859e237b690723f2eb558cdb0a49606afafb6b1e5d78f181930f24390",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "105fc99dee4f0416a5349830f63f848375b6a3295f7629dabaee8bebc13bff80",
+  "output": {
+    "items": [
+      {
+        "subject": "Eyes in the Dark",
+        "kind": "unclear",
+        "text": "When the Stealth from Disengage ends, Greymane's short-lived \"decloak safety\" effect (a 0.625-second Unrevealable cloak) is now also removed. Previously only the hold-fire effect was removed. The data shows that this safety effect is applied to Greymane and checked by a validator, but not when it is applied. The effect on play is therefore not yet settled.",
+        "basis": "E471909: FinalEffect changed from RemoveHoldFireBehavior to GreymaneDisengageEyeInTheDarkRemoveSet (E843798). That set removes GreymaneDisengageEyesInTheDarkDecloakSafety via E342806 and then runs RemoveHoldFireBehavior. The looked-up DecloakSafety behavior has parent StormUnrevealableCloak and Duration 0.625. It is applied to the Caster by GreymaneDisengageEyesInTheDarkApplyDecloakSafetyBehavior and tested by validator GreymaneSourceHasNoDisengageEyesInTheDarkDecloakSafetyBehavior. Which entries trigger that apply effect and use that validator is not shown.",
+        "entries": [
+          "E471909",
+          "E843798",
+          "E342806"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GreymaneDisengageEyesInTheDarkApplyDecloakSafetyBehavior",
+            "mode": "references"
+          },
+          {
+            "id": "GreymaneSourceHasNoDisengageEyesInTheDarkDecloakSafetyBehavior",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5207,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1248,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 690
+    }
+  },
+  "usd": 0.023072,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSxq6nN88wpLBLsJSdW",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
