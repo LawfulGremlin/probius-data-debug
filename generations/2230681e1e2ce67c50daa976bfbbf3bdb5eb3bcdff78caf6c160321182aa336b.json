@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "genKey": "2230681e1e2ce67c50daa976bfbbf3bdb5eb3bcdff78caf6c160321182aa336b",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "67600235b2b36f4fa9693214f528a92ae7564c3d2bf59989b533c9282a6eadc3",
+  "output": {
+    "items": [
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The Dark Heart's detonation no longer creates the Unstable Core pool of void flames directly, and nothing else in the data refers to the removed creation effect. The pool's damage effect, scaled by 4% per level, was renamed and still exists, so the talent was probably reworked rather than removed. The detonation now also applies a delayed-death effect to the Dark Heart and cannot trigger again on a Dark Heart that already has it. The data shown does not say where the pool is now created or whether its damage, duration or timing changed.",
+        "basis": "E472431: XalatathUnstableCoreCreateUnit is removed from XalatathDarkHeartRitualDetonateSet, TargetLocationType UnitOrPoint is removed, validators TargetNotDead and XalatathDarkHeartRitualTargetDoesNotHaveSuicideDelay are added, and effects XalatathVoidAdeptTalentModifyToken and XalatathDarkHeartApplySuicideDelay are added. A references lookup for XalatathUnstableCoreCreateUnit returned none. E261240: the DarkHeartRitual LevelScaling entry XalatathUnstableCoreFireDamage becomes XalatathUnstableCoreDamage, still at 0.04 per level. The effect XalatathUnstableCoreDamage is a hidden StormSpell damage effect with Amount $XalatathUnstableCoreDamage. Where the pool is now spawned is not visible.",
+        "entries": [
+          "E472431",
+          "E261240"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartApplySuicideDelay",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathUnstableCoreDamage",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 9272,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1402,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 784
+    }
+  },
+  "usd": 0.032742,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT313C2xDnk8LKvY42h",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

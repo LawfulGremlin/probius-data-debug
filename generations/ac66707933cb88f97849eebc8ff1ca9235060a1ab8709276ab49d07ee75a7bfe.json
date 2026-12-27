@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "ac66707933cb88f97849eebc8ff1ca9235060a1ab8709276ab49d07ee75a7bfe",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "a32ed6d590235da3186390bbd32b478f3a4a392cd46653aa4ce087b62d01ede6",
+  "output": {
+    "items": [
+      {
+        "subject": "Massive Shove",
+        "kind": "unclear",
+        "text": "When a Massive Shove ends through the normal shoved-behavior cleanup, the shoved target's collision-check effect is now also stopped. That effect checks the target every 0.0625 seconds for up to 12.5 seconds. Before, it could keep running after the shove ended, unless a terrain collision had already stopped it. What each check does is not yet shown, so the player-facing result is unknown. It is probably cleanup that stops a leftover check, but this is not confirmed.",
+        "basis": "StukovMassiveShoveShovedBehaviorFinalSet gains EffectArray StukovMassiveShoveDestroyPlacementCheckPersistent (CEffectDestroyPersistent, TargetUnit, Count=1). It destroys StukovMassiveShovePlacementCheckPersistent, a CEffectCreatePersistent with PeriodCount=200 and PeriodicPeriodArray=0.0625 (200 x 0.0625 = 12.5 s). Each period fires StukovMassiveShoveKnockbackHitChangedSetValidated. The persistent is created by StukovMassiveShoveImpactApplyCollisionCheckSet. The destroy effect was already used by StukovMassiveShoveKnockbackHitChangedSet. The content of the periodic effect and whether it can still act after the shove has ended are not shown.",
+        "entries": [
+          "E418878"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StukovMassiveShoveKnockbackHitChangedSetValidated",
+            "mode": "entry"
+          },
+          {
+            "id": "StukovMassiveShoveKnockbackHitChangedSet",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4590,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 919,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 329
+    }
+  },
+  "usd": 0.018548,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT1LdbsJ2YNJJC1S6Cf",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

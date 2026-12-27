@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a382a00b812484a08d7e5cdf2267047b9e7c73c118f62b00b469e90c002b718b",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "fec63e9e2a6df2b60815a34a30b185a2bba6887829b9b484587641f1462e9b39",
+  "output": {
+    "items": [
+      {
+        "subject": "Heavy Casters",
+        "kind": "internal",
+        "text": "No visible gameplay change. An effect that searches for and removes Push Off's scan marker no longer names Lúcio as its location. No other entry in the data uses this effect: the marker is removed by a separate effect, run when the scan ends or when Push Off hits a Hero. This looks like a leftover or unused effect, though a script could still call it.",
+        "basis": "CEffectDestroyPersistent LucioPushOffHeavyCastersDestroySearchPersistent: removed WhichLocation Value=CasterUnit; Effect=LucioPushOffScanPersistent, Count=1, Radius=1.25 and RequireCaster=Caster are unchanged. The references lookup for this effect found nothing. LucioPushOffScanPersistent (6 periods of 0.0625s, WhichLocation=CasterUnit) has FinalEffect=LucioPushOffHeavyCastersRemoveMarker, and LucioPushOffHeavyCastersImpactSet also applies that effect. The default WhichLocation of CEffectDestroyPersistent is unavailable, so a Galaxy-triggered use cannot be excluded.",
+        "entries": [
+          "E974121"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "LucioPushOffHeavyCastersRemoveMarker",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4877,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1275,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 797
+    }
+  },
+  "usd": 0.022682,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSyzJxAtsZ9dGRreErs",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

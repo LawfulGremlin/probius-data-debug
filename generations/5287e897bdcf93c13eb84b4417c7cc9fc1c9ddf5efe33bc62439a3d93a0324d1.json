@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "genKey": "5287e897bdcf93c13eb84b4417c7cc9fc1c9ddf5efe33bc62439a3d93a0324d1",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "37e8d1c02014e4d18f186a31774e1e623fdeab7a98e91cf3055f6e3d20e19a0d",
+  "output": {
+    "items": [
+      {
+        "subject": "Harbinger's Consumption",
+        "kind": "unclear",
+        "text": "The Harbinger's Consumption version of Void Eruption has been rebuilt with new data. When launched, it creates a missile that spawns 3 orbs. These orbs circle the missile, and their explosions are what search for targets. The orbs are tracked as a group of at most 3, and the oldest is replaced if a new one is added. This matches the tooltip's 3 orbiting Void Orbs. The talent's own modifications are unchanged and do not point to the new entries, so the data does not show how this differs from the previous behaviour or what triggers the new launch.",
+        "basis": "New tracker XalatathHarbingersConsumptionOrbitalTracker (MaxTrackedUnits 3, UnitAddedAtMaxRule ReplaceOldest). New missile unit XalatathVoidEruptionV2HarbingersConsumptionMissile (DeathTime 0.0625) carries the tracker. Its spawn set creates three orbit units (ChargeA/B/C CreateUnit, angles $XalatathVoidEruptionV2OrbitRotationalOffsetA/B/C, projection distance $XalatathVoidEruptionV2HarbingersConsumptionOrbitDistance). The orbit units get Follow, Rotate (Yaw 360 per $XalatathVoidEruptionV2OrbitRevPeriod, 60 cycles) and Distance 4.5 kinetics. The enum effects over the tracker run the impact search (XalatathVoidEruptionV2MissileImpactSearch) from the orbits and kill them. The unchanged talent CTalent#XalatathOrbitalEruption only modifies XalatathVoidEruptionV2LaunchMissile ProjectionDistanceScale and the Guide/ActiveGuide actor heights by -3.5, and does not reference the new entries. No removed entries were shown for comparison. Constants are not shown.",
+        "entries": [
+          "E187257",
+          "E378662",
+          "E235256",
+          "E464575",
+          "E775476",
+          "E413970",
+          "E976038",
+          "E575932",
+          "E252496",
+          "E798503",
+          "E843066",
+          "E797686",
+          "E161246",
+          "E146512",
+          "E236214",
+          "E60032",
+          "E523970",
+          "E503458",
+          "E507522",
+          "E851458",
+          "E587206",
+          "E995410",
+          "E870245",
+          "E72709",
+          "E540946",
+          "E497834",
+          "E292560"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2HarbingersConsumptionOffsetLaunchCreatePersistent",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidEruptionV2HarbingersConsumptionCreateUnitSpawnSet",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidEruptionV2HarbingersConsumptionImpactSearchFromOrbits",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 14500,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1547,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 596
+    }
+  },
+  "usd": 0.044648,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT4Hywd3UaacbMTV4rG",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

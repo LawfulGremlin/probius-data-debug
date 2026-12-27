@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "genKey": "1b39461ee044da3fc7d3ac8513e32a407fa34d7e310323fb69ac5bd4c5656b05",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "d428b6d8ac0dd15d197f350092718c38a512953e64fc6ac5063e2a3bc556d000",
+  "output": {
+    "items": [
+      {
+        "subject": "Tyrande",
+        "kind": "unclear",
+        "text": "The talent entries for Sentinel Shot's Harsh Moonlight and Light of Elune's Moonlit Arrows were removed from the shared talent data file. Both talents are still referenced in the new build by Tyrande's hero data, by the ability button tooltips and by the talent-check validators. This suggests the talents still exist and only these entries were removed or moved, but no replacement entry is shown, so it is not settled.",
+        "basis": "Removed CTalent TyrandeHarshMoonlight (Face, Abil TyrandeSentinelShot) and TyrandeMoonlitArrows (Face, Abil TyrandeLightofElune) in base.stormdata talentdata.xml. In the new build, CButton TyrandeSentinel and CButton TyrandeLightOfElune still have TooltipAppenders for them. CValidatorPlayerTalent TyrandeHasHarshMoonlightTalent and TyrandeHasMoonlitArrowsTalent still use them as Value. CHero Tyrande also refers to both, but its lines are truncated. No replacement CTalent entry has been seen.",
+        "entries": [
+          "E32727",
+          "E567542"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "TyrandeHarshMoonlight",
+            "mode": "entry"
+          },
+          {
+            "id": "TyrandeMoonlitArrows",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4450,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1009,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 517
+    }
+  },
+  "usd": 0.019168,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSzq7aaGrg71enVTmLt",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

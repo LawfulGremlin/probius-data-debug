@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b3db009c8b2f916192252fbd7dab6e8055ba94654a4491e127234eb2c43ca7c4",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "d32b0c593afcf8e6e39bc0ded8e14541e99c928c7a7aa06fa2785eeff00805dc",
+  "output": {
+    "items": [
+      {
+        "subject": "Xal'atath",
+        "kind": "gameplay",
+        "text": "Base Health Regeneration changed from 2.6484 to about 2.77 per second. Health Regeneration no longer receives the 4% per level scaling.",
+        "basis": "CUnit HeroXalatath LifeRegenRate 2.6484 -> $XalatathLifeRegen. $XalatathLifeRegen = /($XalatathLife 480), and $XalatathLife = 1330 (LifeStart and LifeMax), so 1330/480 = 2.7708. CHero Xalatath LevelScalingArray: the Unit HeroXalatath LifeRegenRate 0.04 modification was removed. The same entries also swap Void Eruption to the V2 ability and change other level-scaling lists, which are not covered by this item.",
+        "entries": [
+          "E92448",
+          "E193766",
+          "E261240"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 10837,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1442,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1120
+    }
+  },
+  "usd": 0.036272,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT2TqDhs4pvj2Q8xcXc",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

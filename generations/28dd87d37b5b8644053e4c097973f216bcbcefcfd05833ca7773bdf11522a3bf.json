@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "genKey": "28dd87d37b5b8644053e4c097973f216bcbcefcfd05833ca7773bdf11522a3bf",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "2734358eb2004233ee390633b0ab788b68dec4e03e8a8d8caa3412ed34c26e08",
+  "output": {
+    "items": [
+      {
+        "subject": "Ice Wall",
+        "kind": "unclear",
+        "text": "Changed how the time-stop on targets hit by Ice Wall is handled. The delayed time-stop application no longer sets its time scale source to Global, and the untimed time-stop application no longer sets an unlimited duration (-1). The time-stop effect puts the target in stasis: invulnerable, untargetable, orders paused, time scale 0.01. Its own duration is Ice Wall's trap duration (2.5 seconds per the tooltip). The data shown does not make clear whether trapped Heroes are now held for a different time or whether the change only affects timing internally, so the player-facing result is not established.",
+        "basis": "E8602: MeiOWIceWallTimeStopPrepPersistentHandler lost TimeScaleSource=Global; ExpireDelay 1.0625 and PeriodicValidator MeiOWCasterHasIceWallController are unchanged. E922226: MeiOWIceWallTimeStopDebuffApplyUntimedBehavior lost Duration=-1 while UseDuration=1 stays. The applied buff MeiOWIceWallTimeStopDebuff has parent StormTimeStopParent, which sets TimeScaleSource=Global, TimeScale 0.01 and the Stasis, Invulnerable, Untargetable and OrdersPaused flags, and has Duration=$MeiOWIceWallDuration. The effects' default values for Duration and TimeScaleSource are not available. The Untimed apply is not referenced by the shown entries, so it is unknown where it is used. The tooltip states a 2.5 second trap, which the data does not contradict.",
+        "entries": [
+          "E8602",
+          "E922226"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MeiOWIceWallTimeStopDebuffApplyUntimedBehavior",
+            "mode": "references"
+          },
+          {
+            "id": "MeiOWIceWallTimeStopPrepPersistentHandler",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5309,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1628,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 949
+    }
+  },
+  "usd": 0.027076,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSzNE4nVwm7kMDq2UtQ",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

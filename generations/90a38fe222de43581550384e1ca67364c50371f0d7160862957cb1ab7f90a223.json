@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "genKey": "90a38fe222de43581550384e1ca67364c50371f0d7160862957cb1ab7f90a223",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "edccbeb21c0f9c9f6a5336ede0ae0fe60671b16f359d330d674795c2d40c47ee",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The Dark Heart now detonates as soon as a Marked enemy is within range of it, and a Dark Heart can no longer detonate twice. Each detonation still counts toward the Void Adept quest.",
+        "basis": "The new XalatathDarkHeartRitualControllerPersistent is added to the SpawnSet. It has ExpireDelay $XalatathDarkHeartRitualLifetime, PeriodicValidator XalatathDarkHeartRitualNoMarkedTargetsInRange (no unit with XalatathShadowMarkTargetHasOwnDebuff within radius 1, Count 0, Compare Eq), and CancelEffect XalatathDarkHeartRitualDetonateSet. The only reference to the DetonateSet is this controller. The DetonateSet gains validators TargetNotDead and XalatathDarkHeartRitualTargetDoesNotHaveSuicideDelay (behavior count on XalatathDarkHeartDetonateMissileSuicideDelay). It also gains the effects XalatathVoidAdeptTalentModifyToken and XalatathDarkHeartApplySuicideDelay, which applies that behavior. Reading the periodic validator failing as cancelling the persistent and firing CancelEffect is from engine semantics.",
+        "entries": [
+          "E467362",
+          "E858856",
+          "E558568",
+          "E803585",
+          "E916267",
+          "E472431"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "Enemies revealed by the Dark Heart's detonation now stay revealed for 0.75 seconds (was 0.5).",
+        "basis": "XalatathDarkHeartRitualDetonateSearchArea RevealerParams Duration 0.5 -> 0.75.",
+        "entries": [
+          "E172017"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "internal",
+        "text": "The detonation's area now includes the Marked target. The bonus damage on the Marked target is now applied as a damage modifier on the detonation damage instead of a separate effect, so the separate bonus damage is no longer level-scaled. The tooltip values (260 damage, 65 more to the Marked target) are unchanged.",
+        "basis": "ExcludeArray Value=Target is removed from XalatathDarkHeartRitualDetonateSearchArea. XalatathDarkHeartRitualDetonationDamage keeps FlatModifierArray[Marker] (Validator XalatathShadowMarkTargetHasOwnDebuff, Modifier $XalatathDarkHeartRitualDetonationBonusDamage), which is still level-scaled. The LevelScaling entry for XalatathDarkHeartDetonateBonusDamage is removed from CHero Xalatath. This reads as the same total damage on the Marked target, but I have not seen the old bonus effect or the value of the constant.",
+        "entries": [
+          "E172017",
+          "E261240"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The Dark Heart's detonation no longer creates the Unstable Core pool of void flames directly. Its damage effect scaled per level was renamed from XalatathUnstableCoreFireDamage to XalatathUnstableCoreDamage. The data shown does not say where the pool is now created or whether its behavior changed.",
+        "basis": "XalatathUnstableCoreCreateUnit is removed from XalatathDarkHeartRitualDetonateSet. In the CHero Xalatath LevelScaling for XalatathDarkHeartRitual, the Entry XalatathUnstableCoreFireDamage becomes XalatathUnstableCoreDamage.",
+        "entries": [
+          "E472431",
+          "E261240"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathUnstableCoreDamage",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "internal",
+        "text": "Added a validator that checks whether the Dark Heart has damaged units tracked. No change to behavior is visible.",
+        "basis": "The new CValidatorCompareTrackedUnitsCount XalatathDarkHeartRitualHasDamagedUnitsTracked has parent StormSummonedUnitHasDamagedUnitsTracked and tracks XalatathDarkHeartRitualApplyDamageLinkBuff. None of the changed entries use it.",
+        "entries": [
+          "E827253"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 11760,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3681,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 2058
+    }
+  },
+  "usd": 0.060508,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT1926jhXdnZ7b7vM9t",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

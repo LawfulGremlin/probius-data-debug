@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c42eea7463a11dacf2ef6781bca054b15fd2c33cf1afd58cdff99c0384053a5e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "8d762a985e1a13111445a74631108444028033b8d65c16afde01b08afa9f9c24",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Step",
+        "kind": "gameplay",
+        "text": "Void Eruption remains unusable while Xal'atath is teleporting with Void Step. The restriction now applies to the version of Void Eruption that Xal'atath actually has.",
+        "basis": "E453478: AbilLinkDisableArray in XalatathVoidStepCasterBehavior changed from XalatathVoidEruption to XalatathVoidEruptionV2. CHero#Xalatath (HeroAbilArray), CUnit#HeroXalatath (AbilArray, CardLayouts) and CTalent#XalatathHeroicAbilityVoidEruption all use XalatathVoidEruptionV2 as the live Void Eruption ability. The data does not show how the old build had the hero wired, so whether this is a net behaviour change is uncertain.",
+        "entries": [
+          "E453478"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "unclear",
+        "text": "The Void Step caster behavior now inherits from a StormArmor parent behavior. It did not inherit from one before. The given lines do not show what this adds, for example whether it changes how Armor or Spell Armor applies while teleporting.",
+        "basis": "E453478: CBehaviorBuff XalatathVoidStepCasterBehavior gained parent=\"StormArmor\". The contents of StormArmor are not shown.",
+        "entries": [
+          "E453478"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormArmor",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 9925,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1538,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1004
+    }
+  },
+  "usd": 0.035408,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT2bw8b2S2Rasw9NtuN",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

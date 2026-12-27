@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "genKey": "973eb2bd596678d259adef8b5f932817d23c7dfa208f6da87f81b739df93ec4b",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "2f3dedf6e5b311b73509aded1b9a28a0f9515089a70a0dea07d79327a2a22710",
+  "output": {
+    "items": [
+      {
+        "subject": "Relentless Whispers",
+        "kind": "gameplay",
+        "text": "Now increases the Basic Attack damage bonus Void Step grants per teleport by an additional 75 percentage points, which takes it from 15% to 90% per stack, up to 3 stacks.",
+        "basis": "E67229 adds AbilityModificationArray FlatModification of +0.75 to Behavior XalatathVoidStepChargeWeaponBehaviorBuff Modification.DamageDealtFraction[Basic]. That buff has DamageDealtFraction[Basic] = $XalatathVoidStepWeaponBonus, MaxStackCount 3 and Duration 1.25. A flat modification adds to the field, so the new value is base + 0.75. The Void Step tooltip gives the base as 15%, so 0.15 + 0.75 = 0.90. The constant's own value was not checked.",
+        "entries": [
+          "E67229"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says the bonus is increased by 75%, which reads as relative (15% x 1.75 = 26.25%). The data adds 0.75 flat to the damage fraction, which is +75 percentage points (15% to 90%)."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4911,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1079,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 662
+    }
+  },
+  "usd": 0.02079,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT1qh64B3zGuUe7mJ4i",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

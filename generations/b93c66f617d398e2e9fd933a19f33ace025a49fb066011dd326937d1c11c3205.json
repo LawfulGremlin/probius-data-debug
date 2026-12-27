@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "genKey": "b93c66f617d398e2e9fd933a19f33ace025a49fb066011dd326937d1c11c3205",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "9432e387c8abef7190e125662a50512ba70ec68c5082882d86c702b209d6cd73",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "gameplay",
+        "text": "The Dark Heart no longer makes enemies within its link radius Detected for 1.1 seconds when it is summoned and again 1 second into its lifetime.",
+        "basis": "Removed XalatathDarkHeartRitualSelfRevealDelayPersistent, which ran SelfRevealSearchArea (enemies only, radius $XalatathDarkHeartRitualLinkRadius) and then ApplyImpactSelfReveal, i.e. buff ImpactSelfReveal (Duration 1.1, ModifyFlags Detected). It was triggered by the TimedLife buff's InitialEffect (via TimedLifeInitialSet) and its PeriodicEffect (Period 1, PeriodCount 1); both references are removed. Whether the new reveal dummy replaces this is covered in the separate item.",
+        "entries": [
+          "E8371",
+          "E173043",
+          "E995298",
+          "E555333",
+          "E750739",
+          "E946942"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "The Dark Heart's periodic target search now also creates a new reveal effect that only runs once the Dark Heart has damaged units tracked. The Dark Heart now uses the shared summoned-unit trackers for targets and damaged units instead of the Shadow Mark unit trackers. The shared damaged-unit tracker holds up to 15 units and replaces the oldest when full. What the new reveal effect does, and whether the Dark Heart still pursues Shadow Marked targets the same way, is not visible in the data.",
+        "basis": "DamageLinkBuff Initial and Periodic effects changed from DamageLinkPeriodicSearch to the new TargetSearchSet, which fires DamageLinkPeriodicSearch and CreatePersistentRevealDummy. CreatePersistentRevealDummy inherits StormSummonedUnitSpellDamageDealtPersistent (InitialEffect StormSummonedUnitSpellDamageDealtDummy, contents not seen), has validator HasDamagedUnitsTracked, and its location is TargetUnit of ApplyDamageLinkBuff. The unit swaps XalatathShadowMarkUnitTracker and XalatathShadowMarkDummyUnitTracker for StormSummonedUnitTargetTracker and StormSummonedUnitDamagedUnitTracker (Permanent, EnabledWhileDead, MaxTrackedUnits 15, ReplaceOldest).",
+        "entries": [
+          "E352697",
+          "E371301",
+          "E236152",
+          "E238337"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitSpellDamageDealtDummy",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartRitualHasDamagedUnitsTracked",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartRitualApplyDamageLinkBuff",
+            "mode": "entry"
+          },
+          {
+            "id": "StormSummonedUnitTargetTracker",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "When the Dark Heart expires or detonates, the pool of void flames is now created through a persistent effect instead of a unit. What this changes in practice is not visible in the data.",
+        "basis": "DamageLinkBuff FinalEffect changed from XalatathUnstableCoreCreateUnit to XalatathUnstableCoreCreatePersistent. The contents of the new effect are not shown.",
+        "entries": [
+          "E238337"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreatePersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7971,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2514,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1198
+    }
+  },
+  "usd": 0.04126,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT1KEGNDjZqnG6JiZwD",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

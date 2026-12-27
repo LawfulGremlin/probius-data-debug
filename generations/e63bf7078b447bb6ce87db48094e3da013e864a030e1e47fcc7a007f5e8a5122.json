@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e63bf7078b447bb6ce87db48094e3da013e864a030e1e47fcc7a007f5e8a5122",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "f076618d8f123b2a228205f0973a5202be85b84c7bfb28c68d66485103a1287a",
+  "output": {
+    "items": [
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "The Dark Heart's periodic target search now also runs an additional effect while it has damaged units tracked. The effect it triggers is empty, so on its own it does nothing. The Dark Heart now uses the shared summoned-unit trackers for its targets and damaged units instead of the Shadow Mark unit trackers. Whether the Dark Heart still pursues Shadow Marked targets exactly as before cannot be confirmed from the data given.",
+        "basis": "DamageLinkBuff Initial and Periodic effects changed from DamageLinkPeriodicSearch to the new TargetSearchSet, which fires DamageLinkPeriodicSearch and CreatePersistentRevealDummy. CreatePersistentRevealDummy inherits StormSummonedUnitSpellDamageDealtPersistent (parent not seen) and is gated by HasDamagedUnitsTracked, which counts tracked units of ApplyDamageLinkBuff. Its InitialEffect StormSummonedUnitSpellDamageDealtDummy is an empty CEffectModifyUnit, so it has no effect on its own. The unit swaps XalatathShadowMarkUnitTracker and XalatathShadowMarkDummyUnitTracker for StormSummonedUnitTargetTracker (Permanent, EnabledWhileDead) and StormSummonedUnitDamagedUnitTracker. The parent persistent and any remaining users of the old trackers are still not visible.",
+        "entries": [
+          "E352697",
+          "E371301",
+          "E236152",
+          "E238337"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormSummonedUnitSpellDamageDealtPersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathShadowMarkUnitTracker",
+            "mode": "references"
+          },
+          {
+            "id": "StormSummonedUnitHasDamagedUnitsTracked",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "When the Dark Heart expires or detonates, the pool of void flames is now created through a persistent effect instead of a created unit. What this changes about the pool is not visible in the data given.",
+        "basis": "DamageLinkBuff FinalEffect changed from XalatathUnstableCoreCreateUnit to XalatathUnstableCoreCreatePersistent. Neither effect is shown, so the resulting pool's behaviour is unknown.",
+        "entries": [
+          "E238337"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreCreatePersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathUnstableCoreCreateUnit",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6971,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1869,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 932
+    }
+  },
+  "usd": 0.03281,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT2bfWg2YDoBeYMrgCi",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "genKey": "27ea49c90676911bd9f5dae17f015f86305095446ddbb18c2f099b58deed392b",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "617cfa0af9e6d1a79e4b506b41c40c4c87de3a94eaf1edc67eb33fad1963ffe7",
+  "output": {
+    "items": [
+      {
+        "subject": "Tyrande",
+        "kind": "internal",
+        "text": "No gameplay change. The Harsh Moonlight (Sentinel Shot) and Moonlit Arrows (Light of Elune) talent definitions were moved from the shared talent data file into Tyrande's own hero data file, with identical contents.",
+        "basis": "Removed CTalent TyrandeHarshMoonlight (Face TyrandeHarshMoonlight, Abil TyrandeSentinelShot) and TyrandeMoonlitArrows (Face TyrandeMoonlitArrows, Abil TyrandeLightofElune) from base.stormdata talentdata.xml. The same CTalent entries now exist in heroes/tyrandedata/tyrandedata.xml with identical Face and Abil values, so the talents still exist unchanged.",
+        "entries": [
+          "E32727",
+          "E567542"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 1329,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 322,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.006056,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT1SV5YtMi1x9jXDvgS",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

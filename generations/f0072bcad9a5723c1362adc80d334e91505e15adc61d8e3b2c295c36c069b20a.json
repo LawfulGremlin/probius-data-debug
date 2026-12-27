@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f0072bcad9a5723c1362adc80d334e91505e15adc61d8e3b2c295c36c069b20a",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "f7f28a618803b268020924b0ea1e9f67481b291bdb01617079683d94b82a943e",
+  "output": {
+    "items": [
+      {
+        "subject": "Portal Mastery",
+        "kind": "unclear",
+        "text": "Portal Mastery's +100% Portal Mana cost is now built from explicit values. The talent's manual placement now costs 130 Mana (Portal's 65 plus 100% of it), where it was a flat 65. While the talent is taken, Portal and its instant version each gain 65 Mana of cost, and canceling an unlinked Portal now returns 130 Mana instead of 65. It is not yet known whether the old build already applied the +100% another way, so the net change in cost is not settled.",
+        "basis": "MedivhPortalMastery Cost Energy 65 -> $MedivhPortalMasteryTotalManaCost = $MedivhPortalManaCost + $MedivhPortalManaCost * $MedivhPortalMasteryManaCostMultipler (1) = 65 + 65 = 130 (65 from the old literal and Portal's listed cost). The reset effect sets the same value. The talent adds FlatModification entries of +$MedivhPortalMasteryManaCostIncrease (65) to MedivhPortal1 and MedivhPortalInstant Cost[0].Vital[Energy], and -65 to MedivhPortalCancel. MedivhPortalCancel's base cost is -$MedivhPortalManaCost (-65), so it becomes -130. MedivhPortalMasteryItem only holds the button, so it has no cost. The old +100% mechanism is not visible. MedivhPortalPortalMasteryCarry and the base MedivhPortal1 and MedivhPortalInstant costs are still unchecked.",
+        "entries": [
+          "E98148",
+          "E919909",
+          "E687585",
+          "E853339",
+          "E770593",
+          "E956352"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MedivhPortalPortalMasteryCarry",
+            "mode": "entry"
+          },
+          {
+            "id": "MedivhPortal1",
+            "mode": "entry"
+          },
+          {
+            "id": "MedivhPortalInstant",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6516,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1691,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1013
+    }
+  },
+  "usd": 0.03012,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSzCDou7qcCiTdsniAk",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

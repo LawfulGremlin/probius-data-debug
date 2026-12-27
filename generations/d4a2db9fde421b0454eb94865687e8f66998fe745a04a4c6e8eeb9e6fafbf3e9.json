@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d4a2db9fde421b0454eb94865687e8f66998fe745a04a4c6e8eeb9e6fafbf3e9",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "27107f7caf3882fb624b90eb1af6e17890f90caef6707d6f5582c87047efe4b7",
+  "output": {
+    "items": [
+      {
+        "subject": "Void Eruption",
+        "kind": "unclear",
+        "text": "Void Eruption's damage handling has been rebuilt in new data entries. Contact damage along the path and the explosion damage both grow with charge, each up to a set maximum bonus, and the contact damage is checked every 0.0625 seconds. Critical hits only apply once the orb has reached maximum charge. Hero hits by Harbinger's Consumption explosions still reduce the cooldown. The data does not show the old entries or the values of the constants, so it is unknown whether any damage number, radius or behavior differs from before. The new setup matches the current tooltip, which says contact and explosion damage increase with charge.",
+        "basis": "New token counters (max $XalatathVoidEruptionV2TokenMaxCount and $...ExplosionTokenMaxCount). CAccumulatorToken FlightDamageAccumulator (MaxAccumulation $...FlightChargeMaximumDamageBonus, Scale $...FlightDamageTokenScale) feeds XalatathVoidEruptionV2FlightDamage. CAccumulatorToken ExplosionDamageAccumulator (MaxAccumulation $...ChargeMaximumDamageBonus, Scale $...ExplosionDamageTokenScale) feeds XalatathVoidEruptionV2ExplosionDamage. The flight search is run by FlightDamageController (Period 0.0625), with a marker for $...FlightDamageCooldown. Crit validators require token count >= max. The explosion set includes XalatathOrbitalEruptionHeroHitCooldownReduction. The constant values and the old (non-V2) entries are not shown, so no comparison is possible.",
+        "entries": [
+          "E300805",
+          "E881516",
+          "E529817",
+          "E20304",
+          "E313828",
+          "E773422",
+          "E635194",
+          "E129645",
+          "E506395",
+          "E40278",
+          "E721475",
+          "E24806",
+          "E261947",
+          "E995664",
+          "E540697",
+          "E418133",
+          "E921735",
+          "E91138",
+          "E192416"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2MissileImpactSet",
+            "mode": "references"
+          },
+          {
+            "id": "XalatathVoidEruptionV2ApplyFlightController",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 10220,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1619,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 868
+    }
+  },
+  "usd": 0.036808,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT3nGm9iXec34stj5QU",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

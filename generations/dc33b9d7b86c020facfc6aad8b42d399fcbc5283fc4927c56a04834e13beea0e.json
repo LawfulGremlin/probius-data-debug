@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "genKey": "dc33b9d7b86c020facfc6aad8b42d399fcbc5283fc4927c56a04834e13beea0e",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "f77a063861dc786d52e95c8f6c63fc9397d5a12ed3f6272f53cffe7871436e15",
+  "output": {
+    "items": [
+      {
+        "subject": "Unstable Core",
+        "kind": "unclear",
+        "text": "The pool of void flames left when the Dark Heart expires or detonates is now created by a persistent effect that runs 6 times at 1-second intervals, instead of by the previous effect. This matches the 6-second duration and 1-second damage interval in the tooltip. The old effect no longer exists in the data, so any change in behavior cannot be determined.",
+        "basis": "E238337: DamageLinkBuff FinalEffect XalatathUnstableCoreCreateUnit -> XalatathUnstableCoreCreatePersistent. The new CEffectCreatePersistent has PeriodCount 6, PeriodicPeriodArray 1, PeriodicEffectArray XalatathUnstableCoreSearchArea, and validator XalatathHasXalatathUnstableCoreTalent. The old XalatathUnstableCoreCreateUnit is not found in the new data.",
+        "entries": [
+          "E238337"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathUnstableCoreSearchArea",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Dark Heart Ritual",
+        "kind": "unclear",
+        "text": "The effect that the Dark Heart's damage-link buff runs on application and every second has been replaced by a different target-search effect. What this changes in practice is not visible in the data.",
+        "basis": "E238337: DamageLinkBuff InitialEffect and PeriodicEffect XalatathDarkHeartRitualDamageLinkPeriodicSearch -> XalatathDarkHeartRitualTargetSearchSet (Period 1). The contents of the new effect are not shown.",
+        "entries": [
+          "E238337"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathDarkHeartRitualTargetSearchSet",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathDarkHeartRitualDamageLinkPeriodicSearch",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5003,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1486,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 805
+    }
+  },
+  "usd": 0.025044,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT3WvHUh33b34Ciajo8",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

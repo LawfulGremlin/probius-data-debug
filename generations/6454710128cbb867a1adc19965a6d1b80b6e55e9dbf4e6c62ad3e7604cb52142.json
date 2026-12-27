@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "6454710128cbb867a1adc19965a6d1b80b6e55e9dbf4e6c62ad3e7604cb52142",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "63db0e29b692151373d3ef2a7074afef848f59e9bea9da8629ae196d429f0f08",
+  "output": {
+    "items": [
+      {
+        "subject": "Massive Shove",
+        "kind": "unclear",
+        "text": "When a Massive Shove ends through the normal shoved-behavior cleanup, the shoved target now also has its placement-check persistent effect destroyed. The same destroy effect was already used when the shove ends on a terrain collision. This looks like cleanup of a leftover helper effect, but what that effect does during the shove is not yet shown, so the player-facing result is unknown.",
+        "basis": "StukovMassiveShoveShovedBehaviorFinalSet gains EffectArray StukovMassiveShoveDestroyPlacementCheckPersistent. That is a CEffectDestroyPersistent with WhichLocation=TargetUnit, Effect=StukovMassiveShovePlacementCheckPersistent, Count=1. StukovMassiveShoveKnockbackHitChangedSet already references it, unchanged. The definition of StukovMassiveShovePlacementCheckPersistent is still needed.",
+        "entries": [
+          "E418878"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StukovMassiveShovePlacementCheckPersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "StukovMassiveShovePlacementCheckPersistent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4661,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 842,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 406
+    }
+  },
+  "usd": 0.01792,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSzqKVChAdnrYVSSr8E",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

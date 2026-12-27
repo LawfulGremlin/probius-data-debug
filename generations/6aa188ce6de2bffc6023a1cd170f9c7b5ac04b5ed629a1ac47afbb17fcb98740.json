@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "genKey": "6aa188ce6de2bffc6023a1cd170f9c7b5ac04b5ed629a1ac47afbb17fcb98740",
+  "purpose": "refine",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "82c75838a27c32e469e8e6ae617fcb87f422420758618037e66777f3f18b7fa1",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloak of Shadows",
+        "kind": "internal",
+        "text": "The 25 Spell Armor granted by Cloak of Shadows while Void Step is teleporting is now applied as a talent modification on Void Step's teleport effect. The value stays at 25, which matches the tooltip.",
+        "basis": "E703742 adds six FlatModification entries on Behavior XalatathVoidStepCasterBehavior, field ArmorModification.ArmorSet[Hero/Merc/Monster/Summon/Structure/Minion].ArmorMitigationTable[Ability], value $XalatathCloakOfShadowsSpellArmorBonus = 25. E453478 gives the behavior parent StormArmor, which supplies the armor structure. The old implementation is not shown, so equal behavior is inferred from the 25 matching the tooltip.",
+        "entries": [
+          "E703742",
+          "E453478"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Void Step",
+        "kind": "unclear",
+        "text": "While Xal'atath is teleporting with Void Step, the blocked Void Eruption now points to a new version of the ability (a V2 link). It is probably still unusable during the teleport, but the data does not show whether the old link still exists or what the V2 version does differently.",
+        "basis": "E453478: AbilLinkDisableArray changed from XalatathVoidEruption to XalatathVoidEruptionV2 in XalatathVoidStepCasterBehavior. Whether XalatathVoidEruptionV2 is the live Void Eruption ability is not shown.",
+        "entries": [
+          "E453478"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "XalatathVoidEruptionV2",
+            "mode": "entry"
+          },
+          {
+            "id": "XalatathVoidEruption",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7688,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1779,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1696,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1076
+    }
+  },
+  "usd": 0.032514,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRT1e7a81ZmXkUX1q6Db",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
