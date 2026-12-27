@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "genKey": "458f866ffb5994a382e1f685c303a7d147a1bddee7bc8ace5b50f96d9c3ab533",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "016466a5ef954bea86a554ab7a2fe68b77d783c4f0d277351aa9070254e53c23",
+  "output": {
+    "items": [
+      {
+        "subject": "Adhesive Petroleum",
+        "kind": "gameplay",
+        "text": "The 35% bonus Basic Attack damage against enemies affected by Adhesive Petroleum now also requires Blaze to have the talent. Before, only the enemy's debuff was checked.",
+        "basis": "FirebatWeaponDamage MultiplicativeModifierArray[1] (Modifier 0.35) validator changed from FirebatTargetHasOilSpillAdhesivePetroleumAttackDamageBehavior to the new FirebatWeaponAdhesivePetroleumCombine. That validator is an And of FirebatHasOilSpillAdhesivePetroleumTalent and the old target-behavior check. The bonus value is unchanged. The talent validator's own definition is not shown, so it is read as a talent-owned check.",
+        "entries": [
+          "E182024",
+          "E478628"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4109,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 506,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 182
+    }
+  },
+  "usd": 0.013446,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSkFytCD4RkFUyWsoC4",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

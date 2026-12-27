@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "genKey": "a55a47dc40c2ad8fbc06b1abc8a470d61b02a099f799c3dd652979b1bf60a8ab",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "cb8fca0e23c99e78c0f762ff195a809575d0b219ca2d7d131ccceb171531a59b",
+  "output": {
+    "items": [
+      {
+        "subject": "Pathfinder",
+        "kind": "unclear",
+        "text": "When the stealth from Pathfinder ends, it now also removes an additional effect (a \"safety\" behavior tied to the cloak), besides ending the hold-fire state as before. The data does not show what that effect does for players.",
+        "basis": "CBehaviorBuff GenjiCyberAgilityPathfinderCloak FinalEffect changed from RemoveHoldFireBehavior to the new effect set GenjiCyberAgilityPathfinderCloakRemoveSet, which holds a CEffectRemoveBehavior for behavior GenjiCyberAgilityPathfinderCloakSafety and then RemoveHoldFireBehavior. The behavior GenjiCyberAgilityPathfinderCloakSafety is not in the given lines.",
+        "entries": [
+          "E660344",
+          "E895151",
+          "E988550"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GenjiCyberAgilityPathfinderCloakSafety",
+            "mode": "entry"
+          },
+          {
+            "id": "GenjiCyberAgilityPathfinderCloakSafety",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3725,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 790,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 393
+    }
+  },
+  "usd": 0.015518,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSkUBcDnZZNX9BFGvho",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "genKey": "be79163e057ba4cd88bcbb4cb6b93041c572e8185681c15215cf322587368d5a",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "2676a3d151c9ad3017b24ddba580f241d33a810de53ba5c1966421bbcbd7e502",
+  "output": {
+    "items": [
+      {
+        "subject": "Deep Breathing",
+        "kind": "gameplay",
+        "text": "Damage bonus per Hero hit by Dragon's Breath increased from 0.5% to 0.6%.",
+        "basis": "CAccumulatorToken ChromieDragonsBreathDeepBreathingAccumulator Scale 0.005 -> 0.006 (0.5% -> 0.6% per Hero hit).",
+        "entries": [
+          "E500927"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Timewalker's Pursuit",
+        "kind": "gameplay",
+        "text": "Spell Power bonus reduced from 15% to 12%.",
+        "basis": "CBehaviorBuff ChromieTimewalkersPursuitQuestCompleteAbilityPower DamageDealtFraction[Ability] 0.15 -> 0.12.",
+        "entries": [
+          "E18018"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Once Again the First Time",
+        "kind": "gameplay",
+        "text": "Echo damage after completing the Quest increased from 50% to 55%.",
+        "basis": "Echo damage modifier with the quest complete changed from a fixed -0.5 to $ChromieOnceAgainTheFirstTimeQuestTotalBonus = $ChromiePastAndFutureMeDamageModifier + 0.15. The base modifier is not shown; the tooltip's 40% base Echo damage implies -0.6, so the total is -0.45 (55% damage). Old value -0.5 means 50%. The new const and the two damage effects (Echo basic attack and Sand Blast) implement this.",
+        "entries": [
+          "E32070",
+          "E136715",
+          "E220651",
+          "E633318"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5418,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1072,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 468
+    }
+  },
+  "usd": 0.021724,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSjjcGshFayRVuYceWK",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

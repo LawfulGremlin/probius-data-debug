@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "genKey": "4ea872436bfbdf8b4056e87bad6ee64b3e37b4701f813c03d5d7e5a9899d9f54",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "7990ff5ef1339477fc4c0aac01e77d977d2478ae5d3a67d06296df12c925165b",
+  "output": {
+    "items": [
+      {
+        "subject": "Cho",
+        "kind": "internal",
+        "text": "Cho's collision radius values are now stored in shared constants; the values are unchanged (radius 1.1875, inner radius 0.9375).",
+        "basis": "HeroCho Radius 1.1875 -> $ChoUnitRadius (1.1875), InnerRadius 0.9375 -> $ChoUnitInnerRadius (0.9375). ChoSurgingFistResetUnitRadius Radius 1.1875 -> $ChoUnitRadius (same value). The reset's InnerRadius changes from the literal 1 to $ChoUnitInnerRadius (0.9375), so the radius restored after Surging Fist is slightly different.",
+        "entries": [
+          "E166108",
+          "E304601",
+          "E824722",
+          "E316798"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Surging Fist",
+        "kind": "gameplay",
+        "text": "The unit radius restored after Surging Fist ends is now 0.9375 instead of 1 for Cho's inner radius.",
+        "basis": "ChoSurgingFistResetUnitRadius: Unit,HeroCho,InnerRadius Set Value 1 -> $ChoUnitInnerRadius = 0.9375; this now matches the base HeroCho InnerRadius of 0.9375.",
+        "entries": [
+          "E166108"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Surging Fist",
+        "kind": "gameplay",
+        "text": "The Surging Fist charge-release command is now a targeted command with a range of 500 and 360 degree arc, always quick-cast, and continuous. The dash direction is now taken from the mouse click or the targeted point instead of a continuously tracked mouse position.",
+        "basis": "ChoSurgingFistTrigger changed from CAbilEffectInstant to CAbilEffectTarget: added Range 500, Arc 360, SharedFlags ForceQuickCast=1, Flags TransientPreferred=1, Execute button Flags Continuous=1. libhcho.galaxy: the SurgingFistMouseTracker mouse-moved event is removed; SurgingFistExecuteChargetomouse now uses the clicked position (or EventPlayerEffectUsedPoint if the click was not the left button) as the target point for ChoSurgingFistExecute.",
+        "entries": [
+          "E915234"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7902,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 830,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.024272,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSjjAV9TF7EbdF3Tvg2",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "genKey": "09e25ca49d8c573b7fd6495356f9c003a537b8d9b2271845956c1519257a7f54",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "faee4756a625628ae5b4ae8ea6de0a35b49be431aa2ac02d853dcc93513ca083",
+  "output": {
+    "items": [
+      {
+        "subject": "Flailing Swipe",
+        "kind": "gameplay",
+        "text": "Damage increased from 48 to 62.",
+        "basis": "StukovFlailingSwipeDamage Amount 48 -> 62.",
+        "entries": [
+          "E801141"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Fetid Touch",
+        "kind": "gameplay",
+        "text": "Quest reward: the cooldown reduction of Weighted Pustule increased from 5 to 6 seconds.",
+        "basis": "StukovWeightedPustuleFetidTouchQuestModification subtracts from Abil StukovWeightedPustule Cost[0].Cooldown.TimeUse: Value 5 -> 6.",
+        "entries": [
+          "E646531"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": "Tooltip says the reward reduces the cooldown of Weighted Pustule by 5 seconds; the data now reduces it by 6 seconds."
+      },
+      {
+        "subject": "Massive Shove",
+        "kind": "unclear",
+        "text": "Massive Shove now also triggers an additional effect when the shove ends, which destroys a placement check; the gameplay result is not evident.",
+        "basis": "StukovMassiveShoveShovedBehaviorFinalSet gains an EffectArray for StukovMassiveShoveDestroyPlacementCheckPersistent, run between removing the knockback probes and removing the segment spawning behavior. What that effect does is not shown.",
+        "entries": [
+          "E418878"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StukovMassiveShoveDestroyPlacementCheckPersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "StukovMassiveShoveDestroyPlacementCheckPersistent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4714,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 609,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 0
+    }
+  },
+  "usd": 0.015686,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSnaJWxXDx6eb62HPhY",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e671c08516bfdfcf3a237b8659e331bafe0fedb3b60343948216c5b08e3ac903",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "b467c2f7dcd7112e95c1f21da7647a8d737804fc46b21f25657e174638796b3d",
+  "output": {
+    "items": [
+      {
+        "subject": "Icing",
+        "kind": "gameplay",
+        "text": "Cast delay reduced from 0.125 to 0.0625 seconds.",
+        "basis": "CAbilEffectTarget MeiOWIcing CastIntroTime 0.125 -> 0.0625.",
+        "entries": [
+          "E586791"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Avalanche",
+        "kind": "gameplay",
+        "text": "Cooldown reduced from 90 to 80 seconds.",
+        "basis": "CAbilEffectTarget MeiOWAvalanche Cost Cooldown TimeUse 90 -> 80.",
+        "entries": [
+          "E257207"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Blizzard",
+        "kind": "gameplay",
+        "text": "Blizzard's duration reduced from 2 to 1.88 seconds.",
+        "basis": "MeiOWBlizzardSearchPersistent PeriodCount 32 -> 30 with PeriodicPeriodArray 0.0625: 32*0.0625 = 2.0 s, 30*0.0625 = 1.875 s.",
+        "entries": [
+          "E162612"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Blizzard",
+        "kind": "gameplay",
+        "text": "Final Stun damage increased from 75 to 80.",
+        "basis": "CEffectDamage MeiOWBlizzardFinalExplosionDamage Amount 75 -> 80.",
+        "entries": [
+          "E315214"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Ice Wall",
+        "kind": "gameplay",
+        "text": "Delay before the wall is created reduced from 0.75 to 0.6875 seconds.",
+        "basis": "CEffectCreatePersistent MeiOWIceWallInitialCreatePersistent ExpireDelay 0.75 -> 0.6875.",
+        "entries": [
+          "E163013"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Ice Wall",
+        "kind": "unclear",
+        "text": "Changes to the internal time-stop handling of Ice Wall: the prep handler no longer uses the global time scale, and the untimed debuff application no longer sets an explicit duration of -1. The gameplay effect is not visible from the given lines.",
+        "basis": "MeiOWIceWallTimeStopPrepPersistentHandler: removed TimeScaleSource Global; MeiOWIceWallTimeStopDebuffApplyUntimedBehavior: removed Duration -1 while UseDuration stays 1.",
+        "entries": [
+          "E8602",
+          "E922226"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "MeiOWIceWallTimeStopDebuff",
+            "mode": "entry"
+          },
+          {
+            "id": "MeiOWIceWallTimeStopDebuffApplyUntimedBehavior",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "",
+        "kind": "unclear",
+        "text": "The search width used for an icicle effect increased from 1 to 1.25. It is not shown which ability uses it.",
+        "basis": "const $MeiOWIcicleSearchWidth value 1 -> 1.25; no using lines were provided.",
+        "entries": [
+          "E380221"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "$MeiOWIcicleSearchWidth",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5671,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1729,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 572
+    }
+  },
+  "usd": 0.0288,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSkyAP4WTR8DioNmuHz",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

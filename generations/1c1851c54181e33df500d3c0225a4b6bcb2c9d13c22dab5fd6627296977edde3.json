@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "genKey": "1c1851c54181e33df500d3c0225a4b6bcb2c9d13c22dab5fd6627296977edde3",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "d025a4b8001caf5ef314e8b657ee5790316bfb714410bab38d4817375b8d0b63",
+  "output": {
+    "items": [
+      {
+        "subject": "Needlespine",
+        "kind": "internal",
+        "text": "Needlespine's +20% Stab damage is now applied through a talent-checked damage modifier on the Stab effects instead of per-target-type bonuses set by the talent. Stab and Hivemind Stab damage bonus remains 20%.",
+        "basis": "Talent AbathurMasteryNeedlespine drops six AttributeFactor[Creep/Merc/Structure/Minion/Summoned/Heroic]=0.2 modifications each on AbathurSymbioteStabDamage and AbathurSymbioteStabDamageHivemind. Both effects gain MultiplicativeModifierArray Needlespine (Validator HasAbathurMasteryNeedlespine, Modifier 0.2). The same 0.2 value is kept, so the bonus is unchanged, assuming the modifier is a bonus fraction as in the other modifiers on these Abathur effects (e.g. Survival Instincts 0.6 = +60%).",
+        "entries": [
+          "E121012",
+          "E457699",
+          "E729257"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Locust Strain",
+        "kind": "internal",
+        "text": "Locust damage no longer records its life leech toward the self-healing statistic. No change to gameplay.",
+        "basis": "LeechScoreArray[0] removed on AbathurLocustBombardWeaponCloseRangeDamage, AbathurLocustBombardWeaponDamage, AbathurLocustAssaultWeaponDamage and AbathurLocustWeaponDamage. Amounts and LeechFraction 0.2 are unchanged.",
+        "entries": [
+          "E174926",
+          "E538737",
+          "E470156",
+          "E938325"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Volatile Mutation",
+        "kind": "internal",
+        "text": "Volatile Mutation's life leech is now credited to the self-healing statistic when the source is a Hero. No change to damage or healing.",
+        "basis": "AbathurVolatileMutationDamage gains LeechScoreArray[0] (Validator SourceIsHero, Value SelfHealing). Amount 137 and LeechFraction 1 are unchanged.",
+        "entries": [
+          "E300816"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 7778,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1526,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 742
+    }
+  },
+  "usd": 0.030984,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSjjY4QpazL4LbCAzdq",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f4f1fc34cc178d1a13687d2cfff5decf9bec13b824d493740c836b90b90b7163",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "4d0f1068d08c0ecb21fe6ccc8c8fe47ec5a3f7919e2b880c9ac0ec8ba764ce14",
+  "output": {
+    "items": [
+      {
+        "subject": "Cloud Serpent",
+        "kind": "unclear",
+        "text": "The missiles that carry Cloud Serpent onto an allied Hero (the normal cast missile and the version invisible to the other team) have a teleport validation flag turned off. The data does not show how this changes gameplay, for example when the target teleports while the missile is in flight.",
+        "basis": "Both CEffectLaunchMissile entries (LiLiCloudSerpentCastMissileLaunch and CloudSerpentCastMissileLaunchInvisibletoOtherTeam) gain SharedFlags index=ValidateTeleport value=0. No other fields changed, and the effect of this flag on the missile is not shown in the given lines.",
+        "entries": [
+          "E247809",
+          "E602507"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "LiLiCloudSerpentCastMissileLaunch",
+            "mode": "references"
+          },
+          {
+            "id": "CloudSerpentCastMissileLaunchInvisibletoOtherTeam",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3561,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 601,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 245
+    }
+  },
+  "usd": 0.0133,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSkdoYj4P4KVtc6KFCX",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

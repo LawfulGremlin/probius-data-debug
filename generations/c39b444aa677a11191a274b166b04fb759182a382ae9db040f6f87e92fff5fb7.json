@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "genKey": "c39b444aa677a11191a274b166b04fb759182a382ae9db040f6f87e92fff5fb7",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "afa920d1bf167f14f2d4fe4d6bd4f93cd6053146977969799e838b7e53153ba8",
+  "output": {
+    "items": [
+      {
+        "subject": "Sound Barrier",
+        "kind": "gameplay",
+        "text": "The base Shield is increased from 1296 to 1488 points in total. It still decays over 6 seconds.",
+        "basis": "LucioSoundBarrierShield: ModifyLimit per stack 27 -> $LucioSoundBarrierShieldPerStack = 1488/48 = 31. Stack count unchanged at 48 = floor(6/0.125). Total 48*27 = 1296 -> 48*31 = 1488 ($LucioSoundBarrierTotalShields). Assumes the shield total is stacks times the per-stack limit.",
+        "entries": [
+          "E975445",
+          "E860407",
+          "E775757"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Bossa Nova",
+        "kind": "gameplay",
+        "text": "The Shield from Sound Barrier with Bossa Nova is increased from 1392 to 1488 points in total. It still decays over 4 seconds.",
+        "basis": "LucioSoundBarrierBossaNovaShield: ModifyLimit per stack 43.5 -> $LucioSoundBarrierShieldPerStackBossaNova = 1488/32 = 46.5. Stack count unchanged at 32 = floor(4/0.125). Total 32*43.5 = 1392 -> 32*46.5 = 1488.",
+        "entries": [
+          "E694370",
+          "E934759"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Sound Barrier",
+        "kind": "internal",
+        "text": "Sound Barrier's mana cost, cooldown, shield duration, decay period and stack counts now come from shared constants. The values are unchanged: 100 mana, 80 second cooldown, 6 second decay, and 4 seconds with Bossa Nova.",
+        "basis": "New constants: ManaCost=100, Cooldown=80, DecayDuration=6, DecayDurationBossaNova=4, DecayPeriod=0.125, StackCountBase=floor(6/0.125)=48, StackCountBossaNova=floor(4/0.125)=32, Difference=48-32=16. They replace the literals 100, 80, 6, 4, 0.125, 48, 32 and -16 in the ability cost, interrupt refund, cooldown effect, stack persistent, apply-behavior counts and the Bossa Nova talent modification (-16 PeriodCount).",
+        "entries": [
+          "E780348",
+          "E37218",
+          "E530916",
+          "E275997",
+          "E72975",
+          "E143192",
+          "E937872",
+          "E224561",
+          "E687385",
+          "E517387",
+          "E111421",
+          "E652756",
+          "E540079",
+          "E9876",
+          "E978113"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Soundwave",
+        "kind": "gameplay",
+        "text": "Soundwave's knockback speed is very slightly lowered, from 10.7 to 10.6992. With Subwoofer it goes from 16.55 to 16.5468, so the knockback distance is a hair shorter.",
+        "basis": "LucioSoundwaveKnockback MoveSpeedMaximum/Minimum 10.7 -> 10.6992 (duration 0.25, distance 2.675 -> 2.6748). LucioSoundwaveKnockbackSubwoofer 16.55 -> 16.5468 (duration 0.3125).",
+        "entries": [
+          "E535457",
+          "E234099"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Summer Anthem",
+        "kind": "gameplay",
+        "text": "The Unkillable duration is increased from 1.5 to 2.5 seconds.",
+        "basis": "LucioSummerAnthemUnkillableBehavior Duration 1.5 -> 2.5.",
+        "entries": [
+          "E126653"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Slip",
+        "kind": "gameplay",
+        "text": "The Movement Speed and Armor bonus duration is increased from 1 to 2 seconds.",
+        "basis": "LucioWallRideSlip Duration 1 -> 2.",
+        "entries": [
+          "E52486"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Heavy Casters",
+        "kind": "unclear",
+        "text": "The effect that removes Push Off's slowing search persistent no longer specifies the caster unit as its location. What this changes in play is not shown.",
+        "basis": "CEffectDestroyPersistent LucioPushOffHeavyCastersDestroySearchPersistent: removed WhichLocation Value=CasterUnit. The new default location is not visible.",
+        "entries": [
+          "E974121"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "LucioPushOffScanPersistent",
+            "mode": "entry"
+          },
+          {
+            "id": "LucioPushOffHeavyCastersDestroySearchPersistent",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Crossfade",
+        "kind": "internal",
+        "text": "The order of flags in Crossfade's search filter was rearranged. The same flags are listed.",
+        "basis": "LucioCrossfadeSearchArea SearchFilters: Hidden moved from before Stasis,Dead to the end of the exclusion list; the set of flags is the same.",
+        "entries": [
+          "E282399"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Party Mix",
+        "kind": "gameplay",
+        "text": "The quest reward's Crossfade radius increase is raised from 20% to 30%.",
+        "basis": "LucioCrossfadePartyMixQuestCompleteModifyPlayer: LucioCrossfadeSearchArea radius modification 1.4 -> 2.1 on a base radius of 7 (1.4/7 = 20%, 2.1/7 = 30%), assuming an additive operation. The boombox armor search radius, range actors and visual scales are raised alongside it.",
+        "entries": [
+          "E563799"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 12909,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 3793,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1797
+    }
+  },
+  "usd": 0.063916,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSkjRPdXhHJweiye1iM",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

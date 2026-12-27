@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "genKey": "7e426963856febfa052db8942b09bdb2e1657621df255ac325c80465186c8eb5",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "6b06f624962df29eaaef70d44a7546a5f4af2f5470e0e887a1edc5d859d93b64",
+  "output": {
+    "items": [
+      {
+        "subject": "Thornwood Vine",
+        "kind": "cosmetic",
+        "text": "The aiming guide for Thornwood Vine, including the extra vines from For the Wildlands, now uses a different (Fantasy) visual style.",
+        "basis": "The parent of the guide CActorQuads changed from StormGuideVisualQuadDown to StormGuideVisualQuadDownFantasy in all 5 guide actors. These are targeting-indicator actors only.",
+        "entries": [
+          "E709924",
+          "E975730",
+          "E556095",
+          "E287731",
+          "E792693"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "For the Wildlands",
+        "kind": "cosmetic",
+        "text": "The aiming guide for the two outermost vines now matches the length of the main Thornwood Vine guide. It was previously 13 and 12.",
+        "basis": "In the FarLeft and FarRight guide actors, Height changed from the fixed 13.0 and 12.0 to $DryadThornwoodVineRange. This is the same value the other guides use. The numeric value of the constant is not shown. The change affects the guide actor only, not the ability's range.",
+        "entries": [
+          "E287731",
+          "E792693"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5315,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 692,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 271
+    }
+  },
+  "usd": 0.017718,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSkBfvuPBPfCvKW2Lj4",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "genKey": "911987b37786edc26eec613e8d41d775d95539a4f60b0be7e54e7da5d9e0db88",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "59b69d767e040cc812ab0e7d6b3f7d0d7fb87c2957e1b60d917517ead8415a49",
+  "output": {
+    "items": [
+      {
+        "subject": "Eyes in the Dark",
+        "kind": "unclear",
+        "text": "When the stealth from Disengage ends, an additional behavior is now removed from Greymane (the \"decloak safety\" behavior). What this changes in play is not visible in the given data.",
+        "basis": "E471909: FinalEffect changed from RemoveHoldFireBehavior to the new set GreymaneDisengageEyeInTheDarkRemoveSet (E843798), which removes GreymaneDisengageEyesInTheDarkDecloakSafety (E342806) and then RemoveHoldFireBehavior. The contents of the DecloakSafety behavior are not given.",
+        "entries": [
+          "E471909",
+          "E843798",
+          "E342806"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GreymaneDisengageEyesInTheDarkDecloakSafety",
+            "mode": "entry"
+          },
+          {
+            "id": "GreymaneDisengageEyesInTheDarkDecloakSafety",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Cursed Bullet",
+        "kind": "unclear",
+        "text": "Cursed Bullet's damage no longer switches to a separate calculation when Gilnean Roulette is taken. It now always uses the base current-Health calculation.",
+        "basis": "E460386: the FlatModifierArray entry GilneanRoulette (validator GreymaneHasCursedBulletGilneanRoulette, accumulator GreymaneCursedBulletGilneanRouletteTalentCurrentHealthAccumulator) is removed, and the GreymaneCursedBullet entry loses its validator GreymaneDoesNotHaveCursedBulletGilneanRoulette. The values of the two accumulators are not given.",
+        "entries": [
+          "E460386"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GreymaneCursedBulletCurrentHealthAccumulator",
+            "mode": "entry"
+          },
+          {
+            "id": "GreymaneCursedBulletGilneanRouletteTalentCurrentHealthAccumulator",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Darkflight",
+        "kind": "gameplay",
+        "text": "When the mounted cooldown reset applies, Darkflight's cooldown is now set to its full current cooldown instead of a fixed 5 seconds. Cooldown reductions such as Running Wild now apply to it.",
+        "basis": "E345376: Cost for GreymaneDarkflight,Execute changed from CooldownTimeUse=5 to a Fraction Cooldown=1 (the full ability cooldown), with CooldownOperation=Set unchanged. Running Wild's effect on the cooldown is inferred from its tooltip.",
+        "entries": [
+          "E345376"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Incendiary Elixir",
+        "kind": "gameplay",
+        "text": "Each Hero hit by the Gilnean Cocktail explosion now increases its explosion damage by 30 instead of 25.",
+        "basis": "E815883: the quest increment applied to GreymaneGilneanCocktailSpreadDamage AmountArray changed from 25 to 30.",
+        "entries": [
+          "E815883"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Go for the Throat",
+        "kind": "internal",
+        "text": "The cooldown set on Disengage when Go for the Throat is cast was restructured. Disengage's cooldown is still set to its full value, 5 seconds, or 4 with Running Wild.",
+        "basis": "E979653 and E832661 now call GreymaneDisengageHeroicUseModifyCooldown instead of the switch GreymaneDisengageHeroicUseSwitch (E858219, removed). The removed effects (E180603, E181720) set a fixed 5 or 4 seconds, depending on Running Wild. The new effect (E53293) sets Fraction Cooldown=1 and carries over the GreymaneNotInWorgenForm validator. The values are equivalent assuming Running Wild's 1 second reduction applies to the ability cooldown.",
+        "entries": [
+          "E979653",
+          "E832661",
+          "E858219",
+          "E180603",
+          "E181720",
+          "E53293"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6488,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2436,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1011
+    }
+  },
+  "usd": 0.037504,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSkZUbojVjg2muwiUn5",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
