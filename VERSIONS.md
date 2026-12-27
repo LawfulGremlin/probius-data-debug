@@ -121,3 +121,4 @@ Chronological log of every extracted build (live + PTR), oldest first.
 * `2.57.1.98674` — PTR — `2ed886ce36c1` — 2026-12-06
 * `2.57.1.98858` — Live — `d28af1fc175e` — 2026-12-08
 * `2.57.1.98858` — Live — `632be178b854` — 2026-12-27
+* `2.57.1.98674` — PTR — `978257fa27ca` — 2026-12-27
