@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "genKey": "d5c645a4e5c778899144df8d72d7533bec7ff4e332bafa3dfc99eeb1e0c55fdf",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "0ae70fd371fd4e37f00298ed6472d76bd4b7fbaa3a54439393452d85469e689b",
+  "output": {
+    "items": [
+      {
+        "subject": "Spirit Shield",
+        "kind": "gameplay",
+        "text": "Spell Armor gained from Spirit Shield reduced from 70 to 50, both for the primed trigger and for the 4-second active effect.",
+        "basis": "ArmorMitigationTable index Ability 70 -> 50 in all six ArmorSets (Hero, Merc, Monster, Summon, Structure, Minion) of ThrallSpiritShieldPrimed and ThrallSpiritShieldActive.",
+        "entries": [
+          "E934103",
+          "E240843"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "gameplay",
+        "text": "Upon dying, Thrall now loses 8 Echo of the Elements quest stacks. Stacks cannot drop below a milestone already reached: if Thrall is within 8 stacks above the 20 or 50 milestone, his progress is set to that milestone.",
+        "basis": "ThrallHeroDeathSet now includes ThrallEchooftheElementsDeathReductionSwitch. It requires the talent and ThrallEchooftheElementsNotAtMilsetoneCount (an And of four checks, negated, so as written it is true unless the count equals 0, 20, 50 and 125 at once). Case 1: count in (20, 20+8] sets the count to 20. Case 2: count in (50, 50+8] sets it to 50. Default: count -8 (DeathReduceProgress, $ThrallEchooftheElementsStackLossOnDeath = 8). The new validators and constants support this. Reading rests on engine semantics, including the negated And.",
+        "entries": [
+          "E552244",
+          "E793173",
+          "E135626",
+          "E482664",
+          "E210000",
+          "E98215",
+          "E700294",
+          "E36447",
+          "E639302",
+          "E698641",
+          "E759547",
+          "E729829",
+          "E225840",
+          "E104822",
+          "E800987",
+          "E666816",
+          "E266165",
+          "E750883"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "cosmetic",
+        "text": "The quest's displayed progress target is now 125 kills instead of 100, matching the Mythic Reward threshold.",
+        "basis": "CTalent ThrallEchooftheElements QuestData TargetCount 100 -> $ThrallEchooftheElementsMilestoneMaxStacks (125). The token counter's Max was already 125.",
+        "entries": [
+          "E254834"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Echo of the Elements",
+        "kind": "internal",
+        "text": "Echo of the Elements quest thresholds (20, 50 and 125 kills) are now stored as shared constants. Their values are unchanged.",
+        "basis": "Literals 20, 50, 125 replaced by $ThrallEchooftheElementsMilestone1Stacks=20, Milestone2Stacks=50, MilestoneMaxStacks=125 in ThrallEchooftheElementsTokenCounter (ConditionalEvents CompareValue, Max) and HasEchooftheElementsFinalComplete (Value 125).",
+        "entries": [
+          "E608930",
+          "E551763",
+          "E444924",
+          "E157560",
+          "E383176"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 13012,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 2070,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 984
+    }
+  },
+  "usd": 0.046892,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSbbMi9sDe8zsuhyLox",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

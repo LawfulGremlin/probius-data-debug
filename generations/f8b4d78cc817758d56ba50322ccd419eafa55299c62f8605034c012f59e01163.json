@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f8b4d78cc817758d56ba50322ccd419eafa55299c62f8605034c012f59e01163",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "8c3b0b9771423b03e96abcc19ea7610a5097c57657c890774b9f3f76d3a34fbc",
+  "output": {
+    "items": [
+      {
+        "subject": "Once Again the First Time",
+        "kind": "gameplay",
+        "text": "After the Quest is completed, Echo damage is increased from 50% to 55%.",
+        "basis": "CEffectDamage ChromieSandBlastPastAndFutureMeDamage, MultiplicativeModifierArray OnceAgainTheFirstTime (validator: creator has the quest-complete behavior): Modifier -0.5 -> -0.45. Read as damage x (1 + Modifier): 50% -> 55% of the base Sand Blast damage. This matches the new tooltip's 55%.",
+        "entries": [
+          "E214380"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3709,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 591,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 352
+    }
+  },
+  "usd": 0.013496,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSbFGiyRNmmgnXt9Wog",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

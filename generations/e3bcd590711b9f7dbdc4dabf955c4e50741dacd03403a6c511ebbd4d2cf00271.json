@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e3bcd590711b9f7dbdc4dabf955c4e50741dacd03403a6c511ebbd4d2cf00271",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "1a09df4bdf12369dff638920d795ef309f0cc8e2577b79f3cd807c51cbfe9d61",
+  "output": {
+    "items": [
+      {
+        "subject": "Needlespine",
+        "kind": "internal",
+        "text": "Needlespine's 20% damage increase to Stab (and to the Hivemind Symbiote's Stab) is now applied through a talent-conditional damage modifier instead of per-target-type damage bonuses. The bonus value stays at 20%.",
+        "basis": "Removed from AbathurMasteryNeedlespine: FlatModification AttributeFactor[Creep/Merc/Structure/Minion/Summoned/Heroic]=0.2 on AbathurSymbioteStabDamage and AbathurSymbioteStabDamageHivemind. Added to both effects: MultiplicativeModifierArray 'Needlespine' with Validator HasAbathurMasteryNeedlespine, Modifier 0.2. The same 20% is kept. The old bonus covered only the six listed attributes, while the new modifier has no attribute restriction, so a target without any of those attributes might now be affected. This reading rests on engine semantics.",
+        "entries": [
+          "E121012",
+          "E457699",
+          "E729257"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6302,
+    "cache_creation_input_tokens": 1675,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 1675,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 863,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 480
+    }
+  },
+  "usd": 0.025422,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSakPQHJNfziKNyvmzn",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

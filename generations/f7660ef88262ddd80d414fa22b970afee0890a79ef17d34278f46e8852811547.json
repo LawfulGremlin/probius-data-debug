@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "f7660ef88262ddd80d414fa22b970afee0890a79ef17d34278f46e8852811547",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "147532c49936823dfe7d3455f03f5e66e1fcf2cde9893634d4cded2c63286f99",
+  "output": {
+    "items": [
+      {
+        "subject": "Cleansing Flame",
+        "kind": "unclear",
+        "text": "While Cleansing Flame is being channeled, the caster buff no longer keeps the Cleansing Flame and Dragonqueen Cleansing Flame ability links enabled. It still enables the Dragonqueen transform ability link. The effect on gameplay, such as being unable to use or cancel the ability during the channel, cannot be determined from these lines.",
+        "basis": "CBehaviorBuff AlexstraszaCleansingFlameCasterBehavior (parent StormStasisRemoved): removed AbilLinkEnableArray AlexstraszaCleansingFlame and AlexstraszaCleansingFlameDragonqueen; AlexstraszaDragonqueenDragonMorph remains. What these links do while the behavior is active depends on the parent behavior and the abilities, which are not shown.",
+        "entries": [
+          "E95687"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "StormStasisRemoved",
+            "mode": "entry"
+          },
+          {
+            "id": "AlexstraszaCleansingFlameCasterBehavior",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5371,
+    "cache_creation_input_tokens": 1675,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 1675,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 625,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 232
+    }
+  },
+  "usd": 0.02118,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSakPuD4EyG1jTojdP5",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

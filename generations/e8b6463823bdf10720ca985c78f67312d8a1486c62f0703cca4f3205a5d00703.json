@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e8b6463823bdf10720ca985c78f67312d8a1486c62f0703cca4f3205a5d00703",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "19019d5338812cb9c18a93e658497aad3264572857557b9cd4671cef02ccef0e",
+  "output": {
+    "items": [
+      {
+        "subject": "Bomb Toss",
+        "kind": "unclear",
+        "text": "Bomb Toss now directly reduces the cooldown of Xplodium Charge by 3 seconds through the talent itself. The tooltip already states this 3 second reduction, so it is unclear whether this is a new effect or a move from another place.",
+        "basis": "E68513: CTalent GazloweXplodiumChargeBombToss gains an AbilityModificationArray with a FlatModification on TinkerXplodiumBomb, field Cost.Charge.TimeUse, value -3.0. The given lines do not show whether another source already applied this reduction.",
+        "entries": [
+          "E68513"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "GazloweXplodiumChargeBombToss",
+            "mode": "references"
+          },
+          {
+            "id": "TinkerXplodiumBomb",
+            "mode": "entry"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 3611,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 702,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 398
+    }
+  },
+  "usd": 0.01441,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSbmQwXCXcTeRRGRpjs",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

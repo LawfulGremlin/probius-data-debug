@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "genKey": "869188db945d6980f98d6d08af0d5751daea9379aea739b11860cd58a29f85df",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "520fc2691f887a1647d4f5f8858339bc933368a5c51c30cd11dec810577e3721",
+  "output": {
+    "items": [
+      {
+        "subject": "Taste For Explosions",
+        "kind": "gameplay",
+        "text": "Quest progress is no longer withheld when Frag Launcher hits a Hero who is in Stasis or Invulnerable. Hits that kill the Hero still count.",
+        "basis": "E496822: removed validators TargetNotDead, TargetNotStasis and TargetNotInvulnerable from JunkratFragLauncherTasteForExplosionsModifyQuestToken (TargetIsHero and NotStructure remain). E589652: in JunkratFragLauncherExplosionImpactSet the quest token effect moved from first to after JunkratFragLauncherExplosionDamage. The removed validators would otherwise have rejected a target killed by the damage, so the reorder keeps kills counting. Reading engine effect order gives medium confidence.",
+        "entries": [
+          "E496822",
+          "E589652"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4228,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 795,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 473
+    }
+  },
+  "usd": 0.016574,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSbFi1b8z6CgZfUJRmv",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

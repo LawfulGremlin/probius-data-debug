@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "genKey": "89565ff5cc7099d76e611a2df172fc4dfcf8d405015dba56dbac9dc279e79189",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "910ee8aa7ac3a3775e18a13c412e0a96428e481838d391dbf8e06f2983e0bc9f",
+  "output": {
+    "items": [
+      {
+        "subject": "Solarite Reaper",
+        "kind": "gameplay",
+        "text": "Solarite Reaper's bonus to the first dash of Blade Dash is now a single damage multiplier of 1.75 that applies to every target. Before, it added a separate bonus against Minions, Mercenaries, Structures, Summoned units and Heroes, each given as 1.75.",
+        "basis": "E497331: the talent's AbilityModificationArray is removed. It set AttributeFactor[Creep/Tower/Minion/Merc/Structure/Heroic/Summoned] on ArtanisBladeDashFirstDamage to 1.75. E648720: ArtanisBladeDashFirstDamage gains MultiplicativeModifierArray SolariteReaper with Validator HasTalentArtanisBladeDashSolariteReaper and Modifier 1.75. A multiplier of 1.75 is +75%, while the old attribute factor of 1.75 was likely +175%, so the effective bonus may differ. The base Amount stays 63.",
+        "entries": [
+          "E648720",
+          "E497331"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says Solarite Reaper increases the first dash's damage by 175%. The new data applies a multiplier of 1.75, which is +75% if read as a plain multiplier, so the tooltip may not match."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4412,
+    "cache_creation_input_tokens": 1675,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 1675,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1311,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 849
+    }
+  },
+  "usd": 0.026122,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSakP9oEKg5fNYrPbkG",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "genKey": "3c7db093c59283450364cb6fdfa1c562c2d04acebbd086373dc840625112654d",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "bb09706bcf5d877e6e1f019fce5b9f8ba0840d842a4d4baa9f59ff7c64448b94",
+  "output": {
+    "items": [
+      {
+        "subject": "Underking",
+        "kind": "internal",
+        "text": "The 100% Burrow Charge damage bonus is now applied through a damage modifier on Burrow Charge's damage effect instead of per-attribute damage factors in the talent. The stated bonus is unchanged.",
+        "basis": "E858735 removes 7 FlatModification entries setting AttributeFactor[Creep/Tower/Minion/Merc/Structure/Heroic/Summoned] by 1.0 on AnubarakBurrowChargeDamage. E356131 adds MultiplicativeModifierArray 'Underking' (Modifier=1, Validator AnubarakHasAnubarakMasteryUnderkingBurrowCharge) to the same effect. Modifier 1 reads as +100%, which matches the tooltip's 'damage by 100%'.",
+        "entries": [
+          "E356131",
+          "E858735"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4212,
+    "cache_creation_input_tokens": 1675,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 1675,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 777,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 452
+    }
+  },
+  "usd": 0.020382,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSakFDYW5kciTe8YoAW",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "genKey": "e4a0ba82131430cdc7f315fd6cc8829de2dabe8b6b50f331f6efb0eaae791abc",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "c9731953cdae3251e2301093856ba82d213cee7ad180157b4baa3122630dbdd7",
+  "output": {
+    "items": [
+      {
+        "subject": "Tyrant Maw",
+        "kind": "internal",
+        "text": "The 50% bonus damage of Devouring Maw's initial hit is now applied through a damage modifier tied to the talent instead of per-target-type damage factors. The bonus value stays at 50%.",
+        "basis": "E142329 removes the 6 AttributeFactor[Creep/Minion/Structure/Summoned/Merc/Heroic]=0.5 modifications on DevouringMawImpactDamage. E11857 adds MultiplicativeModifierArray TyrantMaw (validator ZagaraHasTyrantMaw, Modifier $ZagaraTyrantMawModifier). E692772 defines the constant as 0.5, so +50%, which matches the old 0.5.",
+        "entries": [
+          "E11857",
+          "E692772",
+          "E142329"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Tyrant Maw",
+        "kind": "unclear",
+        "text": "The talent no longer directly increases the damage of Devouring Maw's sustained damage per second by 50%. The shown changes do not say whether the bonus is now applied some other way.",
+        "basis": "E142329 removes the 6 AttributeFactor[...]=0.5 modifications on DevouringMawSustainedDamage. No replacement modifier on that effect appears in the given changes, and it may exist elsewhere.",
+        "entries": [
+          "E142329"
+        ],
+        "confidence": "low",
+        "lookups": [
+          {
+            "id": "DevouringMawSustainedDamage",
+            "mode": "entry"
+          },
+          {
+            "id": "ZagaraHasTyrantMaw",
+            "mode": "references"
+          }
+        ],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 5271,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1566,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 1011
+    }
+  },
+  "usd": 0.02637,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRScKNJpGDBtxaTLCdBY",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

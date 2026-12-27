@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "genKey": "1ce41eeec90e98dc695eda6312987af20ef9e0edabbdcc86a533016301f326de",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "5733215b2cda646bda029b15b08737708f4426912e04dfff35e72f3296b425ad",
+  "output": {
+    "items": [
+      {
+        "subject": "Portal Mastery",
+        "kind": "gameplay",
+        "text": "Portal's cooldown with Portal Mastery increased from 16 to 20 seconds.",
+        "basis": "CEffectModifyPlayer MedivhPortalPortalMasteryTalentModifyPlayerCooldown: Cooldown (Link Abil/MedivhPortalMastery, Operation Set) TimeUse 16 -> 20.",
+        "entries": [
+          "E334877"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      },
+      {
+        "subject": "Stable Portal",
+        "kind": "gameplay",
+        "text": "Portal cooldown reduction increased from 4 to 5 seconds.",
+        "basis": "CTalent MedivhPortalStablePortal: FlatModification of Cost[0].Cooldown.TimeUse on MedivhPortalInstant, MedivhPortal2, MedivhPortalCooldown and the Portal Mastery cooldown effect, -4 -> -5. The same -5 is applied to all four. 16 s base cooldown gives 5/16 = 31%, 20 s Portal Mastery cooldown gives 25%.",
+        "entries": [
+          "E388577"
+        ],
+        "confidence": "high",
+        "lookups": [],
+        "tooltipIssue": "The tooltip says Portal cooldown is decreased by 25%. The data now applies a flat -5 seconds, which is 25% only of a 20 second cooldown (the Portal Mastery value) and about 31% of the listed 16 second cooldown."
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 4133,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1151,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 642
+    }
+  },
+  "usd": 0.019944,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSbLMp8ve95WodqdqrZ",
+  "createdAt": "2026-12-27T02:28:06Z"
+}

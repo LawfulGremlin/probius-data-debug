@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "genKey": "bc5e32dc23a70277c59801d741f5a1975bcb9f620a70ad34197b5e2f76d9aa69",
+  "purpose": "explain",
+  "model": "claude-sonnet-5-5",
+  "effort": "high",
+  "inputSha": "a73c70f13f6b361234d1c645b0504f3353682fbe2563ca7a34a868492d1e9cc3",
+  "output": {
+    "items": [
+      {
+        "subject": "Engulfing Flame",
+        "kind": "internal",
+        "text": "Engulfing Flame's +50% Blast Wave damage is now applied through a talent-conditional damage modifier on Blast Wave instead of per-attribute damage factors set by the talent. The stated bonus is unchanged at 50%.",
+        "basis": "E904461 removes seven FlatModification entries setting RagnarosBlastWaveDamage AttributeFactor[Creep/Tower/Minion/Merc/Structure/Heroic/Summoned] to 0.5. E9625 adds MultiplicativeModifierArray 'EngulfingFlame' with Modifier 0.5 and validator RagnarosBlastWaveEngulfingFlameCasterHasTalent. E311945 adds that validator (CValidatorPlayerTalent, Caster has talent RagnarosBlastWaveEngulfingFlame). I read the new modifier as the same +50%, though this rests on engine semantics. The radius modifications are untouched.",
+        "entries": [
+          "E9625",
+          "E904461",
+          "E311945"
+        ],
+        "confidence": "medium",
+        "lookups": [],
+        "tooltipIssue": ""
+      }
+    ]
+  },
+  "usage": {
+    "input_tokens": 6039,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1675,
+    "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 1163,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+      "thinking_tokens": 772
+    }
+  },
+  "usd": 0.023876,
+  "stopReason": "end_turn",
+  "requestId": "msg_011CiRSbXG9HWoH52Enc6iW3",
+  "createdAt": "2026-12-27T02:28:06Z"
+}
